@@ -11,19 +11,19 @@ This README is a log of the work, **newest first**. The first steps (31 October)
 A full report of the work from image v3 to 10 November, with more pictures, is in
 [`reports/2026-11-10-changes-since-v3.pdf`](reports/2026-11-10-changes-since-v3.pdf).
 
-## Current status (19 November 2026)
+## Current status (26 November 2026)
 
 | | |
 |---|---|
-| Best stage-1 board score | **68.4% (219/320)**, image v3 (7 November). Rank **6 of 40** on 11 November (the last rank we read) |
+| Final entry (last scored stage-2 submission) | **Router v5** (26 November): v3 and 8-bit FLUX 3 Action both loaded, the model chosen per episode. Total **0.507**, MolmoSpaces 0.486, RoboLab 0.528. **Board rank 3 of 26** |
+| Board | `competition.sim_stage_2_v5` since 25 November: 4 parts (MolmoSpaces and RoboLab, each a standard and a new lab set), 210 episodes. The old stage-2 scores (best 0.634, 19 Nov) are on the earlier board and do not carry over |
+| Stage-2 image | `docker.io/denistonantony/policy-router:v5` @ `sha256:b63e2db96a03d8c68a3141d85fb34ed7c03c84ca866d1b3551d78b38666e3ea2` (32.5 GB) |
+| What went wrong on 24–25 Nov | The platform serves MolmoSpaces and RoboLab from **one shared container**. The old router chose one model per container from the first task, so one benchmark always ran on the wrong model (0.40 MolmoSpaces on 24 Nov, 0.300 RoboLab on 25 Nov) |
+| Weakest part | MolmoSpaces lab (DROID-style household tasks): 0.273 |
+| Best stage-1 board score | **68.4% (219/320)**, image v3 (7 November) |
 | Start (31 October) | 19.4% (62/320) |
-| Best model | MolmoBot-Img-DROID (Ai2), half-overlap timing, left shoulder camera, 12 actions per call, 3 flow steps, still-arm rule |
-| Best stage-2 submission | **Router image** (19 November): v3 for MolmoSpaces, FLUX 3 Action for RoboLab. MolmoSpaces **65.9%** (211/320), RoboLab **0.609** (16/40 tasks fully done). Total (mean) **0.634**. **Board rank 2** (19 Nov, #1 is 0.659) |
-| Earlier stage-2 submissions | v3-jpeg-rl2 (17 Nov): 65.6% + 0.325 = **0.490**. FLUX 1 step, fast + retry (18 Nov): 30.0% + 0.568 = 0.434 |
-| Stage-2 image | `docker.io/denistonantony/policy-router:v3` (one image, two models; only one on the GPU at a time) |
-| RoboLab | Was the weak half for v3 (7 of 40 tasks done). The router hands RoboLab to FLUX: 16 of 40 done, the best RoboLab score of the top 3 teams |
 | Real robot | Platform check of v3: **0 of 27** episodes on 9 tasks; the public models solve 42% (see 14 November) |
-| Limit | 1 submission per day |
+| Limit | 1 submission per day (reset 00:00 UTC); failed submissions count |
 
 ## Score progress (newest first)
 
@@ -31,6 +31,10 @@ Every board submission. "Change" compares the score with our best score before t
 
 | Date (UTC) | Submission | Model and setting | Solved | Score | Change | Board rank |
 |---|---|---|---|---|---|---|
+| **26 Nov** | `3075221bae52755` | **Router v5 on the new board** (`sim_stage_2_v5`): v3 + 8-bit FLUX both loaded, model per episode, FLUX client timing for all. MolmoSpaces 0.486 (standard 0.720, lab 0.273), RoboLab 0.528 (standard 0.608, lab 0.455), total **0.507** | – | – | new board | **3 of 26** |
+| 25 Nov | `1dd3f83e683c502` | New board, not in our submit logs: `latency_budget_exceeded` on both MolmoSpaces parts before any episode scored | – | error | – | – |
+| 25 Nov | `54b53f6160020c28` | The router of 19 Nov again. RoboLab ran on v3 in the shared container: RoboLab **0.300**, total 0.481 | 212 | 66.3% | −0.153 total | – |
+| 24 Nov | `58c2a3f0c8ca5419` | Router v2 (close push, FLUX without speed-up). MolmoSpaces ran mostly on FLUX in the shared container (247 of 320); RoboLab errored | 128 | 40.0% | no total | – |
 | **19 Nov** | `7ccfcc0950bd4651` | **Stage 2: router image** (v3 on MolmoSpaces wordings, FLUX on all others). RoboLab **0.609**, total **0.634** (+0.144 on 0.490) | **211** | 65.9% | −2.5 | **2 of 48** |
 | 19 Nov | `1ffc8542b968db30` | Router image, first try: ended `internal_error` (6 MolmoSpaces episodes hit the platform's queue limit, "none on a fault of your policy"). Not counted | – | error | – | – |
 | 18 Nov | `72d011cb7ae9650a` | **Stage 2**: FLUX 3 Action, 1 denoising step, fast timing + retry after a miss. RoboLab **0.568**, total 0.434 | 96 | 30.0% | −38.4 | – |
@@ -111,6 +115,8 @@ The ten submissions from v3 on are between 197 and 219. Six of them are within �
 | 9 Nov | Touch grasp (open tasks) | Local open 6/30 against 4/30. Board open 4/30, our best | Open +1 to +3. Total fell (see 9 November) |
 | 10 Nov | Both action experts stay on the GPU (v6) | Model call 245 ms against 485 ms for v5-touch on a board-load test | Total 208 against 197 for v5-touch (+11). Still below v3 |
 | 19 Nov | **Router image: v3 for MolmoSpaces, FLUX for RoboLab** (the first task wording picks the model) | 40-episode cloud test 27/40 against 26/40 for v3 (no MolmoSpaces loss); switch test: FLUX ready 170 s after the first RoboLab task | **Stage-2 total 0.490 → 0.634** (+0.144), rank 7 → 2 |
+| 25 Nov | **Router v4/v5: both models loaded, the model chosen per episode** (8-bit FLUX to fit 24 GB) | Mixed cloud test (both benchmarks in one container): 0 episodes on the wrong model, 22.1 GB peak; v2's board run put 247 of 320 on the wrong model | Removes the shared-container failure of 24–25 Nov |
+| 25 Nov | **FLUX's client timing for every session** (router v5) | Mixed cloud test RoboLab 9/15 against 1/15 (v4), MolmoSpaces 27/40 against 29/40 (noise) | Final entry 0.481 → **0.507**, rank 3 of 26 (new board) |
 | 13 Nov | Still-arm rule for the wordings of RoboLab ("Put the X in the Y") | The rule matched 0 of 120 RoboLab tasks before, 54 after. RoboLab cloud test 0.49 → 0.51, no task worse | RoboLab only (from stage 2) |
 
 ### Changes that did not help
@@ -139,6 +145,9 @@ The ten submissions from v3 on are between 197 and 219. Six of them are within �
 | 14 Nov | Deeper grasp after a miss (2 cm lower near a close on nothing) | Cloud 28/40 against 22/40 (control), but on the full board 214 against 212 without it. Kept for stage 2: it did not harm |
 | 17 Nov | FLUX 3 Action with fewer denoising steps (4 → 2 → 1) | Faster calls (755 → 398 → 225 ms) but fewer successes: 20 → 18 → 16 of 40, against 26 for v3. Dropped |
 | 18 Nov | FLUX 1 step + fast timing + retry after a miss, on the stage-2 board | MolmoSpaces 96/320 against 214 for v3 (pick far worse). But RoboLab 0.568 against 0.325: see 18 November |
+| 24 Nov | Router v2 (close push for v3, FLUX without the 1.25× approach speed-up), one model per container | Board MolmoSpaces 0.40 and RoboLab errored: the first task picked FLUX for the shared container |
+| 25 Nov | The 19 November router again | Board RoboLab 0.300: the first task picked v3 for the shared container. Total 0.481 |
+| 25 Nov | Router v4 with v3's client timing for FLUX sessions | Mixed cloud test RoboLab 1/15: FLUX made about 3× more calls per episode. Not submitted |
 
 ### Run-to-run noise
 
@@ -150,6 +159,260 @@ that, or we cannot see it in one run.
 The cloud tests of 40 episodes vary more. On 14 November the control (the same behaviour as v3) solved 22 of 40,
 where v3 solved 26 and 27 of the same 40 episodes on 10 and 11 November: ±4–5 episodes in 40. On RoboLab, one
 episode per task, one task moves the mean score by 0.08.
+
+---
+
+## 24–26 November: why the router failed on the board, and how router v5 recovered (final entry 0.481 → 0.507, rank 3 of 26)
+
+### Summary
+
+| Date (UTC) | What happened | Result |
+|---|---|---|
+| 24 Nov | Router v2 (close push for v3, FLUX without its 1.25× approach speed-up) submitted | **MolmoSpaces 0.40, RoboLab errored**: the router put the wrong model on most episodes |
+| 24 Nov | Study of the platform logs | Cause found: the platform runs MolmoSpaces and RoboLab **in one shared container**, and the router chose its model once, from the first task |
+| 25 Nov | The 19 November router submitted again (its 0.659 + 0.609 run was the best we had) | 0.6625 + **0.300** = **0.481**: the same flaw the other way round (RoboLab ran on v3) |
+| 25 Nov | Router v4: both models loaded at once, the model chosen per episode, FLUX in 8-bit to fit 24 GB | Cloud test with both benchmarks mixed: MolmoSpaces 29/40, **RoboLab 1/15**. Not submitted |
+| 25 Nov | Router v5: v4 + every session gets FLUX's client timing | Cloud test: MolmoSpaces **27/40**, RoboLab **9/15**. Submitted |
+| 26 Nov | Board result of v5 (`3075221bae52755`) on the new stage-2 board | **0.507, rank 3 of 26**. Both models served at once with no errors |
+
+### Why router v2 failed: the "shared seat"
+
+The router of 19 November (and v2, built the same way) started v3 and **switched the whole container to FLUX** when
+the first non-MolmoSpaces task arrived. It never switched back. We built it so because we read that the platform runs
+each part of a submission in its own container. That was true on 19 November only by chance.
+
+The platform's logs of the v2 run showed the real set-up: **one running container serves every evaluation of the
+image, MolmoSpaces and RoboLab together** (the platform calls it a shared seat). Both parts started at 12:14 UTC:
+
+1. A RoboLab task ("Take the bananas out…") reached the container first, so the router switched everything to FLUX.
+2. The MolmoSpaces episodes then went to the same container: **247 of 320 ran on FLUX**, a model that is poor at
+   MolmoSpaces. Only 73 ran on v3, after the container was restarted. MolmoSpaces fell to **0.40**.
+3. RoboLab **errored** (`latency_budget_exceeded`): while v3 stopped and FLUX loaded, 3 waiting episodes missed the
+   platform's reply deadline.
+
+| Submission | RoboLab ran (UTC) | MolmoSpaces ran (UTC) | Overlap | MolmoSpaces | RoboLab |
+|---|---|---|---|---|---|
+| Router, 19 Nov (`7ccfcc0950bd4651`) | 11:18–11:58 | 13:38–14:37 | **none** (1 h 40 min apart, after a platform fault on the first try) | 0.659 | 0.609 |
+| Router v2, 24 Nov (`58c2a3f0c8ca5419`) | 12:14–12:40 | 12:14–13:40 | **both at 12:14** | **0.40** | **errored** |
+| Router, 25 Nov (`54b53f6160020c28`) | from 00:41 | from 00:21 | **yes** | 0.6625 | **0.300** |
+
+On 25 November MolmoSpaces came first, so the container stayed on v3 and **every RoboLab episode ran on v3** (the
+logs show no FLUX session). RoboLab fell from 0.609 to 0.300.
+
+**Why our cloud tests did not catch it:** every cloud test sent only one benchmark to the container, so the first task
+always chose the right model. The board mixes both.
+
+**What we got wrong first:** v2's image had been relabelled from Docker to OCI media types so that `skopeo` could push
+it, and we first blamed that. An offline test of the pure v2 image (its own VM, internet blocked) ran RoboLab on FLUX
+with no error (2/5 episodes on FLUX), and the platform logs then showed the shared container. The format was not the
+cause.
+
+**Why it matters for the final:** the rules keep each team's **best** total on the public board, but the final
+entry is the **last scored** stage-2 submission. The organisers run it again with more episodes, where both benchmarks
+will again share a container. So the 0.634 on the board was not repeatable, and our final entry was the 0.481 of
+25 November.
+
+A third submission on the new board (`1dd3f83e683c502`, 25 Nov 13:44 UTC) ended with `latency_budget_exceeded` on both
+MolmoSpaces parts before any episode scored. It is not in our submit logs. It used the day's one submission.
+
+### The fix: both models loaded, the model chosen per episode (router v4)
+
+The router must choose **per episode, from that episode's task**, and never stop or start a model during a run. That
+means both models on the GPU at once. In bfloat16 they need about 40 GB; the board's GPU is a **24 GB** slice of an
+RTX PRO 6000 (checked on the platform's pages).
+
+| Part | Memory |
+|---|---|
+| v3 (MolmoBot-Img-DROID, bfloat16) | 10.97 GB |
+| FLUX 3 Action, **8-bit weights** (`variants/gd-fp8r`, 7.1 GB file, from the model's own repository) | 10.98 GB |
+| **Peak, both serving at once** (cloud test) | **22.1 GB** of 24.2 GB |
+
+How v4 works (`risers/router_v4/front.py`):
+
+1. At boot it starts v3 (port 8001) and 8-bit FLUX (port 8002) side by side. Both stay loaded.
+2. Every session opens on v3, and the front passes the client's handshake through.
+3. The front reads the task of the first request. A MolmoSpaces wording stays on v3, byte for byte. Any other
+   wording (RoboLab, the real robot) gets a FLUX session with the same handshake: the front closes the v3 session and
+   relays the rest of the episode to FLUX, swapping the two session IDs in each message.
+4. Sessions of both kinds run at the same time. No model ever waits for another to start.
+
+Building the image:
+
+| Step | How |
+|---|---|
+| Swap FLUX's bf16 weights for the 8-bit ones | `risers/tools/oci_swap_flux_variant.py`: streams the 15 GB FLUX layer, drops the bf16 file, adds the 8-bit files, sets `FLUX_POLICY_SUBFOLDER=variants/gd-fp8r`. No rebuild, no internet in the image |
+| Add the router code as one small layer | `risers/tools/oci_add_layer.py` |
+| Push | `skopeo copy --preserve-digests` from the OCI folder to Docker Hub |
+
+Bugs the cloud tests found before any submission:
+
+| Problem | Fix |
+|---|---|
+| The 8-bit FLUX hung for 2 h 47 min in Triton autotuning on our local RTX 4070 (SM89, which its code marks "not validated") | Tested on an H100 in the cloud instead: ready in about 200 s |
+| v3 crashed with `TypeError: close_push_after` (v4 was built on the image of 19 November, whose v3 code is older than v2's flags) | Added v2's v3 code layer before the router layer (image v4b) |
+| FLUX ran out of memory at start: it measured the GPU's used memory, counted v3's 11 GB as its own context and gave itself 630 MiB | `backend_fit.py`: if the measured context is above 1.5 GB, assume 768 MiB (the GPU is shared with v3). FLUX's cap became 11.5 GB (image v4c) |
+
+### Cloud test of v4: both benchmarks mixed into one container
+
+This test copies the board's set-up: the **pure image** runs on its own H100 VM with `--cpus=14`, and a firewall lets
+the container reach only the private network (no internet). A second VM (L40S) runs both simulators. RoboLab starts
+first (3 tasks × 5 copies), and the 40 MolmoSpaces test episodes (4 streams) start 60 s later, all into the same
+container.
+
+| | v4 | Reference |
+|---|---|---|
+| MolmoSpaces, 40 episodes (v3) | **29/40** | v3 alone: 25–27/40 |
+| RoboLab, 3 tasks × 5 (8-bit FLUX) | **1/15** | bf16 FLUX on the same tasks: 5/11 and 4/10 |
+| Episodes on the wrong model | **0** | v2 on the board: 247 of 320 |
+| Errors (latency, out of memory, crashes) | **0** | |
+| Peak GPU memory | 22.1 GB | limit 24.2 GB |
+
+Routing was right, but RoboLab was far too low. The cause is the protocol: the server sends a session's **client
+settings** (its "ready" message) **before** the client sends the task. So v4 had to give every session v3's settings,
+including the RoboLab sessions served by FLUX:
+
+| Client setting | v3 | FLUX (`droid_retry_1step`) |
+|---|---|---|
+| Action chunk played per call | 0.77 s | **2.2 s** |
+| Next call starts ahead by | 0.2 s | 0.35 s |
+| Camera frame | 640×640 | 640×360 |
+| Retry after a miss | no | **yes** |
+
+With v3's short chunks FLUX made about **3× more calls per episode**. RoboLab counts thinking time against the
+episode, so the arm spent much of each episode waiting. v4 was not submitted.
+
+### Router v5: every session gets FLUX's client settings
+
+v5 (`risers/router_v5/front.py`) opens one FLUX session at boot, captures its ready message, and sends it to every
+client in place of v3's (with v3's session ID put in). So **every session runs FLUX's client settings**, whichever
+model serves it. The open question was whether v3 still works with 2.2 s chunks on MolmoSpaces.
+
+Local test with fake models (`risers/router_v5/test/`): 4 commands per session for both models, all pass. Cloud test,
+the same mixed set-up as v4:
+
+| | **v5** | v4 | Earlier reference |
+|---|---|---|---|
+| **MolmoSpaces total (v3)** | **27/40** | 29/40 | v3 alone: 25–27/40 |
+| Close (DataGen) | 4/5 | | |
+| Close (HardBench) | 5/5 | | |
+| Open (DataGen) | 1/5 | | |
+| Open (HardBench) | 1/5 | | |
+| Pick (HardBench) | 11/14 | | |
+| Pick and place (DROID) | 5/6 | | |
+| **RoboLab total (8-bit FLUX)** | **9/15** | 1/15 | bf16 FLUX, best runs |
+| BBQ sauce in bin | **4/5** | 0/5 | 0/5 and 4/5 |
+| Stack bowls right on left | 4/5 | | 4/5 and 0/5 |
+| Condiments in bin | 1/5 | | 1/1 |
+| Errors | 0 | 0 | |
+| Peak GPU memory | 22.0 GB | 22.1 GB | |
+
+- RoboLab went from 1/15 to **9/15**, the level of the full-size FLUX: the client timing was the cause, not the
+  8-bit weights.
+- MolmoSpaces held at the top of v3's usual range: v3 works with FLUX's longer chunks.
+- Cost of the two mixed tests: $5.43 (v4) and $5.23 (v5), one hour of an H100 and an L40S each.
+
+### Board result of v5 (submission `3075221bae52755`, 26 November)
+
+The board changed before this submission: **`competition.sim_stage_2_v5`** replaced `competition.sim_stage_2`. It has
+four parts instead of two, 210 episodes, one try per task. The total is the mean of MolmoSpaces and RoboLab, each the
+episode-weighted mean of its standard and lab parts.
+
+| Part | Episodes | New to us | **v5** | Model |
+|---|---|---|---|---|
+| MolmoSpaces standard (`molmo.stage_2`) | 50 | no: all 50 are in the old 320 | **0.720** (36/50) | v3 |
+| MolmoSpaces lab (`molmo.lab_v5`) | 55 | yes | **0.273** (15/55) | see below |
+| **MolmoSpaces** | 105 | | **0.486** | |
+| RoboLab standard (`robolab.stage_2`, partial credit) | 50 | 17 old tasks, 33 new | **0.608** (24 done) | FLUX |
+| RoboLab lab (`robolab.lab_v5`) | 55 | yes | **0.455** (25/55) | FLUX |
+| **RoboLab** | 105 | | **0.528** | |
+| **Total** | | | **0.507** | |
+
+| Rank | Team | Total | MolmoSpaces | RoboLab |
+|---|---|---|---|---|
+| 1 | JL_W | **0.571** | 0.543 | **0.600** |
+| 2 | Joki | 0.527 | **0.571** | 0.482 |
+| **3** | **The Risers** | 0.507 | 0.486 | 0.528 |
+| 4 | Chans | 0.504 | 0.552 | 0.456 |
+| – | π0.5 (baseline) | 0.392 | | |
+
+**Did the switch work? Yes.** The platform keeps excerpts of our container's log for each part:
+
+- RoboLab: FLUX served every episode (about 1,900 inference lines). v3 only took part in the handshake (35 connect and
+  disconnect pairs, no policy calls), as designed.
+- MolmoSpaces standard: v3 served the episodes. FLUX only opened its one set-up session.
+- No out-of-memory, crash or timeout lines. GPU memory stayed at 20.7–21.5 GB.
+- The logs are excerpts, so they do not show every episode's route; every route they do show is right.
+
+The same episodes as the earlier submissions, compared:
+
+| MolmoSpaces standard, same 50 episodes | v5 | 25 Nov (0.481) | 19 Nov (0.634) |
+|---|---|---|---|
+| Close (HardBench) | 2/2 | 1/2 | 2/2 |
+| Open (HardBench) | 0/2 | 1/2 | 1/2 |
+| Pick (HardBench) | 5/9 | 4/9 | 3/9 |
+| Pick and place (HardBench) | 9/9 | 8/9 | 8/9 |
+| Close (DataGen) | 2/2 | 2/2 | 2/2 |
+| Open (DataGen) | 0/2 | 0/2 | 0/2 |
+| Pick (DROID) | 9/9 | 9/9 | 9/9 |
+| Pick and place (DROID) | 6/9 | 8/9 | 9/9 |
+| Pick and place, colour | 3/3 | 3/3 | 2/3 |
+| Place next to | 0/3 | 1/3 | 0/3 |
+| **Total** | **36/50** | 37/50 | 36/50 |
+
+All three played v3 here, so they match within the noise.
+
+| RoboLab standard, same 17 tasks | v5 (8-bit FLUX) | 25 Nov (v3) | 19 Nov (bf16 FLUX) |
+|---|---|---|---|
+| BBQ sauce in bin | 0.5 | 0 | **done** |
+| Keyboard out of bin | 0 | 0 | **done** |
+| Pick the orange object | **done** | 0 | **done** |
+| Red dishes in bin | 0.5 | 0 | **done** |
+| Red items in bin | **done** | 0 | **done** |
+| White mug in table centre | **done** | 0.33 | **done** |
+| 5 tasks done by all three | done | done | done |
+| 6 tasks done by none | | | |
+| **Done** | **7/17** | 4/17 | 10/17 |
+| **Mean score** | **0.58** | 0.31 | 0.75 |
+
+FLUX on RoboLab is clearly better than v3 (0.58 against 0.31). The gap to 19 November (0.75) is partly one-try luck and
+possibly the 8-bit weights.
+
+### The new tasks, by type
+
+The lab parts are the same household tasks (DROID-style: "lid off the pan", "move the mug left") in the two simulators.
+
+| Category | MolmoSpaces standard | MolmoSpaces lab | RoboLab standard | RoboLab lab |
+|---|---|---|---|---|
+| Pick up one object | 14/18 | – | – | – |
+| Pick and place into or onto | 18/21 | 2/14 | 7/10 | 7/14 |
+| Take out, or onto the table | – | 4/15 | – | **11/14** |
+| Slide left, right or forward | – | **7/10** | – | 3/9 |
+| Several objects into a bin or box | – | – | 11/27 | – |
+| Two steps ("A, then B") | – | 0/1 | 2/2 | 0/3 |
+| Spatial placement (next to, behind, left of) | 0/3 | 0/2 | 2/4 | 1/1 |
+| Close | 4/4 | | | |
+| Open | **0/4** | | | |
+| Drawers (put in, take out, close) | – | **0/7** | – | 2/6 |
+| Stack or unstack | – | 0/2 | 2/5 | **0/3** |
+| Flip, turn or reorient | – | 2/3 | **0/2** | **0/2** |
+| Lid off, open a book | – | 0/1 | – | 1/3 |
+| **Total** | **36/50** | **15/55** | **24/50** | **25/55** |
+
+The categories are ours, from the task names (`categorise_tasks.py`, with three RoboLab tasks moved by hand: two "A and B in bin" tasks to "several objects", "banana to the bagel plate" to "pick and place"). A few tasks could sit in a different one.
+
+- **Strong on both models:** slides, taking objects out onto the table, simple pick and place.
+- **Weak on both:** drawers (2/13 in the lab parts), stacking and unstacking (2/10 overall), flipping and
+  reorienting, opening, and placing beside something.
+- **The weakest part is MolmoSpaces lab (0.273).** On the 19 lab tasks found in both simulators, FLUX finished 8 in
+  RoboLab and MolmoSpaces finished 4. Only FLUX: cube out of the bowl, cube onto the table, toy onto the plate, lid off
+  the pan, fork into the open drawer. Only MolmoSpaces: flip the plate. The scenes differ, so this is a hint, not proof.
+- **Which model served MolmoSpaces lab is not known.** The router sends only the four fixed MolmoSpaces sentence forms
+  to v3 (`route_rule.py`); every other wording already goes to FLUX. The lab task texts are not public (not in the
+  Positronic code, the MolmoSpaces package or the replay page), and the platform kept no log for that part. So we
+  cannot yet tell whether these episodes ran on v3 or FLUX, nor test a different route for them in the cloud.
+
+Board files: `risers/competition_runs/stage2_1124_1126/` (the `result.json` of every part, the policy log excerpts,
+the board of 26 November, the task categoriser).
 
 ---
 
@@ -1423,14 +1686,12 @@ The official baselines on the board were π0.5 17.5% and MolmoAct2 30.6%. 1st pl
 
 ## Next
 
-1. **Stage 2 (to 13 December):** the router image (0.634, rank 2) is our entry. The last scored stage-2 submission
-   before 13 December is the final entry, so only a better image should replace it.
-2. **MolmoSpaces is now the gap to #1** (0.659 against 0.713): pick-and-place hard, close hard and open tasks.
-3. **The real robot decides the prizes:** v3 solved 0 of 27 real-robot episodes (public models 42%). MolmoBot learned
-   only in simulation; a model trained on real robot data is the way to close this gap. To go to the finale, a team must
-   also beat the best baseline in simulation.
-4. Rule changes on the board tasks are used up: four rule sets since 10 November all scored 208–214, within the noise
-   of v3 (219).
+1. **Stage 2 (to 13 December):** router v5 (0.507, rank 3) is the final entry. Only the last scored submission counts
+   for the final, so only an image that tested better should replace it.
+2. **MolmoSpaces lab is the weakest part (0.273).** Its task texts are not public, so we do not know which model served
+   it (see 24–26 November). If its wordings can be learnt, a route rule for them can be tested.
+3. **Task types weak on both models:** drawers, stacking and unstacking, flipping and reorienting, opening.
+4. **The real robot decides the prizes:** v3 solved 0 of 27 real-robot episodes (public models 42%).
 
 ## Repository layout
 
@@ -1449,6 +1710,12 @@ The official baselines on the board were π0.5 17.5% and MolmoAct2 30.6%. 1st pl
 | `risers/molmobot_image/` | Image build scripts: `build.sh`, `Dockerfile.settings`, and `build_open_close.sh` with `Dockerfile.open_close` (an image with a second action expert) |
 | `risers/competition_runs/` | Submit scripts, board results of every submission (`result.json`, policy logs), `board_by_set.py`, video tools, `board_videos/` (board download, top-5 comparison, wrist-video grip reader) |
 | `risers/router_image/` | The router image of 19 November: `front.py` (port 8000, starts v3, switches to FLUX), `route_rule.py` (the MolmoSpaces wordings), `Dockerfile` and `Dockerfile.flat` (one flat layer, 54.3 GB), `v3_patch/policy.py` (v3 policy + task log line), the cloud build/test and auto-submit scripts |
+| `risers/router_v2/` | Router v2 of 24 November (one model per container; close push for v3, FLUX without speed-up) |
+| `risers/router_v4/` | Router v4 of 25 November: `front.py` (both models loaded, model per session, session ID swap), `route_rule.py`, `flux_server.py`, `code/backend_fit.py` (FLUX memory cap on a shared GPU), `test/` (fake models) |
+| `risers/router_v5/` | Router v5, the final entry of 26 November: v4 + FLUX's ready message (client timing) for every session. Test: `cd positronic; python ../router_v5/test/run_test.py` |
+| `risers/tools/` | Image tools without a rebuild: `oci_swap_flux_variant.py` (bf16 → 8-bit FLUX weights in the image layer), `oci_add_layer.py` (add a code layer), `save_image_oci.py` |
+| `risers/cloud_job/` (v2, v4, v5) | Offline two-VM tests: `create_pair*.sh` (policy VM, H100, internet blocked except the private network; sim VM, L40S), `cloud_v4.sh` / `cloud_v5.sh` and `cloud_v4/`, `cloud_v5/` (`vm_mix.sh`: RoboLab and MolmoSpaces mixed into one container, the server and GPU logs) |
+| `risers/competition_runs/stage2_1124_1126/` | Board results of 24–26 November (`result.json` per part), the v5 policy log excerpts, the board of 26 November, `categorise_tasks.py` |
 | `risers/nebius_train/` | GR00T training scripts (1 November) |
 | `reports/` | Test reports, the report of 10 November (`2026-11-10-changes-since-v3.pdf`, pictures in `images_1110/`), and the charts and pictures of this README for 10–14 November (`images_1116/`, made by `scripts_1116/`) |
 

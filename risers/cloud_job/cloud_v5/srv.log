@@ -1,0 +1,1160 @@
+17:20:51 [router] front on port 8000
+17:20:51 [router] starting v3 on port 8001
+[v3] 17:21:04.465 [INFO] (server.py:49) Loading MolmoBot model /opt/molmobot/MolmoBot-Img-DROID
+[v3] 17:21:08.290 [INFO] (tokenizer.py:130) Padding tokenizer with 267 tokens
+[v3] /opt/molmobot/olmo/data/video_loader.py:55: RuntimeWarning: Mean of empty slice.
+[v3]   return 1 / (self.timestamps[1:] - self.timestamps[:-1]).mean()
+[v3] /v3/positronic/.venv/lib/python3.13/site-packages/numpy/_core/_methods.py:144: RuntimeWarning: invalid value encountered in scalar divide
+[v3]   ret = ret.dtype.type(ret / rcount)
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:171) Built state preprocessor from checkpoint config
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:178) Built action postprocessor from checkpoint config
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:179)   action_key: action
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:180)   action_norm_mode: quantiles
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:181)   repos with stats: ['synthmanip']
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:187)     synthmanip/observation.state/q01: len=8
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:187)     synthmanip/observation.state/q99: len=8
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:187)     synthmanip/action/q01: len=8
+[v3] 17:21:11.308 [INFO] (inference_wrapper.py:187)     synthmanip/action/q99: len=8
+[v3] 17:21:11.308 [INFO] (policy.py:276) ROUTER_TASK ''
+[v3] INFO:     Started server process [57]
+[v3] INFO:     127.0.0.1:59640 - "POST /api/v1/keepalive HTTP/1.1" 200 OK
+17:21:13 [router] v3 ready after 22 s
+17:21:13 [router] starting flux on port 8002
+[flux] FIT: 11658 MiB used on the device is not ours; assume a 768 MiB CUDA context
+[flux] FIT: slice 12800 MiB, CUDA context 768 MiB, PyTorch cap 11520 MiB
+[flux] FIT: text encode on the cpu, 8 CPU threads
+[flux] Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2026.82it/s]
+[flux] 17:21:20.892 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (5s elapsed)
+[flux] 17:21:25.896 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (10s elapsed)
+[flux] 17:21:30.899 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (15s elapsed)
+[flux] 17:21:35.902 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (20s elapsed)
+[flux] Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]Loading weights: 100%|██████████| 713/713 [00:00<00:00, 9226.87it/s]
+[flux] 17:21:40.905 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (25s elapsed)
+[flux] 17:21:45.908 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (30s elapsed)
+[flux] 17:21:50.911 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (35s elapsed)
+[flux] 17:21:55.913 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (40s elapsed)
+[flux] 17:22:00.916 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (45s elapsed)
+[flux] 17:22:05.919 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (50s elapsed)
+[flux] 17:22:10.922 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (55s elapsed)
+[flux] 17:22:15.925 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (60s elapsed)
+[flux] 17:22:20.928 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (65s elapsed)
+[flux] 17:22:25.932 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (70s elapsed)
+[flux] 17:22:30.935 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (75s elapsed)
+[flux] 17:22:35.938 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (80s elapsed)
+[flux] 17:22:40.941 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (85s elapsed)
+[flux] 17:22:45.944 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (90s elapsed)
+[flux] 17:22:50.947 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (95s elapsed)
+[flux] 17:22:55.951 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (100s elapsed)
+[flux] 17:23:00.954 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (105s elapsed)
+[flux] 17:23:05.957 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (110s elapsed)
+[flux] 17:23:10.960 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (115s elapsed)
+[flux] FIT: after an instruction encode: device used 21400 MiB, allocated 9308 MiB, reserved 9666 MiB, peak reserved 9666 MiB
+[flux] 17:23:15.963 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (120s elapsed)
+[flux] 17:23:20.966 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (125s elapsed)
+[flux] 17:23:25.969 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (130s elapsed)
+[flux] 17:23:30.972 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (135s elapsed)
+[flux] 17:23:35.975 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (140s elapsed)
+[flux] 17:23:40.979 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (145s elapsed)
+[flux] 17:23:45.982 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (150s elapsed)
+[flux] 17:23:50.986 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (155s elapsed)
+[flux] 17:23:55.989 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (160s elapsed)
+[flux] 17:24:00.992 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (165s elapsed)
+[flux] 17:24:05.996 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (170s elapsed)
+[flux] 17:24:10.998 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (175s elapsed)
+[flux] 17:24:16.001 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (180s elapsed)
+[flux] 17:24:21.003 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (185s elapsed)
+[flux] 17:24:26.007 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (190s elapsed)
+[flux] 17:24:31.010 [INFO] (server_utils.py:67) Starting FLUX 3 Action backend... (195s elapsed)
+[flux] FIT: overrode num_inference_steps: 4 -> 1
+[flux] FIT: after the load and the warm-up: device used 21910 MiB, allocated 9298 MiB, reserved 9874 MiB, peak reserved 9888 MiB
+[flux] 17:24:32.013 [INFO] (server_utils.py:64) FLUX 3 Action backend ready after 196s
+[flux] 17:24:32.016 [INFO] (roboarena.py:74) Connected to roboarena server, metadata: {'checkpoint': 'black-forest-labs/flux-3-action-droid', 'revision': '3d0887bdc7acee1686b19afac267125d519ff4f1', 'subfolder': 'variants/gd-fp8r', 'serving_setup': {'prepared': True, 'compile_dit': True, 'offload_text_encoder': True, 'warmup_seconds': [170.11752402599996]}, 'slice_mib': 12800, 'text_encode': 'cpu', 'num_inference_steps': 1}
+[flux] FIT: after an instruction encode: device used 21930 MiB, allocated 9308 MiB, reserved 9890 MiB, peak reserved 9908 MiB
+[flux] INFO:     Started server process [130]
+[flux] INFO:     127.0.0.1:44176 - "POST /api/v1/keepalive HTTP/1.1" 200 OK
+17:24:33 [router] flux ready after 200 s
+17:24:33 [router] open: v3 ready, FLUX ready
+[v3] INFO:     127.0.0.1:58204 - "POST /api/v1/keepalive HTTP/1.1" 200 OK
+[v3] INFO:     ('127.0.0.1', 58220) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 58236) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 58244) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 45372) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 45384) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 45072) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 45212) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 37586) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:29:40.055 [INFO] (server.py:205) Connected to ('127.0.0.1', 37586)
+[flux] INFO:     ('127.0.0.1', 50764) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:29:40.056 [INFO] (server.py:205) Connected to ('127.0.0.1', 50764)
+[v3] INFO:     ('127.0.0.1', 37594) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:29:40.058 [INFO] (server.py:205) Connected to ('127.0.0.1', 37594)
+17:29:40 [router] FLUX ready message captured: every session gets FLUX's client stack; keys ['meta', 'protocol_version', 'session_id', 'status']
+[flux] 17:29:40.059 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] 17:29:40.059 [INFO] (server.py:242) Client disconnected
+[v3] INFO:     ('127.0.0.1', 37602) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:29:40.064 [INFO] (server.py:205) Connected to ('127.0.0.1', 37602)
+[v3] INFO:     ('127.0.0.1', 37616) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:29:40.066 [INFO] (server.py:205) Connected to ('127.0.0.1', 37616)
+[v3] INFO:     ('127.0.0.1', 37622) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:29:40.070 [INFO] (server.py:205) Connected to ('127.0.0.1', 37622)
+[flux] INFO:     ('127.0.0.1', 50778) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:29:40.157 [INFO] (server.py:205) Connected to ('127.0.0.1', 50778)
+17:29:40 [router] task 'Put the red BBQ sauce bottles in the grey bin': FLUX ({'v3': 0, 'flux': 1, 'flux_failed': 0})
+[flux] INFO:     ('127.0.0.1', 50786) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:29:40.159 [INFO] (server.py:205) Connected to ('127.0.0.1', 50786)
+[v3] 17:29:40.159 [INFO] (server.py:242) Client disconnected
+17:29:40 [router] task 'Put the red BBQ sauce bottles in the grey bin': FLUX ({'v3': 0, 'flux': 2, 'flux_failed': 0})
+[flux] INFO:     ('127.0.0.1', 50788) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:29:40.161 [INFO] (server.py:205) Connected to ('127.0.0.1', 50788)
+[v3] 17:29:40.161 [INFO] (server.py:242) Client disconnected
+17:29:40 [router] task 'Put the red BBQ sauce bottles in the grey bin': FLUX ({'v3': 0, 'flux': 3, 'flux_failed': 0})
+[v3] 17:29:40.163 [INFO] (server.py:242) Client disconnected
+[flux] INFO:     ('127.0.0.1', 50796) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:29:40.221 [INFO] (server.py:205) Connected to ('127.0.0.1', 50796)
+[flux] INFO:     ('127.0.0.1', 50802) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:29:40.223 [INFO] (server.py:205) Connected to ('127.0.0.1', 50802)
+[v3] 17:29:40.223 [INFO] (server.py:242) Client disconnected
+[v3] 17:29:40.224 [INFO] (server.py:242) Client disconnected
+[flux] 17:29:40.257 [INFO] (server.py:162) Session ab08e9662c1d44d6a4b52d5264be8c1e: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21960 MiB, allocated 9312 MiB, reserved 9916 MiB, peak reserved 9916 MiB
+[flux] 17:29:40.632 [INFO] (server.py:162) Session 578c9ae4c2274ed6be89970b6aad38cb: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:29:40.728 [INFO] (server.py:162) Session 69d990c7e1824d3f9eabb56c75e7fee6: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:29:40.823 [INFO] (server.py:162) Session 15928b362eda4f06b34ca5d1ae12c30d: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:29:40.918 [INFO] (server.py:162) Session 23725f820d204c248fc0fcb9e72ee74b: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[v3] INFO:     ('127.0.0.1', 40204) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[v3] INFO:     ('127.0.0.1', 39946) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:34:22.841 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:35:52.770 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:37:19.087 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:38:31.385 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9313 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:40:00.629 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[v3] INFO:     ('127.0.0.1', 46512) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 46516) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 46520) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 46524) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 46540) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 46548) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:40:17.161 [INFO] (server.py:205) Connected to ('127.0.0.1', 46548)
+[v3] INFO:     ('127.0.0.1', 46560) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:40:17.163 [INFO] (server.py:205) Connected to ('127.0.0.1', 46560)
+[v3] INFO:     ('127.0.0.1', 46564) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:40:17.165 [INFO] (server.py:205) Connected to ('127.0.0.1', 46564)
+[v3] INFO:     ('127.0.0.1', 46580) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:40:17.174 [INFO] (server.py:205) Connected to ('127.0.0.1', 46580)
+[v3] INFO:     ('127.0.0.1', 46582) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:40:17.177 [INFO] (server.py:205) Connected to ('127.0.0.1', 46582)
+[flux] INFO:     ('127.0.0.1', 55084) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:40:17.221 [INFO] (server.py:205) Connected to ('127.0.0.1', 55084)
+[v3] 17:40:17.224 [INFO] (server.py:242) Client disconnected
+[flux] INFO:     ('127.0.0.1', 55092) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:40:17.229 [INFO] (server.py:205) Connected to ('127.0.0.1', 55092)
+[v3] 17:40:17.231 [INFO] (server.py:242) Client disconnected
+[flux] INFO:     ('127.0.0.1', 55094) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:40:17.236 [INFO] (server.py:205) Connected to ('127.0.0.1', 55094)
+[v3] 17:40:17.239 [INFO] (server.py:242) Client disconnected
+[flux] INFO:     ('127.0.0.1', 55102) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:40:17.244 [INFO] (server.py:205) Connected to ('127.0.0.1', 55102)
+[flux] INFO:     ('127.0.0.1', 55108) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:40:17.245 [INFO] (server.py:205) Connected to ('127.0.0.1', 55108)
+[v3] 17:40:17.246 [INFO] (server.py:242) Client disconnected
+[v3] 17:40:17.247 [INFO] (server.py:242) Client disconnected
+[flux] 17:40:17.264 [INFO] (server.py:162) Session 6d99126ea2e34d819619a9ab85e098a0: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21962 MiB, allocated 9316 MiB, reserved 9918 MiB, peak reserved 9918 MiB
+[flux] 17:40:17.629 [INFO] (server.py:162) Session 7910b0f23e214819a6dc9af0ec3b2b9a: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:40:17.725 [INFO] (server.py:162) Session a696861d679d436f85d0a8e3c149fcdf: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:40:17.821 [INFO] (server.py:162) Session 7b89dc1ce512478ab27b96fbe53fd2fe: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:40:17.917 [INFO] (server.py:162) Session a6c12d1bc03e45bd898114a77adf6e5e: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:40:54.230 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:40:55.489 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:40:56.731 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] 17:40:58.925 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9317 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:41:36.596 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[v3] INFO:     ('127.0.0.1', 44134) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 59466) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 59470) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 59476) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 59484) - "WebSocket /" 403
+[v3] INFO:     connection rejected (403 Forbidden)
+[v3] INFO:     ('127.0.0.1', 37602) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:41:52.343 [INFO] (server.py:205) Connected to ('127.0.0.1', 37602)
+[v3] INFO:     ('127.0.0.1', 37604) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:41:52.345 [INFO] (server.py:205) Connected to ('127.0.0.1', 37604)
+[v3] INFO:     ('127.0.0.1', 37620) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:41:52.348 [INFO] (server.py:205) Connected to ('127.0.0.1', 37620)
+[v3] INFO:     ('127.0.0.1', 37626) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:41:52.351 [INFO] (server.py:205) Connected to ('127.0.0.1', 37626)
+[v3] INFO:     ('127.0.0.1', 37628) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:41:52.353 [INFO] (server.py:205) Connected to ('127.0.0.1', 37628)
+[flux] INFO:     ('127.0.0.1', 47008) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:41:52.404 [INFO] (server.py:205) Connected to ('127.0.0.1', 47008)
+[flux] INFO:     ('127.0.0.1', 47016) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[v3] 17:41:52.406 [INFO] (server.py:242) Client disconnected
+[flux] 17:41:52.407 [INFO] (server.py:205) Connected to ('127.0.0.1', 47016)
+[v3] 17:41:52.408 [INFO] (server.py:242) Client disconnected
+[flux] INFO:     ('127.0.0.1', 47028) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:41:52.418 [INFO] (server.py:205) Connected to ('127.0.0.1', 47028)
+[flux] INFO:     ('127.0.0.1', 47044) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:41:52.420 [INFO] (server.py:205) Connected to ('127.0.0.1', 47044)
+[v3] 17:41:52.420 [INFO] (server.py:242) Client disconnected
+[v3] 17:41:52.421 [INFO] (server.py:242) Client disconnected
+[flux] INFO:     ('127.0.0.1', 47046) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 17:41:52.426 [INFO] (server.py:205) Connected to ('127.0.0.1', 47046)
+[v3] 17:41:52.427 [INFO] (server.py:242) Client disconnected
+[flux] 17:41:52.449 [INFO] (server.py:162) Session a6875418df2240d09f80dc679e48767e: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9320 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:41:52.786 [INFO] (server.py:162) Session 6adb086e16a2408a857c543367e32c27: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:41:52.882 [INFO] (server.py:162) Session e5adab18b8464da18fcb19e66ecb9b34: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:41:52.978 [INFO] (server.py:162) Session 75d2130e8ff340c79a91ed81586e9e59: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:41:53.073 [INFO] (server.py:162) Session 0df87e20e547468e9f767e23dfc78c6f: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 21964 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 46806) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:45:17.155 [INFO] (server.py:205) Connected to ('127.0.0.1', 46806)
+[v3] 17:45:17.259 [INFO] (policy.py:276) ROUTER_TASK 'close the table.'
+[v3] INFO:     ('127.0.0.1', 58116) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:45:19.182 [INFO] (server.py:205) Connected to ('127.0.0.1', 58116)
+[v3] 17:45:19.222 [INFO] (policy.py:276) ROUTER_TASK 'pick up the cup.'
+[v3] 17:45:24.877 [INFO] (policy.py:397) Session 93ba03204f554edc94134639294b2624: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:45:29.951 [INFO] (policy.py:468) Session 93f47df47914489ba59765343e3dadb3: close push starts (attempt 1, call 7, direction [1.0, -0.0, 0.0])
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 39734) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:45:41.528 [INFO] (server.py:205) Connected to ('127.0.0.1', 39734)
+[v3] 17:45:41.568 [INFO] (policy.py:276) ROUTER_TASK 'pick up the shaker and place it on the bowl.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 39740) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:45:43.385 [INFO] (server.py:205) Connected to ('127.0.0.1', 39740)
+[v3] 17:45:43.407 [INFO] (policy.py:276) ROUTER_TASK 'open the dresser.'
+[v3] INFO:     ('127.0.0.1', 39746) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:45:43.565 [INFO] (server.py:205) Connected to ('127.0.0.1', 39746)
+[v3] 17:45:43.608 [INFO] (policy.py:276) ROUTER_TASK 'open the table.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:46:03.748 [INFO] (policy.py:397) Session 93ba03204f554edc94134639294b2624: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 39622) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:46:12.974 [INFO] (server.py:205) Connected to ('127.0.0.1', 39622)
+[v3] 17:46:12.995 [INFO] (policy.py:276) ROUTER_TASK 'pick up the bottle and place it on the bowl.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:46:18.791 [INFO] (policy.py:397) Session 93ba03204f554edc94134639294b2624: a close near a miss goes 2 cm deeper first
+[v3] 17:46:24.306 [INFO] (policy.py:419) MolmoBot inference over 100 calls: p50 139 ms, p95 146 ms
+[v3] 17:46:24.306 [INFO] (policy.py:420) Rules so far: {'next step': 0, 'deeper': 3, 'votes': 0, 'vote kept the close': 0, 'close push': 3}
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 55844) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:46:42.642 [INFO] (server.py:205) Connected to ('127.0.0.1', 55844)
+[v3] 17:46:42.660 [INFO] (policy.py:276) ROUTER_TASK 'close the drawer.'
+[v3] INFO:     ('127.0.0.1', 55850) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:46:43.154 [INFO] (server.py:205) Connected to ('127.0.0.1', 55850)
+[v3] 17:46:43.282 [INFO] (policy.py:276) ROUTER_TASK 'pick up the mechanism.'
+[v3] 17:46:52.492 [INFO] (policy.py:468) Session 1163d216de6b4ba3bc2820985512952a: close push starts (attempt 1, call 7, direction [0.85, 0.53, 0.0])
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 44366) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:46:58.210 [INFO] (server.py:205) Connected to ('127.0.0.1', 44366)
+[v3] 17:46:58.228 [INFO] (policy.py:276) ROUTER_TASK 'pick up the small red potato.'
+[v3] INFO:     ('127.0.0.1', 55406) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:46:59.525 [INFO] (server.py:205) Connected to ('127.0.0.1', 55406)
+[v3] 17:46:59.544 [INFO] (policy.py:276) ROUTER_TASK 'close the table.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:47:09.831 [INFO] (policy.py:397) Session 90cf09e769a84032823f3de576b57afb: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:47:10.152 [INFO] (policy.py:397) Session 73957433ee7f41feac05331522d3aecd: a close near a miss goes 2 cm deeper first
+[v3] 17:47:10.195 [INFO] (policy.py:468) Session 1163d216de6b4ba3bc2820985512952a: close push starts (attempt 2, call 18, direction [0.69, 0.72, 0.0])
+[v3] INFO:     ('127.0.0.1', 51194) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:47:18.039 [INFO] (server.py:205) Connected to ('127.0.0.1', 51194)
+[v3] 17:47:18.062 [INFO] (policy.py:276) ROUTER_TASK 'close the white dresser.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:47:28.042 [INFO] (policy.py:468) Session 1163d216de6b4ba3bc2820985512952a: close push starts (attempt 3, call 29, direction [0.74, 0.67, 0.0])
+[v3] INFO:     ('127.0.0.1', 40630) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:47:28.730 [INFO] (server.py:205) Connected to ('127.0.0.1', 40630)
+[v3] 17:47:28.748 [INFO] (policy.py:276) ROUTER_TASK 'open the dresser.'
+[v3] INFO:     ('127.0.0.1', 58942) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:47:34.439 [INFO] (server.py:205) Connected to ('127.0.0.1', 58942)
+[v3] 17:47:34.458 [INFO] (policy.py:276) ROUTER_TASK 'pick up the knife and place it on the bowl.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:47:37.809 [INFO] (policy.py:419) MolmoBot inference over 100 calls: p50 139 ms, p95 143 ms
+[v3] 17:47:37.809 [INFO] (policy.py:420) Rules so far: {'next step': 0, 'deeper': 5, 'votes': 0, 'vote kept the close': 0, 'close push': 12}
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 44056) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:47:50.856 [INFO] (server.py:205) Connected to ('127.0.0.1', 44056)
+[v3] 17:47:50.875 [INFO] (policy.py:276) ROUTER_TASK 'close the brown wooden desk.'
+[v3] 17:47:51.197 [INFO] (policy.py:397) Session 73957433ee7f41feac05331522d3aecd: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 44064) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:47:56.065 [INFO] (server.py:205) Connected to ('127.0.0.1', 44064)
+[v3] 17:47:56.083 [INFO] (policy.py:276) ROUTER_TASK 'close the dresser.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:48:11.048 [INFO] (policy.py:468) Session a64ff061ea4b4ef7aea37d29f00595eb: close push starts (attempt 1, call 7, direction [1.0, -0.03, 0.0])
+[v3] 17:48:14.375 [INFO] (policy.py:397) Session 73957433ee7f41feac05331522d3aecd: a close near a miss goes 2 cm deeper first
+[v3] 17:48:15.293 [INFO] (policy.py:468) Session 631cf288e1ee48dc87b716b528dcb4b9: close push starts (attempt 1, call 7, direction [0.98, -0.2, 0.0])
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 36996) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:48:18.898 [INFO] (server.py:205) Connected to ('127.0.0.1', 36996)
+[v3] 17:48:18.917 [INFO] (policy.py:276) ROUTER_TASK 'close the dresser.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 37000) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:48:22.157 [INFO] (server.py:205) Connected to ('127.0.0.1', 37000)
+[v3] 17:48:22.174 [INFO] (policy.py:276) ROUTER_TASK 'open the desk.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:48:38.113 [INFO] (policy.py:468) Session 4cad3dbadbb94aa4a081d490aa82fa36: close push starts (attempt 1, call 9, direction [0.96, 0.27, 0.0])
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:48:56.904 [INFO] (policy.py:468) Session 4cad3dbadbb94aa4a081d490aa82fa36: close push starts (attempt 2, call 17, direction [0.96, 0.29, 0.0])
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:49:01.596 [INFO] (policy.py:397) Session e9c6e2cf70ac435394ab44f2e25f1d95: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:49:14.323 [INFO] (policy.py:419) MolmoBot inference over 100 calls: p50 139 ms, p95 143 ms
+[v3] 17:49:14.323 [INFO] (policy.py:420) Rules so far: {'next step': 0, 'deeper': 8, 'votes': 0, 'vote kept the close': 0, 'close push': 21}
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:49:14.923 [INFO] (policy.py:397) Session e9c6e2cf70ac435394ab44f2e25f1d95: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 55036) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:49:19.238 [INFO] (server.py:205) Connected to ('127.0.0.1', 55036)
+[v3] 17:49:19.256 [INFO] (policy.py:276) ROUTER_TASK 'pick up the screwdriver.'
+[v3] INFO:     ('127.0.0.1', 55040) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:49:19.650 [INFO] (server.py:205) Connected to ('127.0.0.1', 55040)
+[v3] 17:49:19.669 [INFO] (policy.py:276) ROUTER_TASK 'close the drawer.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 55056) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:49:27.368 [INFO] (server.py:205) Connected to ('127.0.0.1', 55056)
+[v3] 17:49:27.390 [INFO] (policy.py:276) ROUTER_TASK 'open the dresser.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 35180) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:49:47.511 [INFO] (server.py:205) Connected to ('127.0.0.1', 35180)
+[v3] 17:49:47.591 [INFO] (policy.py:276) ROUTER_TASK 'open the wooden table.'
+[v3] 17:49:54.034 [INFO] (policy.py:397) Session 4e27dcbda3c34ef3bb97fe861bebe03f: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 36764) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:50:12.776 [INFO] (server.py:205) Connected to ('127.0.0.1', 36764)
+[v3] 17:50:12.794 [INFO] (policy.py:276) ROUTER_TASK 'pick up the juicer.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:50:18.999 [INFO] (policy.py:419) MolmoBot inference over 100 calls: p50 140 ms, p95 145 ms
+[v3] 17:50:18.999 [INFO] (policy.py:420) Rules so far: {'next step': 0, 'deeper': 10, 'votes': 0, 'vote kept the close': 0, 'close push': 21}
+[v3] INFO:     ('127.0.0.1', 46816) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:50:23.281 [INFO] (server.py:205) Connected to ('127.0.0.1', 46816)
+[v3] 17:50:23.301 [INFO] (policy.py:276) ROUTER_TASK 'close the drawer.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:50:29.276 [INFO] (policy.py:397) Session 6df8e738c7f8481abab51c5aaca9594b: a close near a miss goes 2 cm deeper first
+[v3] INFO:     ('127.0.0.1', 37890) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:50:38.325 [INFO] (server.py:205) Connected to ('127.0.0.1', 37890)
+[v3] 17:50:38.343 [INFO] (policy.py:276) ROUTER_TASK 'close the drawer.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 35182) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:50:43.981 [INFO] (server.py:205) Connected to ('127.0.0.1', 35182)
+[v3] 17:50:43.999 [INFO] (policy.py:276) ROUTER_TASK 'open the dresser.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 42704) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:50:54.299 [INFO] (server.py:205) Connected to ('127.0.0.1', 42704)
+[v3] 17:50:54.318 [INFO] (policy.py:276) ROUTER_TASK 'pick up the shaker and place it on the bowl.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:50:56.055 [INFO] (policy.py:397) Session 6df8e738c7f8481abab51c5aaca9594b: a close near a miss goes 2 cm deeper first
+[v3] INFO:     ('127.0.0.1', 42712) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:50:57.001 [INFO] (server.py:205) Connected to ('127.0.0.1', 42712)
+[v3] 17:50:57.019 [INFO] (policy.py:276) ROUTER_TASK 'open the wooden table.'
+[v3] 17:51:05.995 [INFO] (policy.py:397) Session 6df8e738c7f8481abab51c5aaca9594b: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 59288) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:51:21.155 [INFO] (server.py:205) Connected to ('127.0.0.1', 59288)
+[v3] 17:51:21.176 [INFO] (policy.py:276) ROUTER_TASK 'pick up the kettle.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:51:29.336 [INFO] (policy.py:397) Session 58f93aae6ae748c1921511a808331cab: a close near a miss goes 2 cm deeper first
+[v3] 17:51:34.882 [INFO] (policy.py:397) Session 58f93aae6ae748c1921511a808331cab: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:51:39.721 [INFO] (policy.py:419) MolmoBot inference over 100 calls: p50 139 ms, p95 144 ms
+[v3] 17:51:39.721 [INFO] (policy.py:420) Rules so far: {'next step': 0, 'deeper': 15, 'votes': 0, 'vote kept the close': 0, 'close push': 21}
+[v3] INFO:     ('127.0.0.1', 51252) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:51:47.876 [INFO] (server.py:205) Connected to ('127.0.0.1', 51252)
+[v3] 17:51:47.894 [INFO] (policy.py:276) ROUTER_TASK 'pick up the white stopwatch.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 49648) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:51:51.486 [INFO] (server.py:205) Connected to ('127.0.0.1', 49648)
+[v3] 17:51:51.558 [INFO] (policy.py:276) ROUTER_TASK 'pick up the egg.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:52:09.132 [INFO] (policy.py:397) Session dd0eca93ac83436aab7fc3bf08322d58: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:52:20.466 [INFO] (policy.py:397) Session e476289240a24cd0bb5a930bd9f43e55: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:52:31.959 [INFO] (policy.py:397) Session e476289240a24cd0bb5a930bd9f43e55: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:52:35.981 [INFO] (policy.py:397) Session dd0eca93ac83436aab7fc3bf08322d58: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 60748) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:52:49.319 [INFO] (server.py:205) Connected to ('127.0.0.1', 60748)
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:52:49.339 [INFO] (policy.py:276) ROUTER_TASK 'open the wooden table.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 60760) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:52:51.733 [INFO] (server.py:205) Connected to ('127.0.0.1', 60760)
+[v3] 17:52:51.752 [INFO] (policy.py:276) ROUTER_TASK 'pick up the ladle and place it on the bowl.'
+[v3] 17:52:54.173 [INFO] (policy.py:397) Session dd0eca93ac83436aab7fc3bf08322d58: a close near a miss goes 2 cm deeper first
+[v3] 17:52:57.851 [INFO] (policy.py:419) MolmoBot inference over 100 calls: p50 140 ms, p95 148 ms
+[v3] 17:52:57.851 [INFO] (policy.py:420) Rules so far: {'next step': 0, 'deeper': 20, 'votes': 0, 'vote kept the close': 0, 'close push': 21}
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 48452) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:53:02.097 [INFO] (server.py:205) Connected to ('127.0.0.1', 48452)
+[v3] 17:53:02.117 [INFO] (policy.py:276) ROUTER_TASK 'open the desk.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 48468) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:53:05.238 [INFO] (server.py:205) Connected to ('127.0.0.1', 48468)
+[v3] 17:53:05.258 [INFO] (policy.py:276) ROUTER_TASK 'pick up the bottle.'
+[v3] 17:53:08.070 [INFO] (policy.py:410) Session 8ead2ffe391242c2baa6141019710e3b: the arm is still and the gripper is open, task now 'pick up the ladle.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 46586) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:53:40.012 [INFO] (server.py:205) Connected to ('127.0.0.1', 46586)
+[v3] 17:53:40.031 [INFO] (policy.py:276) ROUTER_TASK 'pick up the red skull key.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:53:55.718 [INFO] (policy.py:419) MolmoBot inference over 100 calls: p50 140 ms, p95 144 ms
+[v3] 17:53:55.718 [INFO] (policy.py:420) Rules so far: {'next step': 0, 'deeper': 20, 'votes': 0, 'vote kept the close': 0, 'close push': 21}
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 47044) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:54:00.965 [INFO] (server.py:205) Connected to ('127.0.0.1', 47044)
+[v3] 17:54:00.984 [INFO] (policy.py:276) ROUTER_TASK 'pick up the mug and place it on the bowl.'
+[v3] 17:54:07.160 [INFO] (policy.py:397) Session c21077a615724998ad29956b5ce0ef57: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 37210) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:54:25.393 [INFO] (server.py:205) Connected to ('127.0.0.1', 37210)
+[v3] 17:54:25.412 [INFO] (policy.py:276) ROUTER_TASK 'pick up the grenade.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 32812) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:54:42.867 [INFO] (server.py:205) Connected to ('127.0.0.1', 32812)
+[v3] 17:54:42.885 [INFO] (policy.py:276) ROUTER_TASK 'pick up the brown potato.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 36682) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:55:04.760 [INFO] (server.py:205) Connected to ('127.0.0.1', 36682)
+[v3] 17:55:04.788 [INFO] (policy.py:276) ROUTER_TASK 'pick up the brown pinecone keychain.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:55:24.960 [INFO] (policy.py:397) Session 00746ba92a63486586a73e96cc33a131: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] INFO:     ('127.0.0.1', 46834) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 17:55:46.133 [INFO] (server.py:205) Connected to ('127.0.0.1', 46834)
+[v3] 17:55:46.152 [INFO] (policy.py:276) ROUTER_TASK 'pick up the comb.'
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:56:09.505 [INFO] (policy.py:397) Session 00746ba92a63486586a73e96cc33a131: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[v3] 17:56:46.683 [INFO] (policy.py:397) Session 43a10b336fb4405da1972aa90d9b3d44: a close near a miss goes 2 cm deeper first
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 17:58:02.020 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] FIT: after an instruction encode: device used 22044 MiB, allocated 9321 MiB, reserved 9920 MiB, peak reserved 9920 MiB
+[flux] 18:04:36.953 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] 18:04:36.955 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] 18:04:36.966 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] 18:04:36.995 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}

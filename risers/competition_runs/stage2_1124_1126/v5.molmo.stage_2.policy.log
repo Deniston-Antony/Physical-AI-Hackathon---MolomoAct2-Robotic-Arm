@@ -1,0 +1,47 @@
+[v3] INFO:     127.0.0.1:46056 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     ('127.0.0.1', 46070) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:14:15.338 [INFO] (server.py:205) Connected to ('127.0.0.1', 46070)
+[flux] INFO:     ('127.0.0.1', 53628) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 01:14:15.340 [INFO] (server.py:205) Connected to ('127.0.0.1', 53628)
+01:14:15 [router] FLUX ready message captured: every session gets FLUX's client stack; keys ['meta', 'protocol_version', 'session_id', 'status']
+[flux] 01:14:15.349 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 0, 'changed closes': 0, 'fast chunks': 0}
+[flux] 01:14:15.349 [INFO] (server.py:242) Client disconnected
+[v3] 01:14:15.425 [INFO] (policy.py:276) ROUTER_TASK 'pick up the cream candle.'
+[v3] INFO:     ('127.0.0.1', 46084) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:14:19.489 [INFO] (server.py:205) Connected to ('127.0.0.1', 46084)
+[v3] 01:14:19.527 [INFO] (policy.py:276) ROUTER_TASK 'pick up the white mug and place it on the bowl.'
+[v3] INFO:     ('127.0.0.1', 41996) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:14:23.382 [INFO] (server.py:205) Connected to ('127.0.0.1', 41996)
+[v3] 01:14:23.427 [INFO] (policy.py:276) ROUTER_TASK 'pick up the bottle and place it on the bowl.'
+[v3] INFO:     ('127.0.0.1', 42008) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:14:27.729 [INFO] (server.py:205) Connected to ('127.0.0.1', 42008)
+[v3] 01:14:27.768 [INFO] (policy.py:276) ROUTER_TASK 'pick up the spoon.'
+[v3] INFO:     ('127.0.0.1', 42014) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:14:27.775 [INFO] (server.py:205) Connected to ('127.0.0.1', 42014)
+[v3] 01:14:27.977 [INFO] (policy.py:276) ROUTER_TASK 'pick up the shaker.'
+[v3] 01:14:29.452 [INFO] (policy.py:397) Session 08c3e358159142e4ac3e452f18394d7b: a close near a miss goes 2 cm deeper first
+[v3] INFO:     127.0.0.1:42024 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] 01:14:31.485 [INFO] (policy.py:397) Session b75ca9d0c9ce470e9a97beca7b2aead7: a close near a miss goes 2 cm deeper first
+[v3] 01:14:39.792 [INFO] (policy.py:397) Session 0e4cca6787034bd4ab9a8ec9196d4628: a close near a miss goes 2 cm deeper first
+[v3] INFO:     ('127.0.0.1', 54712) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:14:44.869 [INFO] (server.py:205) Connected to ('127.0.0.1', 54712)
+[v3] 01:14:44.907 [INFO] (policy.py:276) ROUTER_TASK 'pick up the wheel.'
+[v3] 01:14:45.301 [INFO] (policy.py:397) Session b75ca9d0c9ce470e9a97beca7b2aead7: a close near a miss goes 2 cm deeper first
+[v3] INFO:     127.0.0.1:54728 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     127.0.0.1:47080 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     ('127.0.0.1', 57812) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:15:12.320 [INFO] (server.py:205) Connected to ('127.0.0.1', 57812)
+[v3] 01:15:12.441 [INFO] (policy.py:276) ROUTER_TASK 'pick up the tissue and place it on the bowl.'
+[v3] INFO:     ('127.0.0.1', 57828) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 01:15:18.132 [INFO] (server.py:205) Connected to ('127.0.0.1', 57828)
+[v3] 01:15:18.169 [INFO] (policy.py:276) ROUTER_TASK 'pick up the metal component and place it on the metal tin.'
+[v3] INFO:     127.0.0.1:57842 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
