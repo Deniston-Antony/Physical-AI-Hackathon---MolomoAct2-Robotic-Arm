@@ -1,0 +1,1913 @@
+{
+ "title": "Combined — d2504d",
+ "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/",
+ "about": [
+  {
+   "key": "board",
+   "label": "Board",
+   "value": "competition.sim_stage_2_v5"
+  },
+  {
+   "key": "eval",
+   "label": "Eval",
+   "value": "competition.sim_stage_2_v5"
+  },
+  {
+   "key": "tag",
+   "label": "Tag",
+   "value": "d2504d"
+  },
+  {
+   "key": "submission_id",
+   "label": "Submission",
+   "value": "5130bcf58c89c42c"
+  },
+  {
+   "key": "primary_score",
+   "label": "total",
+   "value": 0.5519682543618338
+  }
+ ],
+ "columns": [
+  {
+   "key": "task",
+   "label": "Task"
+  },
+  {
+   "key": "outcome",
+   "label": "Outcome"
+  }
+ ],
+ "episodes": [
+  {
+   "index": 0,
+   "values": {
+    "task": "Put the banana in the basket",
+    "outcome": "Success"
+   },
+   "duration_s": 43.362,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/0/image.exterior.mp4",
+     "src": "episodes/0/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 43.362
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/0/image.exterior_2.mp4",
+     "src": "episodes/0/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 43.362
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/0/image.wrist.mp4",
+     "src": "episodes/0/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 43.362
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "values": {
+    "task": "Put the cube in the drawer and close the drawer",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/1/image.exterior.mp4",
+     "src": "episodes/1/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/1/image.exterior_2.mp4",
+     "src": "episodes/1/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/1/image.wrist.mp4",
+     "src": "episodes/1/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "values": {
+    "task": "Remove the blocks from the bowl and put them on the table",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/2/image.exterior.mp4",
+     "src": "episodes/2/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/2/image.exterior_2.mp4",
+     "src": "episodes/2/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/2/image.wrist.mp4",
+     "src": "episodes/2/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "values": {
+    "task": "Remove the banana from the bowl",
+    "outcome": "Success"
+   },
+   "duration_s": 38.808,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/3/image.exterior.mp4",
+     "src": "episodes/3/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 38.808
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/3/image.exterior_2.mp4",
+     "src": "episodes/3/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 38.808
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/3/image.wrist.mp4",
+     "src": "episodes/3/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 38.808
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "values": {
+    "task": "Remove the pen from the cup and put the pen on the book",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/4/image.exterior.mp4",
+     "src": "episodes/4/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/4/image.exterior_2.mp4",
+     "src": "episodes/4/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/4/image.wrist.mp4",
+     "src": "episodes/4/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "values": {
+    "task": "Put the marker beside the mug",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 150.084,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/5/image.exterior.mp4",
+     "src": "episodes/5/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 150.084
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/5/image.exterior_2.mp4",
+     "src": "episodes/5/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 150.084
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/5/image.wrist.mp4",
+     "src": "episodes/5/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 150.084
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "values": {
+    "task": "Pick up the toy and put it on the plate",
+    "outcome": "Success"
+   },
+   "duration_s": 23.628,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/6/image.exterior.mp4",
+     "src": "episodes/6/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 23.628
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/6/image.exterior_2.mp4",
+     "src": "episodes/6/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 23.628
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/6/image.wrist.mp4",
+     "src": "episodes/6/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 23.628
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "values": {
+    "task": "Put the blue cup on the tray",
+    "outcome": "Success"
+   },
+   "duration_s": 29.37,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/7/image.exterior.mp4",
+     "src": "episodes/7/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 29.37
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/7/image.exterior_2.mp4",
+     "src": "episodes/7/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 29.37
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/7/image.wrist.mp4",
+     "src": "episodes/7/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 29.37
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "values": {
+    "task": "Move the bowl to the right",
+    "outcome": "Success"
+   },
+   "duration_s": 14.784,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/8/image.exterior.mp4",
+     "src": "episodes/8/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 14.784
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/8/image.exterior_2.mp4",
+     "src": "episodes/8/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 14.784
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/8/image.wrist.mp4",
+     "src": "episodes/8/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 14.784
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "values": {
+    "task": "Put the cup in the drawer",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 200.112,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/9/image.exterior.mp4",
+     "src": "episodes/9/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 200.112
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/9/image.exterior_2.mp4",
+     "src": "episodes/9/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 200.112
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/9/image.wrist.mp4",
+     "src": "episodes/9/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 200.112
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "values": {
+    "task": "Remove the lid from the pan",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/10/image.exterior.mp4",
+     "src": "episodes/10/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/10/image.exterior_2.mp4",
+     "src": "episodes/10/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/10/image.wrist.mp4",
+     "src": "episodes/10/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "values": {
+    "task": "Pick up the marker and put it on the right side of the table",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/11/image.exterior.mp4",
+     "src": "episodes/11/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/11/image.exterior_2.mp4",
+     "src": "episodes/11/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/11/image.wrist.mp4",
+     "src": "episodes/11/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "values": {
+    "task": "Put the pen in the bowl",
+    "outcome": "Success"
+   },
+   "duration_s": 77.088,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/12/image.exterior.mp4",
+     "src": "episodes/12/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 77.088
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/12/image.exterior_2.mp4",
+     "src": "episodes/12/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 77.088
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/12/image.wrist.mp4",
+     "src": "episodes/12/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 77.088
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "values": {
+    "task": "Take the marker out of the mug and put it on the table",
+    "outcome": "Success"
+   },
+   "duration_s": 75.174,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/13/image.exterior.mp4",
+     "src": "episodes/13/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 75.174
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/13/image.exterior_2.mp4",
+     "src": "episodes/13/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 75.174
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/13/image.wrist.mp4",
+     "src": "episodes/13/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 75.174
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "values": {
+    "task": "Flip the cup over",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/14/image.exterior.mp4",
+     "src": "episodes/14/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/14/image.exterior_2.mp4",
+     "src": "episodes/14/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/14/image.wrist.mp4",
+     "src": "episodes/14/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "values": {
+    "task": "Turn the marker to the right",
+    "outcome": "Success"
+   },
+   "duration_s": 38.544,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/15/image.exterior.mp4",
+     "src": "episodes/15/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 38.544
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/15/image.exterior_2.mp4",
+     "src": "episodes/15/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 38.544
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/15/image.wrist.mp4",
+     "src": "episodes/15/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 38.544
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "values": {
+    "task": "Move the box to the left",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/16/image.exterior.mp4",
+     "src": "episodes/16/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/16/image.exterior_2.mp4",
+     "src": "episodes/16/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/16/image.wrist.mp4",
+     "src": "episodes/16/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "values": {
+    "task": "Put the fork inside the open drawer",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 160.116,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/17/image.exterior.mp4",
+     "src": "episodes/17/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 160.116
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/17/image.exterior_2.mp4",
+     "src": "episodes/17/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 160.116
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/17/image.wrist.mp4",
+     "src": "episodes/17/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 160.116
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "values": {
+    "task": "Place the cube on the table",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 200.112,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/18/image.exterior.mp4",
+     "src": "episodes/18/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 200.112
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/18/image.exterior_2.mp4",
+     "src": "episodes/18/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 200.112
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/18/image.wrist.mp4",
+     "src": "episodes/18/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 200.112
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "values": {
+    "task": "Take the pen out of the glass and put it on the table",
+    "outcome": "Success"
+   },
+   "duration_s": 111.54,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/19/image.exterior.mp4",
+     "src": "episodes/19/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 111.54
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/19/image.exterior_2.mp4",
+     "src": "episodes/19/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 111.54
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/19/image.wrist.mp4",
+     "src": "episodes/19/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 111.54
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "values": {
+    "task": "Close the top drawer",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/20/image.exterior.mp4",
+     "src": "episodes/20/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/20/image.exterior_2.mp4",
+     "src": "episodes/20/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/20/image.wrist.mp4",
+     "src": "episodes/20/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "values": {
+    "task": "Put the spoon in the cup, then put the spoon on the table",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/21/image.exterior.mp4",
+     "src": "episodes/21/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/21/image.exterior_2.mp4",
+     "src": "episodes/21/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/21/image.wrist.mp4",
+     "src": "episodes/21/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "values": {
+    "task": "Put the bottle on the tray",
+    "outcome": "Success"
+   },
+   "duration_s": 71.544,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/22/image.exterior.mp4",
+     "src": "episodes/22/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 71.544
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/22/image.exterior_2.mp4",
+     "src": "episodes/22/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 71.544
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/22/image.wrist.mp4",
+     "src": "episodes/22/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 71.544
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "values": {
+    "task": "Move the marker to the left",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 230.076,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/23/image.exterior.mp4",
+     "src": "episodes/23/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/23/image.exterior_2.mp4",
+     "src": "episodes/23/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/23/image.wrist.mp4",
+     "src": "episodes/23/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "values": {
+    "task": "Pick up the bottle from the box and put it on the table",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/24/image.exterior.mp4",
+     "src": "episodes/24/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/24/image.exterior_2.mp4",
+     "src": "episodes/24/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/24/image.wrist.mp4",
+     "src": "episodes/24/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "values": {
+    "task": "Put the knife in the drawer",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 230.076,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/25/image.exterior.mp4",
+     "src": "episodes/25/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/25/image.exterior_2.mp4",
+     "src": "episodes/25/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/25/image.wrist.mp4",
+     "src": "episodes/25/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "values": {
+    "task": "Put the orange block on top of the green block",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/26/image.exterior.mp4",
+     "src": "episodes/26/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/26/image.exterior_2.mp4",
+     "src": "episodes/26/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/26/image.wrist.mp4",
+     "src": "episodes/26/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "values": {
+    "task": "Stack the cups",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/27/image.exterior.mp4",
+     "src": "episodes/27/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/27/image.exterior_2.mp4",
+     "src": "episodes/27/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/27/image.wrist.mp4",
+     "src": "episodes/27/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "values": {
+    "task": "Pick up the screwdriver from the cup and put it on the table",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 230.076,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/28/image.exterior.mp4",
+     "src": "episodes/28/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/28/image.exterior_2.mp4",
+     "src": "episodes/28/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/28/image.wrist.mp4",
+     "src": "episodes/28/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "values": {
+    "task": "Put the bottle on top of the book",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/29/image.exterior.mp4",
+     "src": "episodes/29/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/29/image.exterior_2.mp4",
+     "src": "episodes/29/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/29/image.wrist.mp4",
+     "src": "episodes/29/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "values": {
+    "task": "Move the mug to the left",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 140.118,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/30/image.exterior.mp4",
+     "src": "episodes/30/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 140.118
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/30/image.exterior_2.mp4",
+     "src": "episodes/30/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 140.118
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/30/image.wrist.mp4",
+     "src": "episodes/30/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 140.118
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "values": {
+    "task": "Take the banana and put it on the table",
+    "outcome": "Success"
+   },
+   "duration_s": 133.386,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/31/image.exterior.mp4",
+     "src": "episodes/31/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 133.386
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/31/image.exterior_2.mp4",
+     "src": "episodes/31/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 133.386
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/31/image.wrist.mp4",
+     "src": "episodes/31/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 133.386
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "values": {
+    "task": "Put the screwdriver in the drawer and close it",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/32/image.exterior.mp4",
+     "src": "episodes/32/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/32/image.exterior_2.mp4",
+     "src": "episodes/32/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/32/image.wrist.mp4",
+     "src": "episodes/32/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "values": {
+    "task": "Pick a Rubik's cube from the storage box and put it on the table",
+    "outcome": "Success"
+   },
+   "duration_s": 68.508,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/33/image.exterior.mp4",
+     "src": "episodes/33/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 68.508
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/33/image.exterior_2.mp4",
+     "src": "episodes/33/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 68.508
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/33/image.wrist.mp4",
+     "src": "episodes/33/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 68.508
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "values": {
+    "task": "Move the mug to the right",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 230.076,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/34/image.exterior.mp4",
+     "src": "episodes/34/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/34/image.exterior_2.mp4",
+     "src": "episodes/34/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/34/image.wrist.mp4",
+     "src": "episodes/34/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "values": {
+    "task": "Remove the sponge from the drawer",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/35/image.exterior.mp4",
+     "src": "episodes/35/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/35/image.exterior_2.mp4",
+     "src": "episodes/35/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/35/image.wrist.mp4",
+     "src": "episodes/35/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "values": {
+    "task": "Remove the cube from the basket",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/36/image.exterior.mp4",
+     "src": "episodes/36/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/36/image.exterior_2.mp4",
+     "src": "episodes/36/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/36/image.wrist.mp4",
+     "src": "episodes/36/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "values": {
+    "task": "Move the pan to the left",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/37/image.exterior.mp4",
+     "src": "episodes/37/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/37/image.exterior_2.mp4",
+     "src": "episodes/37/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/37/image.wrist.mp4",
+     "src": "episodes/37/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "values": {
+    "task": "Put the yellow block in the blue cup",
+    "outcome": "Success"
+   },
+   "duration_s": 67.65,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/38/image.exterior.mp4",
+     "src": "episodes/38/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 67.65
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/38/image.exterior_2.mp4",
+     "src": "episodes/38/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 67.65
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/38/image.wrist.mp4",
+     "src": "episodes/38/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 67.65
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "values": {
+    "task": "Place the cup on the notebook",
+    "outcome": "Success"
+   },
+   "duration_s": 32.01,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/39/image.exterior.mp4",
+     "src": "episodes/39/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 32.01
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/39/image.exterior_2.mp4",
+     "src": "episodes/39/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 32.01
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/39/image.wrist.mp4",
+     "src": "episodes/39/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 32.01
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "values": {
+    "task": "Move the spoon to the left",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/40/image.exterior.mp4",
+     "src": "episodes/40/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/40/image.exterior_2.mp4",
+     "src": "episodes/40/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/40/image.wrist.mp4",
+     "src": "episodes/40/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "values": {
+    "task": "Remove the red cup from the box",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/41/image.exterior.mp4",
+     "src": "episodes/41/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/41/image.exterior_2.mp4",
+     "src": "episodes/41/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/41/image.wrist.mp4",
+     "src": "episodes/41/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "values": {
+    "task": "Put the knife in the cup",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/42/image.exterior.mp4",
+     "src": "episodes/42/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/42/image.exterior_2.mp4",
+     "src": "episodes/42/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/42/image.wrist.mp4",
+     "src": "episodes/42/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "values": {
+    "task": "Move the spoon to the right",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/43/image.exterior.mp4",
+     "src": "episodes/43/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/43/image.exterior_2.mp4",
+     "src": "episodes/43/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/43/image.wrist.mp4",
+     "src": "episodes/43/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "values": {
+    "task": "Put the marker in the bowl",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 230.076,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/44/image.exterior.mp4",
+     "src": "episodes/44/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/44/image.exterior_2.mp4",
+     "src": "episodes/44/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/44/image.wrist.mp4",
+     "src": "episodes/44/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "values": {
+    "task": "Move the toy to the left",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/45/image.exterior.mp4",
+     "src": "episodes/45/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/45/image.exterior_2.mp4",
+     "src": "episodes/45/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/45/image.wrist.mp4",
+     "src": "episodes/45/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "values": {
+    "task": "Remove the mug from the box and put it on the table",
+    "outcome": "Success"
+   },
+   "duration_s": 43.164,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/46/image.exterior.mp4",
+     "src": "episodes/46/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 43.164
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/46/image.exterior_2.mp4",
+     "src": "episodes/46/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 43.164
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/46/image.wrist.mp4",
+     "src": "episodes/46/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 43.164
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "values": {
+    "task": "Put the cube in the bowl",
+    "outcome": "Success"
+   },
+   "duration_s": 45.21,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/47/image.exterior.mp4",
+     "src": "episodes/47/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 45.21
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/47/image.exterior_2.mp4",
+     "src": "episodes/47/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 45.21
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/47/image.wrist.mp4",
+     "src": "episodes/47/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 45.21
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "values": {
+    "task": "Unstack the boxes on the table",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/48/image.exterior.mp4",
+     "src": "episodes/48/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/48/image.exterior_2.mp4",
+     "src": "episodes/48/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/48/image.wrist.mp4",
+     "src": "episodes/48/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "values": {
+    "task": "Put the yellow block in the cup",
+    "outcome": "Success"
+   },
+   "duration_s": 31.614,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/49/image.exterior.mp4",
+     "src": "episodes/49/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 31.614
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/49/image.exterior_2.mp4",
+     "src": "episodes/49/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 31.614
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/49/image.wrist.mp4",
+     "src": "episodes/49/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 31.614
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "values": {
+    "task": "Flip over the plate",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/50/image.exterior.mp4",
+     "src": "episodes/50/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/50/image.exterior_2.mp4",
+     "src": "episodes/50/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/50/image.wrist.mp4",
+     "src": "episodes/50/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  },
+  {
+   "index": 51,
+   "values": {
+    "task": "Take the Rubik's cube out of the bowl and put it on the table",
+    "outcome": "Success"
+   },
+   "duration_s": 104.874,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/51/image.exterior.mp4",
+     "src": "episodes/51/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 104.874
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/51/image.exterior_2.mp4",
+     "src": "episodes/51/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 104.874
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/51/image.wrist.mp4",
+     "src": "episodes/51/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 104.874
+    }
+   ]
+  },
+  {
+   "index": 52,
+   "values": {
+    "task": "Place the mug at the center of the table",
+    "outcome": "Ran out of time"
+   },
+   "duration_s": 230.076,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/52/image.exterior.mp4",
+     "src": "episodes/52/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/52/image.exterior_2.mp4",
+     "src": "episodes/52/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/52/image.wrist.mp4",
+     "src": "episodes/52/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 230.076
+    }
+   ]
+  },
+  {
+   "index": 53,
+   "values": {
+    "task": "Put the blocks in the bowl",
+    "outcome": "Success"
+   },
+   "duration_s": 174.372,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/53/image.exterior.mp4",
+     "src": "episodes/53/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 174.372
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/53/image.exterior_2.mp4",
+     "src": "episodes/53/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 174.372
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/53/image.wrist.mp4",
+     "src": "episodes/53/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 174.372
+    }
+   ]
+  },
+  {
+   "index": 54,
+   "values": {
+    "task": "Move the basket to the right",
+    "outcome": "Fail"
+   },
+   "duration_s": 240.042,
+   "videos": [
+    {
+     "camera": "image.exterior",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/54/image.exterior.mp4",
+     "src": "episodes/54/image.exterior.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.exterior_2",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/54/image.exterior_2.mp4",
+     "src": "episodes/54/image.exterior_2.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    },
+    {
+     "camera": "image.wrist",
+     "url": "https://app.positronic.ro/v/AdQa2tLgnMoANUxJg2kfxg/episodes/54/image.wrist.mp4",
+     "src": "episodes/54/image.wrist.mp4",
+     "width": 640,
+     "height": 360,
+     "duration_s": 240.042
+    }
+   ]
+  }
+ ]
+}

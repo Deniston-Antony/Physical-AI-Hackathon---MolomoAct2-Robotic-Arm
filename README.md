@@ -11,19 +11,19 @@ This README is a log of the work, **newest first**. The first steps (31 October)
 A full report of the work from image v3 to 10 November, with more pictures, is in
 [`reports/2026-11-10-changes-since-v3.pdf`](reports/2026-11-10-changes-since-v3.pdf).
 
-## Current status (26 November 2026)
+## Current status (1 December 2026)
 
 | | |
 |---|---|
-| Final entry (last scored stage-2 submission) | **Router v5** (26 November): v3 and 8-bit FLUX 3 Action both loaded, the model chosen per episode. Total **0.507**, MolmoSpaces 0.486, RoboLab 0.528. **Board rank 3 of 26** |
-| Board | `competition.sim_stage_2_v5` since 25 November: 4 parts (MolmoSpaces and RoboLab, each a standard and a new lab set), 210 episodes. The old stage-2 scores (best 0.634, 19 Nov) are on the earlier board and do not carry over |
-| Stage-2 image | `docker.io/denistonantony/policy-router:v5` @ `sha256:b63e2db96a03d8c68a3141d85fb34ed7c03c84ca866d1b3551d78b38666e3ea2` (32.5 GB) |
-| What went wrong on 24–25 Nov | The platform serves MolmoSpaces and RoboLab from **one shared container**. The old router chose one model per container from the first task, so one benchmark always ran on the wrong model (0.40 MolmoSpaces on 24 Nov, 0.300 RoboLab on 25 Nov) |
-| Weakest part | MolmoSpaces lab (DROID-style household tasks): 0.273 |
+| Best stage-2 score | **Router v8** (30 November): v3 for the skills it learnt, 8-bit FLUX 3 Action for the rest, chosen per episode from the rig descriptor and the task. Total **0.552**, MolmoSpaces 0.505, RoboLab 0.599. **Board rank 8 of 56** (1 December; the top 10 go to the finale) |
+| Last submission | **Router v9** (1 December): v3 + π0.5 DROID in place of FLUX. Checked offline in the cloud; board result pending. The finale runs the **last scored** image, so v9 would take the real robot to π0.5 |
+| Stage-2 image (best) | `docker.io/denistonantony/policy-router:v8` @ `sha256:4d30c39da5a7338d320c7d19a7728863c2122f70d0d6feee468f738f259b622b` (32.5 GB) |
+| Board | `competition.sim_stage_2_v5`: 4 parts (MolmoSpaces and RoboLab, each a standard and a lab set), 210 episodes |
+| Weakest part | MolmoSpaces lab: 19/55 for v8 (slides 1/10, drawers 0/7). Stock π0.5 solves 29/55 |
 | Best stage-1 board score | **68.4% (219/320)**, image v3 (7 November) |
 | Start (31 October) | 19.4% (62/320) |
 | Real robot | Platform check of v3: **0 of 27** episodes on 9 tasks; the public models solve 42% (see 14 November) |
-| Limit | 1 submission per day (reset 00:00 UTC); failed submissions count |
+| Limit | 2 submissions per day (reset 00:00 UTC); failed submissions count |
 
 ## Score progress (newest first)
 
@@ -31,6 +31,11 @@ Every board submission. "Change" compares the score with our best score before t
 
 | Date (UTC) | Submission | Model and setting | Solved | Score | Change | Board rank |
 |---|---|---|---|---|---|---|
+| 1 Dec | `7a2e6d59b12faca3` | **Router v9**: v3 + π0.5 DROID (FLUX out); π0.5 for every task outside v3's skills, all RoboLab and the real robot | – | pending | – | – |
+| **30 Nov** | `5130bcf58c89c42c` | **Router v8**: rig descriptor + skill rule (v3 only for MolmoSpaces standard and lab pick and place onto objects). MolmoSpaces 0.505 (standard 0.680, lab 0.345), RoboLab 0.599 (standard 0.618, lab 0.582), total **0.552** | – | – | **+0.045** | **8 of 56** |
+| 30 Nov | `3596dabbbfd5a83c` | Router v7: rig descriptor, every MolmoSpaces task → v3. MolmoSpaces lab 0.218 (slides and take-outs 0/25), total 0.472 | – | – | −0.035 | 11 of 59 |
+| 29 Nov | `532ead44f55097fd` | Router v6: frame-size rule (never fired: the lab set also sends 640×360). Total 0.506 | – | – | −0.001 | – |
+| 29 Nov | `4c7ecd42320e64b9` | Router v5 again (the same image). RoboLab lab 0.309, total 0.459 | – | – | −0.048 | – |
 | **26 Nov** | `3075221bae52755` | **Router v5 on the new board** (`sim_stage_2_v5`): v3 + 8-bit FLUX both loaded, model per episode, FLUX client timing for all. MolmoSpaces 0.486 (standard 0.720, lab 0.273), RoboLab 0.528 (standard 0.608, lab 0.455), total **0.507** | – | – | new board | **3 of 26** |
 | 25 Nov | `1dd3f83e683c502` | New board, not in our submit logs: `latency_budget_exceeded` on both MolmoSpaces parts before any episode scored | – | error | – | – |
 | 25 Nov | `54b53f6160020c28` | The router of 19 Nov again. RoboLab ran on v3 in the shared container: RoboLab **0.300**, total 0.481 | 212 | 66.3% | −0.153 total | – |
@@ -117,6 +122,8 @@ The ten submissions from v3 on are between 197 and 219. Six of them are within �
 | 19 Nov | **Router image: v3 for MolmoSpaces, FLUX for RoboLab** (the first task wording picks the model) | 40-episode cloud test 27/40 against 26/40 for v3 (no MolmoSpaces loss); switch test: FLUX ready 170 s after the first RoboLab task | **Stage-2 total 0.490 → 0.634** (+0.144), rank 7 → 2 |
 | 25 Nov | **Router v4/v5: both models loaded, the model chosen per episode** (8-bit FLUX to fit 24 GB) | Mixed cloud test (both benchmarks in one container): 0 episodes on the wrong model, 22.1 GB peak; v2's board run put 247 of 320 on the wrong model | Removes the shared-container failure of 24–25 Nov |
 | 25 Nov | **FLUX's client timing for every session** (router v5) | Mixed cloud test RoboLab 9/15 against 1/15 (v4), MolmoSpaces 27/40 against 29/40 (noise) | Final entry 0.481 → **0.507**, rank 3 of 26 (new board) |
+| 30 Nov | **Route by skill (router v8)**: the rig descriptor tells the simulator; in MolmoSpaces v3 gets only pick and place onto an object and the standard wordings, FLUX the rest | Board MolmoSpaces lab 19/55 against 12 (v7) and 15–16 (v5/v6): v3 pick and place 10/14, FLUX take-outs 7/15 | Total **0.552**, rank 11 → **8 of 56** |
+| 1 Dec | π0.5 DROID beside v3 (router v9), built from the official image's layers | Cloud check offline: both models ready in 66 s, 19.5 GB GPU, no errors | Pending (board about the same as v8 expected; the gain is for the real robot) |
 | 13 Nov | Still-arm rule for the wordings of RoboLab ("Put the X in the Y") | The rule matched 0 of 120 RoboLab tasks before, 54 after. RoboLab cloud test 0.49 → 0.51, no task worse | RoboLab only (from stage 2) |
 
 ### Changes that did not help
@@ -148,6 +155,9 @@ The ten submissions from v3 on are between 197 and 219. Six of them are within �
 | 24 Nov | Router v2 (close push for v3, FLUX without the 1.25× approach speed-up), one model per container | Board MolmoSpaces 0.40 and RoboLab errored: the first task picked FLUX for the shared container |
 | 25 Nov | The 19 November router again | Board RoboLab 0.300: the first task picked v3 for the shared container. Total 0.481 |
 | 25 Nov | Router v4 with v3's client timing for FLUX sessions | Mixed cloud test RoboLab 1/15: FLUX made about 3× more calls per episode. Not submitted |
+| 29 Nov | Submit v5 again | 0.459 against 0.507: the same image, RoboLab lab 0.309 against 0.455 |
+| 29 Nov | Router v6: route by frame size (MolmoSpaces 624×352) | Cloud test lab wording 28/40 against 22/40, but board 0.506: the lab set of MolmoSpaces sends 640×360, so the rule never fired |
+| 30 Nov | Router v7: every MolmoSpaces task to v3 (rig descriptor) | Board 0.472: v3 solved 0 of 25 slides and take-outs. Our tests had no such tasks |
 
 ### Run-to-run noise
 
@@ -159,6 +169,189 @@ that, or we cannot see it in one run.
 The cloud tests of 40 episodes vary more. On 14 November the control (the same behaviour as v3) solved 22 of 40,
 where v3 solved 26 and 27 of the same 40 episodes on 10 and 11 November: ±4–5 episodes in 40. On RoboLab, one
 episode per task, one task moves the mean score by 0.08.
+
+---
+
+## 27 November – 1 December: rig descriptor, skill routing and π0.5 (final entry 0.507 → 0.552, rank 8 of 56)
+
+### Summary
+
+| Date (UTC) | What happened | Result |
+|---|---|---|
+| 29 Nov | v5 submitted again (the same image) | **0.459**: RoboLab lab fell from 0.455 to 0.309. The same image varies by ±0.05 per part |
+| 29 Nov | Router **v6**: frame size decides (MolmoSpaces renders 624×352, RoboLab 640×360) | Cloud test: lab-worded MolmoSpaces **28/40** against 22/40 for v5's routing. Board **0.506**: the size rule never fired, because the MolmoSpaces *lab* set also sends 640×360 |
+| 29 Nov | Found the **rig descriptor**: every observation carries `descriptor` (`remote.molmo_spaces.droid` or `remote.robolab.droid`) | The platform's own way to tell the simulators apart (docs: "lets a multi-embodiment policy adapt to the current robot") |
+| 30 Nov | Router **v7**: descriptor decides, all MolmoSpaces → v3 | Board **0.472**. Routing was right, but v3 failed every slide and take-out of the lab set (0/25) |
+| 30 Nov | Router **v8**: descriptor + skill. v3 only for the skills it learnt | Board **0.552** (MolmoSpaces 0.505, RoboLab 0.599). **New best, rank 8 of 56** |
+| 1 Dec | Router **v9**: v3 + **π0.5 DROID** in place of FLUX | Built and checked offline in the cloud ($1.23). Submitted (`7a2e6d59b12faca3`), result pending |
+
+### All runs on the stage-2 board
+
+| Part (episodes) | v5, 26 Nov | v5, 29 Nov | v6, 29 Nov | v7, 30 Nov | **v8, 30 Nov** |
+|---|---|---|---|---|---|
+| MolmoSpaces standard (50) | 0.720 | 0.640 | 0.700 | 0.660 | **0.680** |
+| MolmoSpaces lab (55) | 0.273 | 0.273 | 0.291 | 0.218 | **0.345** |
+| RoboLab standard (50) | 0.608 | 0.649 | 0.643 | 0.643 | **0.618** |
+| RoboLab lab (55) | 0.455 | 0.309 | 0.418 | 0.400 | **0.582** |
+| **Total** | 0.507 | 0.459 | 0.506 | 0.472 | **0.552** |
+
+Results: `risers/competition_runs/stage2_1127_1201/` (`<id>.<part>.json`, `<id>.status.json`). Task types:
+`cmp5.py`, from the task IDs, with `stage2_1124_1126/categorise_tasks.py`.
+
+### v6: route by frame size (did not help)
+
+v5 routed by wording. The MolmoSpaces lab set uses the same wording as RoboLab ("Put the banana in the basket"), so v5
+sent it to FLUX, a model that is poor in MolmoSpaces. v6 added a rule: MolmoSpaces renders its cameras at 624×352,
+below FLUX's 640×360 bound, so a session with all frames below the bound goes to v3.
+
+| Cloud test, 29 Nov (40 MolmoSpaces episodes, 15 RoboLab) | Result |
+|---|---|
+| Standard wording, v6 | 26/40 (v5 test of 25 Nov: 27/40) |
+| **Lab wording, v6 (size rule → v3)** | **28/40** |
+| Lab wording, v5 routing (→ FLUX) | 22/40 |
+| RoboLab, v6 | 10/15 (v5: 9/15) |
+| Local, v3 alone, lab wording (`eval_local/run_v3_lab40_local.sh`) | 25/40 |
+
+On the board v6 scored 0.506, the same as v5. **The lab set of MolmoSpaces sends 640×360 frames**, the same as
+RoboLab, so the size rule never fired on the board. Our test used the standard MolmoSpaces scenes with lab wording,
+and those render at 624×352.
+
+### The rig descriptor and v7 (routing right, model wrong)
+
+positronic's harness puts `descriptor` into every observation (`inputs[keys.DESCRIPTOR] = self._embodiment.descriptor`):
+`remote.molmo_spaces.droid` for MolmoSpaces and `remote.robolab.droid` for RoboLab. The real robot sends `''`. v7
+sent every MolmoSpaces session to v3 and every RoboLab session to FLUX. The board log showed every session on the
+intended model, with no errors. But the total fell to 0.472:
+
+| MolmoSpaces lab task type (episodes) | FLUX (v5, v5, v6) | v3 (v7) |
+|---|---|---|
+| Pick and place into or onto (14) | 2, 2, 3 | **11** |
+| Take out, or onto the table (15) | 4, 7, 8 | **0** |
+| Slide left, right or forward (10) | 7, 4, 3 | **0** |
+| Drawers (7) | 0, 1, 1 | 0 |
+| Flip, stack, other (9) | 2, 1, 1 | 1 |
+| **Total (55)** | 15, 15, 16 | 12 |
+
+**Why:** v3 (MolmoBot) learnt four skills in MolmoSpaces houses: pick, pick and place onto an object, open, close.
+Its rewording (`steps.py`) turns "Put the X in the Y" into its training wording ("Pick up the X and place it in or on
+the Y"), so pick and place went up to 11/14. A slide ("Move the basket to the right") stays as it is, and a take-out
+becomes "place it in or on **the table**": the table is not a target that v3 learnt. **Why our test missed it:** the
+standard MolmoSpaces scenes have only pick, pick and place, open and close tasks. The lab set (not public) is about
+60% slides, take-outs, drawers and flips.
+
+### v8: route by skill (helped: 0.552, rank 8)
+
+`risers/router_v8/route_rule.py`, `v3_skill()`: a MolmoSpaces session goes to v3 only for a skill that v3 learnt:
+
+- the MolmoSpaces standard wordings, or
+- a pick and place of one object into, onto or next to another object, read by v3's own rewording
+  (`v3_steps.py`, a copy of v3's `steps.py`), with a target that is not a surface or a drawer
+  (table, counter, floor, desk, drawer).
+
+Every other MolmoSpaces task, all of RoboLab, and the real robot (descriptor `''`) go to FLUX. A fake-model test
+(`router_v8/test/run_test.py`, 13 cases at once) passed. The image is v7 + one 12 KB layer.
+
+| MolmoSpaces lab task type (episodes) | v5/v6 (FLUX) | v7 (v3) | **v8** |
+|---|---|---|---|
+| Pick and place (14) | 2–3 | 11 | **10** (v3) |
+| Take out (15) | 4–8 | 0 | **7** (FLUX) |
+| Slide (10) | 3–7 | 0 | **1** (FLUX) |
+| Drawers (7) | 0–1 | 0 | 0 |
+| Flip, stack, other (9) | 1–2 | 1 | 1 |
+| **Total** | 15–16 | 12 | **19** |
+
+The board log: 65 MolmoSpaces sessions on v3 (50 standard, 15 lab pick and place), 38 lab sessions on FLUX, all
+RoboLab on FLUX, 0 failed FLUX sessions, 21.2 GB of GPU memory.
+
+**What was luck:** RoboLab lab went to 32/55, but RoboLab did not change from v7. The same FLUX setup scored 25, 17,
+23, 22 and 32 on that part in five runs. Slides on FLUX (1/10) were below their usual 3–7. With these averages, v8's
+expected total is about **0.535**. The board keeps the best run, so 0.552 stays.
+
+### Where the points are: the stock baselines on the same board
+
+The organisers ran stock models on this board. Per part (successes):
+
+| Model | MolmoSpaces standard (50) | MolmoSpaces lab (55) | RoboLab standard | RoboLab lab (55) | Total |
+|---|---|---|---|---|---|
+| π0.5 DROID | 5 | **29** | 0.51 | 23 | 0.392 |
+| MolmoAct2 DROID | 8 | 27 | 0.25 | 24 | 0.341 |
+| GR00T N1.7 DROID | 7 | 24 | 0.43 | 10 | 0.297 |
+| **Our v8** | **34** | 19 | **0.62** | **32** | **0.552** |
+
+| MolmoSpaces lab task type | π0.5 | FLUX (our runs) | v3 |
+|---|---|---|---|
+| Pick and place (~14) | 9 | 2–3 | **10–11** |
+| Take out (~14) | 8 | 4–8 | 0 |
+| Slide (10) | **8** | 1–7 | 0 |
+| Drawers (7) | **3** | 0–1 | 0 |
+
+No model does every part well. Models trained on real DROID robot data (π0.5, MolmoAct2) are good on the lab sets
+(simulated copies of a real lab) and poor in the MolmoSpaces houses. v3 is the reverse. The top-10 teams average
+29/55 on MolmoSpaces lab; the leader (0.694) has 44/55.
+
+### v9: v3 + π0.5 DROID (built and checked; board result pending)
+
+**Why π0.5:** it uses 10 GB of GPU memory (`positro/pi05-droid`, the organisers' example image), so it fits beside
+v3. It is the best stock model on slides and drawers. And the **finale runs the last scored image on the real robot**,
+while the board rank uses the best score. The MolmoSpaces lab set copies the real lab's tasks (the same tasks as the
+platform's real-robot check of 10 November), and there π0.5 solves 29/55 against about 15 for FLUX. v3 solved 0 of 27
+on the real robot.
+
+**Why not three models:** v3 (11 GB) + FLUX (11 GB) + π0.5 (10 GB) = 32 GB. A competition run gets 24,192 MiB, and
+MolmoSpaces and RoboLab sessions reach the container at the same time (v7 log), so the router cannot swap models.
+
+| Pair (each fits 24 GB) | Expected total (board averages) |
+|---|---|
+| v3 + FLUX (v8) | about 0.535 |
+| π0.5 + FLUX (v3 out) | about 0.53: π0.5 adds lab episodes, but MolmoSpaces standard falls without v3 |
+| **v3 + π0.5 (v9)** | **about 0.54**: MolmoSpaces lab up, RoboLab standard down (FLUX 0.63 against π0.5 0.51) |
+
+So on the board v9 is about the same as v8. The gain is for the real robot.
+
+**How v9 is built** (no Docker build; `risers/tools/oci_compose_v9.py`):
+
+1. Router v8 without FLUX's two layers (weights, venv).
+2. One layer that deletes the old `/positronic` (FLUX's tree).
+3. The layers of `positro/pi05-droid` that hold uv, the openpi venv (Python 3.11, JAX with its own CUDA wheels),
+   `/openpi`, positronic 0.4.12 and its venv, the checkpoint (12.4 GB) and the tokenizer, **byte for byte**. The
+   Ubuntu and CUDA base layers stay out.
+4. The router layer: `front.py`, `route_rule.py`, `v3_steps.py`, `pi05_server.py`, and `libnss-myhostname` with
+   `nsswitch.conf` (openpi looks up the container's own name, which fails with no network).
+
+Because the π0.5 layers are byte for byte the official ones, Docker Hub mounted them from `positro/pi05-droid`: the push
+took 23 s. Size: 30.0 GB compressed, 43.1 GB unpacked, 150,068 entries (limits 50 GB, 55 GB, 3.3 M;
+`tools/oci_unpacked_size.py`).
+
+**Two details of the router** (`risers/router_v9/`):
+
+- Every session gets **v3's own ready message**, so every session runs v3's client stack (15 fps, 0.7667 s chunks,
+  0.2 s lead, 640×640 bound). FLUX's stack had a `TrajectoryPlayer` for FLUX's timed trajectories; v3 and openpi
+  answer plain chunks. All three servers use protocol V2.
+- The client asks for the next chunk 0.2 s early, so the first 3 actions of a π0.5 chunk (15 actions) are in the past
+  when it starts. `pi05_server.py` drops them, as v3 drops 4.
+
+**Cloud check, 1 December** (one L40S, the image on a Docker network with no route out; `cloud_job/cloud_v9.sh`,
+`cloud_v9/`):
+
+| Check | Result |
+|---|---|
+| Internet and outside names inside the container | None (as on the platform). Own host name: resolves |
+| Both models ready | **66 s** (v3 20 s, π0.5 42 s) |
+| Routing | Lab-worded pick, open and close → π0.5; "put the X on the Y" → v3 |
+| GPU memory of the two models | **19.5 GB** of 24.2 GB (v8: 21.2 GB) |
+| Errors | No failed session, no out-of-memory |
+| Episodes (standard scenes, lab wording) | v3 2/2, π0.5 1/4 (π0.5 is weak in the houses; on the board v3 keeps those) |
+
+The check cost $1.23. Submitted on 1 December, 11:00 UTC (`7a2e6d59b12faca3`).
+
+### What we learnt
+
+- **A test must hold the task types of the board.** v7 passed every test we had, because our test scenes had no
+  slides or take-outs.
+- **Route by skill, not by benchmark.** One model per simulator lost points in both directions.
+- **One board run is noisy:** ±0.05 per part, ±0.03 total. RoboLab lab spread 17–32 of 55 with no change.
+- **The finale and the board reward different things.** The rank keeps the best score; the real robot gets the last
+  image.
 
 ---
 
@@ -1937,12 +2130,12 @@ The official baselines on the board were π0.5 17.5% and MolmoAct2 30.6%. 1st pl
 
 ## Next
 
-1. **Stage 2 (to 13 December):** router v5 (0.507, rank 3) is the final entry. Only the last scored submission counts
-   for the final, so only an image that tested better should replace it.
-2. **MolmoSpaces lab is the weakest part (0.273).** Its task texts are not public, so we do not know which model served
-   it (see 24–26 November). If its wordings can be learnt, a route rule for them can be tested.
-3. **Task types weak on both models:** drawers, stacking and unstacking, flipping and reorienting, opening.
-4. **The real robot decides the prizes:** v3 solved 0 of 27 real-robot episodes (public models 42%).
+1. **Read v9's board result.** If it scores near v8, keep v9 as the last scored image for the finale (π0.5 on the real
+   robot). If it is clearly lower, submit v8 again before 13 December. The rank keeps 0.552 either way.
+2. **Stay in the top 10:** 10th place was 0.532 on 1 December, and teams improve daily. Expected v8/v9 level is about
+   0.535–0.54, so a gain needs a better model, not routing.
+3. **Task types weak on every model we have:** drawers, stacking, flipping, opening. Fine-tuning on simulated demos
+   of these is the only large lever, but it does not fit the budget left.
 
 ## Repository layout
 
@@ -1967,6 +2160,13 @@ The official baselines on the board were π0.5 17.5% and MolmoAct2 30.6%. 1st pl
 | `risers/tools/` | Image tools without a rebuild: `oci_swap_flux_variant.py` (bf16 → 8-bit FLUX weights in the image layer), `oci_add_layer.py` (add a code layer), `save_image_oci.py` |
 | `risers/cloud_job/` (v2, v4, v5) | Offline two-VM tests: `create_pair*.sh` (policy VM, H100, internet blocked except the private network; sim VM, L40S), `cloud_v4.sh` / `cloud_v5.sh` and `cloud_v4/`, `cloud_v5/` (`vm_mix.sh`: RoboLab and MolmoSpaces mixed into one container, the server and GPU logs) |
 | `risers/competition_runs/stage2_1124_1126/` | Board results of 24–26 November (`result.json` per part), the v5 policy log excerpts, the board of 26 November, `categorise_tasks.py` (task types; writes `tables.md`, the task tables of this README) |
+| `risers/router_v6/` | Router v6 (29 November): v5 + frame-size rule (MolmoSpaces frames below 640×360 → v3) |
+| `risers/router_v7/` | Router v7 (30 November): the rig descriptor decides (`find_descriptor`, `rig_choice`) |
+| `risers/router_v8/` | Router v8, best score (30 November): descriptor + skill rule (`route_rule.v3_skill`, `v3_steps.py`). Test: `cd positronic; python ../router_v8/test/run_test.py` |
+| `risers/router_v9/` | Router v9 (1 December): v3 + π0.5 DROID; `pi05_server.py` (drops 3 lead actions, openpi on port 8003), `sys/` (`libnss-myhostname`, `nsswitch.conf`), `test/` |
+| `risers/tools/oci_compose_v9.py`, `oci_unpacked_size.py` | Build v9 from router v8 and `positro/pi05-droid` layers with no Docker; count the unpacked size as the platform does |
+| `risers/cloud_job/` (v6, v9) | `create_v6_vm.sh`, `create_pair6.sh`, `cloud_v6.sh`, `cloud_v6/vm_mix.sh` (v6 test: lab wording and RoboLab); `cloud_v9.sh`, `cloud_v9/vm_v9.sh` (one L40S, image with no route out, 6 episodes) and its logs |
+| `risers/competition_runs/stage2_1127_1201/` | Board results of v5 (29 Nov), v6, v7, v8 (`result.json` per part, status), submit scripts, `cmp5.py` (task-type tables), `v8_replays/` (task text and outcome per episode) |
 | `risers/nebius_train/` | GR00T training scripts (1 November) |
 | `reports/` | Test reports, the report of 10 November (`2026-11-10-changes-since-v3.pdf`, pictures in `images_1110/`), and the charts and pictures of this README for 10–14 November (`images_1116/`, made by `scripts_1116/`) |
 

@@ -1,0 +1,8 @@
+2026-12-01 10:51:21 client sync and image pull start
+2026-12-01 11:00:05 pull done in 524 s
+2026-12-01 11:01:23 offline checks: internet: offline URLError;own hostname: 172.18.0.2;outside name: no answer gaierror;
+2026-12-01 11:02:29 router after 66 s: 10:01:43 [router] v3 ready after 20 s 10:02:26 [router] flux ready after 42 s 10:02:26 [router] open: v3 ready, FLUX ready 
+2026-12-01 11:02:29 client: uv sync code 0
+2026-12-01 11:07:15 stream warm (episodes 0) ended with code 0
+2026-12-01 11:10:03 stream A (episodes 6,10) ended with code 0
+2026-12-01 11:10:42 stream B (episodes 1,7,11) ended with code 0

@@ -1,0 +1,12 @@
+10:01:23 [router] front on port 8000
+10:01:23 [router] starting v3 on port 8001
+10:01:43 [router] v3 ready after 20 s
+10:01:43 [router] starting flux on port 8002
+10:02:26 [router] flux ready after 42 s
+10:02:26 [router] open: v3 ready, FLUX ready
+10:06:20 [router] route FLUX (MolmoSpaces, other skill; rig 'remote.molmo_spaces.droid'; frames 624x352): 'pick up the cup'
+10:07:48 [router] route FLUX (MolmoSpaces, other skill; rig 'remote.molmo_spaces.droid'; frames 624x352): 'pick up the mechanism'
+10:07:58 [router] route v3 (MolmoSpaces, v3 skill; rig 'remote.molmo_spaces.droid'; frames 624x352): 'put the ladle on the bowl'
+10:08:55 [router] route FLUX (MolmoSpaces, other skill; rig 'remote.molmo_spaces.droid'; frames 624x352): 'open the table'
+10:10:01 [router] route v3 (MolmoSpaces, v3 skill; rig 'remote.molmo_spaces.droid'; frames 624x352): 'put the mug on the bowl'
+10:10:37 [router] route FLUX (MolmoSpaces, other skill; rig 'remote.molmo_spaces.droid'; frames 624x352): 'close the table'
