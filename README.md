@@ -2182,6 +2182,27 @@ models (v3 + FLUX + π0.5) would need about 70 GB unpacked (limit 55) and 29.7 G
 RoboLab standard `image.exterior` is the left shoulder camera in 48 of 49 tasks (π0.5 31%), in RoboLab lab the right
 one in 47 of 55 (π0.5 about 50%).
 
+**Camera test, 1 December evening (cloud, one L40S, $2.95; `cloud_job/cloud_cam*`, `router_camtest/`):** does π0.5 do
+better on RoboLab standard with the right shoulder camera? Router v9.1 with a codec in front of π0.5's that swaps
+`image.exterior` (RoboLab's over-shoulder left camera, as on the board) and `image.exterior_2` (the right one), on a
+network with no route out. Planned: 19 tasks × 2 trials per camera. The simulation ran at about 1/11 of real time (three
+Isaac Sims and two models on one GPU, 45 of 46 GB), so the test was cut to the tasks FLUX solves and π0.5 never did, one
+trial each (two of them do not load in this client: "Quaternion must be non-zero").
+
+| Task | A: left camera (board) | B: right camera | π0.5 on the board (3 runs) |
+|---|---|---|---|
+| Mug upright | ✅ | ❌ | 0/3 |
+| Cube left of the bowl | ✅ | ❌ | 0/3 |
+| Orange or lime to the bowl | ✅ | ✅ | 0/3 |
+| Red dishes in the bin | ❌ | ❌ | 0/3 |
+| Cube then banana | ❌ | ❌ | 0/3 |
+| Bowl stacking | ❌ | ❌ | 1/3 |
+| **Total** | **3/6** | **1/6** | |
+
+**Did not help:** the right camera is not better (if anything worse), so the camera side does not explain π0.5's weak
+RoboLab standard score. Single runs are very noisy: with the board's own camera, π0.5 solved 3 tasks here that it failed
+in all three board runs.
+
 ---
 
 ## Next

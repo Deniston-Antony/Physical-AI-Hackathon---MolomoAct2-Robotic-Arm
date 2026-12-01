@@ -1,0 +1,31 @@
+2026-12-01 21:55:40 SETUP: system libraries for Isaac Sim
+2026-12-01 21:56:00 SETUP: driver 570.211.01, libnvidia-gl-570; Vulkan: 	deviceName = NVIDIA L40S
+2026-12-01 21:56:00 SETUP: image pull; client and RoboLab/Isaac Sim environments
+2026-12-01 22:06:48 SETUP: done in 647 s; disk  94G 148G
+2026-12-01 22:10:52 router (image.exterior) ready after 244 s; [flux] 21:10:10.180 [WARNING] (pi05_server.py:90) CAMTEST pi0.5 outside camera: image.exterior
+2026-12-01 22:10:52 [A_s1] part 1: ["FruitsGreenLimesOnPlateTask", "ReorientRedMugTask", "PickOrangeObjectTask", "BowlInBinTask", "GrabAFruitTask", "RubiksCubeOrBananaTask"]
+2026-12-01 22:12:22 [A_s2] part 1: ["UnstackRubiksCubeTask", "RubiksCubeThenBananaTask", "RedItemsInBinTask", "SauceBottlesCrateTask", "RubiksCubeTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:13:52 [A_s3] part 1: ["FruitsMovingOrangeOrLimeTask", "RedDishesInBinTask", "BananaThenRubiksCubeTask", "StackYellowOnRedTask", "BananaOnPlateTask", "RubiksCubeLeftOfBowlTask", "BowlStackingLeftOnRightTask"]
+2026-12-01 22:34:16 REDUCED TEST: router A kept at 172.18.0.2; CAMTEST pi0.5 outside camera: image.exterior
+2026-12-01 22:34:16 [A2_s1] part 1: ["ReorientRedMugTask", "GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:34:46 [A2_s2] part 1: ["RubiksCubeThenBananaTask", "RedDishesInBinTask"]
+2026-12-01 22:35:16 [A2_s3] part 1: ["FruitsMovingOrangeOrLimeTask", "RubiksCubeLeftOfBowlTask", "BowlStackingLeftOnRightTask"]
+2026-12-01 22:42:57 [A2_s1] part 1 ended with code 1; episodes so far 1
+2026-12-01 22:42:57 [A2_s1] part 2: ["GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:43:47 [A2_s1] part 2 ended with code 1; episodes so far 1
+2026-12-01 22:48:01 [A2_s2] part 1 ended with code 0; episodes so far 2
+2026-12-01 22:50:30 [A2_s3] part 1 ended with code 0; episodes so far 3
+2026-12-01 22:50:30 VARIANT A2 (image.exterior) DONE: 6 episodes, 3 successes; CAMTEST camera=image.exterior calls=401 {'both cameras': 401, 'image.exterior left': 21}
+2026-12-01 22:50:30 routes A2: 10 to pi0.5, 0 to v3
+2026-12-01 22:51:37 router (image.exterior_2) ready after 66 s; [flux] 21:50:54.226 [WARNING] (pi05_server.py:90) CAMTEST pi0.5 outside camera: image.exterior_2
+2026-12-01 22:51:37 [B_s1] part 1: ["ReorientRedMugTask", "GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:52:07 [B_s2] part 1: ["RubiksCubeThenBananaTask", "RedDishesInBinTask"]
+2026-12-01 22:52:37 [B_s3] part 1: ["FruitsMovingOrangeOrLimeTask", "RubiksCubeLeftOfBowlTask", "BowlStackingLeftOnRightTask"]
+2026-12-01 23:03:40 [B_s1] part 1 ended with code 1; episodes so far 1
+2026-12-01 23:03:41 [B_s1] part 2: ["GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 23:04:43 [B_s1] part 2 ended with code 1; episodes so far 1
+2026-12-01 23:06:16 [B_s2] part 1 ended with code 0; episodes so far 2
+2026-12-01 23:09:47 [B_s3] part 1 ended with code 0; episodes so far 3
+2026-12-01 23:09:47 VARIANT B (image.exterior_2) DONE: 6 episodes, 1 successes; CAMTEST camera=image.exterior_2 calls=201 {'both cameras': 201, 'image.exterior left': 11}
+2026-12-01 23:09:47 routes B: 6 to pi0.5, 0 to v3
+2026-12-01 23:09:47 ALL DONE; GPU peak 45132 MiB
