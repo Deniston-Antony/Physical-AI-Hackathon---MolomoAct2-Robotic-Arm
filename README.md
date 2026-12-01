@@ -31,6 +31,7 @@ Every board submission. "Change" compares the score with our best score before t
 
 | Date (UTC) | Submission | Model and setting | Solved | Score | Change | Board rank |
 |---|---|---|---|---|---|---|
+| 1 Dec | `1634a60cdb3c9f0a` | Router v9.1: v9 + MolmoSpaces "open the X." → π0.5. MolmoSpaces 0.552 (standard 0.620, lab 0.491), RoboLab 0.463 (standard 0.532, lab 0.400), total 0.508. Opens 0/4; the drop is run-to-run variance (same routing elsewhere, 10 lab tasks newly failed, 4–5 newly solved) | – | – | −0.044 | (best stays v8: 9 of 60) |
 | 1 Dec | `7a2e6d59b12faca3` | **Router v9**: v3 + π0.5 DROID (FLUX out); π0.5 for every task outside v3's skills, all RoboLab and the real robot. MolmoSpaces 0.610 (standard 0.640, lab **0.582**), RoboLab 0.490 (standard 0.468, lab 0.509), total **0.550** | – | – | −0.002 | (best stays v8: 9 of 60) |
 | **30 Nov** | `5130bcf58c89c42c` | **Router v8**: rig descriptor + skill rule (v3 only for MolmoSpaces standard and lab pick and place onto objects). MolmoSpaces 0.505 (standard 0.680, lab 0.345), RoboLab 0.599 (standard 0.618, lab 0.582), total **0.552** | – | – | **+0.045** | **8 of 56** |
 | 30 Nov | `3596dabbbfd5a83c` | Router v7: rig descriptor, every MolmoSpaces task → v3. MolmoSpaces lab 0.218 (slides and take-outs 0/25), total 0.472 | – | – | −0.035 | 11 of 59 |
@@ -2165,6 +2166,21 @@ The official baselines on the board were π0.5 17.5% and MolmoAct2 30.6%. 1st pl
 - A shorter action horizon (0.5 s) in practice runs scored 5/20 against 8/20 with the default, so we kept the
   default.
 - To do better we needed training data, so we started the data generation for 1 November.
+
+**v9.1 (1 December, 15:47 UTC, `1634a60cdb3c9f0a`): total 0.508.** One change from v9: MolmoSpaces "open the X." goes
+to π0.5 (v3 opened 2 of 24 over six runs; stock π0.5 2 of 4). On the board π0.5 opened **0 of 4**, so the change gave
+nothing this time (π0.5 is now 2 of 8 on these tasks, v3 2 of 24). The rest of the drop is variance: routing is the same as v9
+everywhere else, yet MolmoSpaces lab fell 32 → 27 and RoboLab lab 28 → 22, while RoboLab standard rose 0.468 → 0.532.
+Per part, 4–10 tasks flip each way between two runs of the same setup. The board keeps v8's 0.552 (rank 9 of 60 on
+1 December, 17:03 UTC); v9.1 is now the last scored image (the finale image).
+
+**Analysis of v9 (1 December; `competition_runs/stage2_1127_1201/analysis_v9/`):** our π0.5 matched or beat the
+organisers' stock π0.5 on every part (RoboLab standard 17 vs 16, lab 28 vs 23, MolmoSpaces lab 24 vs 21 of 40).
+Expected totals from per-task success rates of all our runs: v8 0.527, v9 0.546, v9.1 0.554; v8's 0.552 was a lucky draw.
+No public model replaces v3 on MolmoSpaces standard (v3 about 34/50; MolmoAct2 8, GR00T 7, π0.5 5, Galaxea 2). Three
+models (v3 + FLUX + π0.5) would need about 70 GB unpacked (limit 55) and 29.7 GB GPU (limit 24). Open question: in
+RoboLab standard `image.exterior` is the left shoulder camera in 48 of 49 tasks (π0.5 31%), in RoboLab lab the right
+one in 47 of 55 (π0.5 about 50%).
 
 ---
 
