@@ -1,0 +1,5 @@
+2026-11-29 06:02:33 CET v6 submit:
+eval competition.sim_stage_2_v5, which the competition.phail.ai leaderboards rank
+submission 532ead44f55097fd (pending)
+digest sha256:ef67f948486d9168d5da4672706eeed642a8f45eaf8be2b8350165efd51054a2
+status=<SubmissionStatus.pending: 1> reason_code=None submission_id=SubmissionId.parse('532ead44f55097fd') policy_image_digest='sha256:ef67f948486d9168d5da4672706eeed642a8f45eaf8be2b8350165efd51054a2' resolved=None billing=None

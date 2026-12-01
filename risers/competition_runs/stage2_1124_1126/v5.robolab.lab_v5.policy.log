@@ -1,0 +1,970 @@
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:43876 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] 02:09:32.247 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 3, 'changed closes': 0, 'fast chunks': 67}
+[v3] INFO:     ('127.0.0.1', 38716) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 02:09:56.297 [INFO] (server.py:205) Connected to ('127.0.0.1', 38716)
+[flux] INFO:     ('127.0.0.1', 53744) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 02:09:56.469 [INFO] (server.py:205) Connected to ('127.0.0.1', 53744)
+[v3] 02:09:56.472 [INFO] (server.py:242) Client disconnected
+[flux] 02:09:56.501 [INFO] (server.py:162) Session 84526ace99264b8f97494a0a498dafd4: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:38718 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     127.0.0.1:44328 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:58014 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:39452 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     ('127.0.0.1', 39464) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 02:10:47.972 [INFO] (server.py:205) Connected to ('127.0.0.1', 39464)
+[flux] INFO:     ('127.0.0.1', 42522) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 02:10:48.193 [INFO] (server.py:205) Connected to ('127.0.0.1', 42522)
+[v3] 02:10:48.196 [INFO] (server.py:242) Client disconnected
+[flux] 02:10:48.228 [INFO] (server.py:162) Session 9541c81e1d564a43b4a46d44834d762e: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:58782 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:56632 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:45502 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:43520 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     ('127.0.0.1', 43528) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 02:11:52.724 [INFO] (server.py:205) Connected to ('127.0.0.1', 43528)
+[flux] INFO:     ('127.0.0.1', 59100) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 02:11:53.030 [INFO] (server.py:205) Connected to ('127.0.0.1', 59100)
+[v3] 02:11:53.033 [INFO] (server.py:242) Client disconnected
+[flux] 02:11:53.063 [INFO] (server.py:162) Session f10d78b0c21d417b88e9bf99b76ca11d: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:34698 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:48690 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:41048 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:44904 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9567 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     ('127.0.0.1', 44918) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 02:12:58.458 [INFO] (server.py:205) Connected to ('127.0.0.1', 44918)
+[flux] INFO:     ('127.0.0.1', 37872) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 02:12:58.869 [INFO] (server.py:205) Connected to ('127.0.0.1', 37872)
+[v3] 02:12:58.872 [INFO] (server.py:242) Client disconnected
+[flux] 02:12:58.904 [INFO] (server.py:162) Session f98a4baa84fc45699810cd25c692b5de: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9571 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9572 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     ('127.0.0.1', 59296) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 02:13:03.493 [INFO] (server.py:205) Connected to ('127.0.0.1', 59296)
+[flux] INFO:     ('127.0.0.1', 50676) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 02:13:03.793 [INFO] (server.py:205) Connected to ('127.0.0.1', 50676)
+[v3] 02:13:03.796 [INFO] (server.py:242) Client disconnected
+[flux] 02:13:03.827 [INFO] (server.py:162) Session 11708356ea9443b1836814010a3667a5: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21110 MiB, allocated 9572 MiB, reserved 10150 MiB, peak reserved 10150 MiB
+[v3] INFO:     127.0.0.1:39550 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] 02:57:34.753 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 6, 'changed closes': 2, 'fast chunks': 96}
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[v3] INFO:     127.0.0.1:53026 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[v3] INFO:     127.0.0.1:40324 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[v3] INFO:     127.0.0.1:60860 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[v3] INFO:     127.0.0.1:53608 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[v3] INFO:     127.0.0.1:52674 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] 02:59:00.288 [INFO] (server.py:207) Session f32b22734bd14e7eb3b43095444bab12: closed on nothing, open and lift 5 cm
+[v3] INFO:     127.0.0.1:42580 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[v3] INFO:     127.0.0.1:41024 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9635 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[v3] INFO:     ('127.0.0.1', 41032) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 02:59:24.933 [INFO] (server.py:205) Connected to ('127.0.0.1', 41032)
+[flux] INFO:     ('127.0.0.1', 32994) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 02:59:25.018 [INFO] (server.py:205) Connected to ('127.0.0.1', 32994)
+[v3] 02:59:25.021 [INFO] (server.py:242) Client disconnected
+[flux] 02:59:25.054 [INFO] (server.py:162) Session 476776f0cb434ff592b6cedd1acdd43a: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21194 MiB, allocated 9639 MiB, reserved 10234 MiB, peak reserved 10234 MiB
+[flux] FIT: after an instruction encode: device used 21196 MiB, allocated 9640 MiB, reserved 10236 MiB, peak reserved 10236 MiB
+[flux] FIT: after an instruction encode: device used 21196 MiB, allocated 9640 MiB, reserved 10236 MiB, peak reserved 10236 MiB
+[flux] FIT: after an instruction encode: device used 21196 MiB, allocated 9640 MiB, reserved 10236 MiB, peak reserved 10236 MiB
+[flux] FIT: after an instruction encode: device used 21196 MiB, allocated 9640 MiB, reserved 10236 MiB, peak reserved 10236 MiB
+[v3] INFO:     127.0.0.1:34882 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     ('127.0.0.1', 34884) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 02:59:38.220 [INFO] (server.py:205) Connected to ('127.0.0.1', 34884)
+[flux] INFO:     ('127.0.0.1', 38072) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 02:59:38.411 [INFO] (server.py:205) Connected to ('127.0.0.1', 38072)
+[v3] 02:59:38.414 [INFO] (server.py:242) Client disconnected
+[flux] 02:59:38.444 [INFO] (server.py:162) Session 907fc5e79dfe47f7b126398ca92108b0: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21196 MiB, allocated 9644 MiB, reserved 10236 MiB, peak reserved 10236 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:54958 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:51492 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:55526 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:41302 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:47038 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:53982 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:50342 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:44490 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:52430 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:33556 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:39116 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:35628 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] 03:02:56.969 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 7, 'changed closes': 2, 'fast chunks': 111}
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:59690 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:59624 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:56658 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:56914 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:58110 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:54992 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     ('127.0.0.1', 45098) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 03:04:44.307 [INFO] (server.py:205) Connected to ('127.0.0.1', 45098)
+[flux] INFO:     ('127.0.0.1', 59576) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 03:04:44.428 [INFO] (server.py:205) Connected to ('127.0.0.1', 59576)
+[v3] 03:04:44.431 [INFO] (server.py:242) Client disconnected
+[flux] 03:04:44.460 [INFO] (server.py:162) Session 36dd3975a8e74154a911da5e969dbf1c: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9645 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     ('127.0.0.1', 45108) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 03:04:47.030 [INFO] (server.py:205) Connected to ('127.0.0.1', 45108)
+[flux] INFO:     ('127.0.0.1', 59584) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 03:04:47.119 [INFO] (server.py:205) Connected to ('127.0.0.1', 59584)
+[v3] 03:04:47.122 [INFO] (server.py:242) Client disconnected
+[flux] 03:04:47.152 [INFO] (server.py:162) Session 9ac9685039a94beeb44e7ee2f97b5fbf: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21210 MiB, allocated 9648 MiB, reserved 10250 MiB, peak reserved 10250 MiB
+[v3] INFO:     127.0.0.1:45124 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:46046 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] 03:05:08.835 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 7, 'changed closes': 2, 'fast chunks': 123}
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:60626 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:39570 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:56852 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:47044 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:51210 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:41592 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:41798 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     ('127.0.0.1', 59538) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 03:07:07.434 [INFO] (server.py:205) Connected to ('127.0.0.1', 59538)
+[flux] INFO:     ('127.0.0.1', 46812) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 03:07:07.524 [INFO] (server.py:205) Connected to ('127.0.0.1', 46812)
+[v3] 03:07:07.526 [INFO] (server.py:242) Client disconnected
+[flux] 03:07:07.558 [INFO] (server.py:162) Session fe487bc9872a43e99799b7e9d62d6a42: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:36344 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:36492 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9649 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     ('127.0.0.1', 43170) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 03:07:46.888 [INFO] (server.py:205) Connected to ('127.0.0.1', 43170)
+[flux] INFO:     ('127.0.0.1', 44762) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 03:07:47.031 [INFO] (server.py:205) Connected to ('127.0.0.1', 44762)
+[v3] 03:07:47.034 [INFO] (server.py:242) Client disconnected
+[flux] 03:07:47.067 [INFO] (server.py:162) Session 515a35526fd94ff580ca178f4ee2f163: image.exterior is the right shoulder camera
+[v3] INFO:     127.0.0.1:43182 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9653 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:43460 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:45100 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:57568 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:45802 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:48394 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:33162 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:45218 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:36562 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:40538 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:42000 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:36366 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:44018 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:56020 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:58816 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:46814 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:60922 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:40850 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9654 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[v3] INFO:     127.0.0.1:40722 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[v3] INFO:     ('127.0.0.1', 34564) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 03:12:41.760 [INFO] (server.py:205) Connected to ('127.0.0.1', 34564)
+[flux] INFO:     ('127.0.0.1', 39678) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 03:12:41.940 [INFO] (server.py:205) Connected to ('127.0.0.1', 39678)
+[v3] 03:12:41.943 [INFO] (server.py:242) Client disconnected
+[flux] 03:12:41.977 [INFO] (server.py:162) Session 3570c5fceee84ba49bf35db5f4c477c6: image.exterior is the left shoulder camera
+[flux] FIT: after an instruction encode: device used 21212 MiB, allocated 9658 MiB, reserved 10252 MiB, peak reserved 10252 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:51364 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:47326 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] 03:13:23.966 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 7, 'changed closes': 2, 'fast chunks': 151}
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:44918 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:53228 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:41960 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:49958 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9659 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     ('127.0.0.1', 42224) - "WebSocket /api/v1/session" [accepted]
+[v3] INFO:     connection open
+[v3] 03:14:25.878 [INFO] (server.py:205) Connected to ('127.0.0.1', 42224)
+[flux] INFO:     ('127.0.0.1', 42404) - "WebSocket /api/v1/session" [accepted]
+[flux] INFO:     connection open
+[flux] 03:14:26.116 [INFO] (server.py:205) Connected to ('127.0.0.1', 42404)
+[v3] 03:14:26.118 [INFO] (server.py:242) Client disconnected
+[flux] 03:14:26.149 [INFO] (server.py:162) Session c198fdbcc7e443ff9d83e4ea8fdc4565: image.exterior is the right shoulder camera
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9662 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:48190 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:35904 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:51178 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:41324 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:34632 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:42716 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:44882 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:47428 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:54776 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:54218 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:34796 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:37078 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:39796 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:60456 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:38100 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:33488 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:35296 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:53872 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:47428 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:49332 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] 03:20:00.741 [INFO] (server.py:207) Session 76b095d23fe745c284e234be93dc8afb: closed on nothing, open and lift 5 cm
+[v3] INFO:     127.0.0.1:43800 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:38006 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:40092 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:44816 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:57134 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] 03:21:19.282 [INFO] (server.py:207) Session 76b095d23fe745c284e234be93dc8afb: closed on nothing, open and lift 5 cm
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:33414 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] 03:21:30.474 [INFO] (server.py:236) Session 76b095d23fe745c284e234be93dc8afb: retry 2 near a miss: 2 cm deeper, turned 30 deg
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:47074 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:35568 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:47656 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:35946 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:40942 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:44338 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] 03:23:13.698 [INFO] (server.py:278) Rule counts so far: {'miss lifts': 9, 'changed closes': 3, 'fast chunks': 182}
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:39782 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:55578 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:50228 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:54238 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:53718 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:59824 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:43820 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:42750 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:38560 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:33846 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:38466 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:36042 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:39996 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:43858 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[v3] INFO:     127.0.0.1:55860 - "POST /api/v1/keepalive HTTP/1.1" 401 Unauthorized
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB
+[flux] FIT: after an instruction encode: device used 21228 MiB, allocated 9663 MiB, reserved 10268 MiB, peak reserved 10268 MiB

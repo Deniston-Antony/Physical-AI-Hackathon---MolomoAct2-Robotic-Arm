@@ -1,0 +1,569 @@
+"""The Risers router v5: one policy image, two models, both loaded, chosen per session (per episode).
+
+Port 8000 (the platform's) is this front. At boot it starts v3 (MolmoBot-Img, port 8001) and FLUX 3 Action in 8-bit
+(port 8002) side by side on the one GPU. A session (one episode) always opens on v3: the front passes the client's
+websocket handshake and v3's answers through, except v3's ready message: once FLUX is ready, the client gets FLUX's
+ready message instead (captured once from a FLUX session, with v3's session ID put in), so every session runs FLUX's
+client stack (2.2 s chunks, 0.35 s lead) whichever model serves it. The front reads the task of the first request:
+  - a MolmoSpaces wording (route_rule.is_molmospaces): the session stays on v3, byte for byte;
+  - any other wording (RoboLab, the real robot): the front opens a FLUX session with the same handshake, closes the
+    v3 session, and relays the rest of the episode to FLUX, swapping the two session IDs in each message.
+Both models stay loaded, so a choice never waits for a model to start, and sessions of both kinds run at once.
+FLUX is served with its own preset (flux3_v3rules `droid_retry_1step`, ROUTER_FLUX_PRESET).
+
+The front negotiates no websocket extension (it drops Sec-WebSocket-Extensions), so frames are plain and an ID swap
+keeps their length. Standard library only.
+"""
+import ast
+import asyncio
+import os
+import signal
+import struct
+import sys
+import time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from route_rule import is_molmospaces  # noqa: E402
+
+FRONT_PORT, V3_PORT, FLUX_PORT = 8000, 8001, 8002
+KEEPALIVE = '/api/v1/keepalive'
+START_LIMIT_S = 1500  # the longest a model may take to answer its first keepalive
+FLUX_READY_S = 120  # the longest a FLUX session may take to send its ready message
+
+V3_ENV = {
+    'PYTHONPATH': ':'.join(f'/v3/positronic/{p}' for p in ('', 'client', 'wire', 'model_server', 'vocabulary', 'evals'))
+    + ':/opt/molmobot',
+    'VIRTUAL_ENV': '/v3/positronic/.venv',
+    'UV_PROJECT_ENVIRONMENT': '/v3/positronic/.venv',
+    'HF_HOME': '/opt/hf',
+    'PYTORCH_CUDA_ALLOC_CONF': 'expandable_segments:True',
+}
+V3_CMD = [
+    '/v3/positronic/.venv/bin/python', '-m', 'positronic.vendors.molmobot.server', 'droid_half_overlap',
+    '--model.checkpoint_dir=/opt/molmobot/MolmoBot-Img-DROID', '--model.camera=left',
+    '--pipeline.horizon_sec=0.7667', '--model.num_flow_steps=3', '--model.still_calls=3',
+    '--model.reword_tasks=True', '--model.split_tasks=True', '--model.miss_deeper_m=0.02',
+    '--model.close_push_after=6',
+    f'--websocket.served_address.port={V3_PORT}',
+]
+FLUX_CMD = [
+    '/positronic/.venv/bin/python', '-m', 'positronic.vendors.flux3_v3rules.server', os.environ.get('ROUTER_FLUX_PRESET', 'droid_retry_1step'),
+    '--model.model.flux_python=/opt/flux-action/.venv/bin/python',
+    f'--model.model.checkpoint={os.environ.get("FLUX_POLICY_REPO", "")}',
+    f'--model.model.revision={os.environ.get("FLUX_POLICY_REVISION", "")}',
+    f'--model.model.subfolder={os.environ.get("FLUX_POLICY_SUBFOLDER", "")}',
+    '--model.model.text_encode=cpu',
+    f'--model.model.slice_mib={os.environ.get("ROUTER_FLUX_SLICE_MIB", "12800")}',
+    f'--websocket.served_address.port={FLUX_PORT}',
+]
+
+
+def say(msg: str) -> None:
+    print(f'{time.strftime("%H:%M:%S")} [router] {msg}', flush=True)
+
+
+# --- msgpack: just enough to read a session's task and ID ------------------------------------------------------
+
+
+class _Ext:
+    """An ext or bin value the front never looks into."""
+
+
+def _unpack(b: bytes, i: int = 0):  # noqa: C901 - one branch per msgpack type
+    t = b[i]
+    i += 1
+    if t <= 0x7F:
+        return t, i
+    if t >= 0xE0:
+        return t - 0x100, i
+    if 0x80 <= t <= 0x8F:
+        return _map(b, i, t & 0x0F)
+    if 0x90 <= t <= 0x9F:
+        return _arr(b, i, t & 0x0F)
+    if 0xA0 <= t <= 0xBF:
+        n = t & 0x1F
+        return b[i:i + n].decode('utf-8', 'replace'), i + n
+    simple = {0xC0: None, 0xC2: False, 0xC3: True}
+    if t in simple:
+        return simple[t], i
+    sizes = {0xC4: 1, 0xC5: 2, 0xC6: 4}  # bin
+    if t in sizes:
+        n = int.from_bytes(b[i:i + sizes[t]], 'big')
+        i += sizes[t]
+        return _Ext(), i + n
+    sizes = {0xC7: 1, 0xC8: 2, 0xC9: 4}  # ext
+    if t in sizes:
+        n = int.from_bytes(b[i:i + sizes[t]], 'big')
+        i += sizes[t] + 1
+        return _Ext(), i + n
+    fixed = {0xD4: 1, 0xD5: 2, 0xD6: 4, 0xD7: 8, 0xD8: 16}  # fixext
+    if t in fixed:
+        return _Ext(), i + 1 + fixed[t]
+    if t == 0xCA:
+        return struct.unpack('>f', b[i:i + 4])[0], i + 4
+    if t == 0xCB:
+        return struct.unpack('>d', b[i:i + 8])[0], i + 8
+    ints = {0xCC: ('>B', 1), 0xCD: ('>H', 2), 0xCE: ('>I', 4), 0xCF: ('>Q', 8),
+            0xD0: ('>b', 1), 0xD1: ('>h', 2), 0xD2: ('>i', 4), 0xD3: ('>q', 8)}
+    if t in ints:
+        fmt, n = ints[t]
+        return struct.unpack(fmt, b[i:i + n])[0], i + n
+    sizes = {0xD9: 1, 0xDA: 2, 0xDB: 4}  # str
+    if t in sizes:
+        n = int.from_bytes(b[i:i + sizes[t]], 'big')
+        i += sizes[t]
+        return b[i:i + n].decode('utf-8', 'replace'), i + n
+    if t in (0xDC, 0xDD):
+        k = 2 if t == 0xDC else 4
+        return _arr(b, i + k, int.from_bytes(b[i:i + k], 'big'))
+    if t in (0xDE, 0xDF):
+        k = 2 if t == 0xDE else 4
+        return _map(b, i + k, int.from_bytes(b[i:i + k], 'big'))
+    raise ValueError(f'msgpack type {t:#x}')
+
+
+def _arr(b: bytes, i: int, n: int):
+    out = []
+    for _ in range(n):
+        v, i = _unpack(b, i)
+        out.append(v)
+    return out, i
+
+
+def _map(b: bytes, i: int, n: int):
+    out = {}
+    for _ in range(n):
+        k, i = _unpack(b, i)
+        v, i = _unpack(b, i)
+        out[k if isinstance(k, (str, int, float, bool)) or k is None else repr(k)] = v
+    return out, i
+
+
+def unpack(b: bytes):
+    return _unpack(b, 0)[0]
+
+
+def find_task(value) -> str | None:
+    """The first string under a key named `task` (the client's observation keeps it there), anywhere in `value`."""
+    if isinstance(value, dict):
+        for k, v in value.items():
+            if k == 'task' and isinstance(v, str):
+                return v
+        for v in value.values():
+            if (t := find_task(v)) is not None:
+                return t
+    elif isinstance(value, list):
+        for v in value:
+            if (t := find_task(v)) is not None:
+                return t
+    return None
+
+
+# --- websocket frames -----------------------------------------------------------------------------------------
+
+
+class Frame:
+    __slots__ = ('fin', 'op', 'payload', 'raw')
+
+    def __init__(self, fin: bool, op: int, payload: bytes, raw: bytes):
+        self.fin, self.op, self.payload, self.raw = fin, op, payload, raw
+
+
+def _xor(data: bytes, mask: bytes) -> bytes:
+    if not data:
+        return data
+    n = len(data)
+    key = (mask * (n // 4 + 1))[:n]
+    return (int.from_bytes(data, 'little') ^ int.from_bytes(key, 'little')).to_bytes(n, 'little')
+
+
+async def read_frame(r: asyncio.StreamReader) -> Frame:
+    head = await r.readexactly(2)
+    fin, op = bool(head[0] & 0x80), head[0] & 0x0F
+    if head[0] & 0x70:
+        raise ValueError('a websocket extension is in use')
+    masked, n = bool(head[1] & 0x80), head[1] & 0x7F
+    ext = b''
+    if n == 126:
+        ext = await r.readexactly(2)
+        n = int.from_bytes(ext, 'big')
+    elif n == 127:
+        ext = await r.readexactly(8)
+        n = int.from_bytes(ext, 'big')
+    mask = await r.readexactly(4) if masked else b''
+    body = await r.readexactly(n)
+    payload = _xor(body, mask) if masked else body
+    return Frame(fin, op, payload, head + ext + mask + body)
+
+
+def make_frame(fin: bool, op: int, payload: bytes, masked: bool) -> bytes:
+    n = len(payload)
+    b0 = (0x80 if fin else 0) | op
+    m = 0x80 if masked else 0
+    if n < 126:
+        head = bytes([b0, m | n])
+    elif n < 1 << 16:
+        head = bytes([b0, m | 126]) + n.to_bytes(2, 'big')
+    else:
+        head = bytes([b0, m | 127]) + n.to_bytes(8, 'big')
+    if not masked:
+        return head + payload
+    key = os.urandom(4)
+    return head + key + _xor(payload, key)
+
+
+async def read_message(r: asyncio.StreamReader, controls: list[Frame]) -> tuple[int, bytes]:
+    """The next data message (opcode, payload), with its control frames before it collected in `controls`."""
+    parts: list[bytes] = []
+    op = None
+    while True:
+        f = await read_frame(r)
+        if f.op >= 0x8:
+            controls.append(f)
+            if f.op == 0x8:
+                return 0x8, f.payload
+            continue
+        if op is None:
+            op = f.op
+        parts.append(f.payload)
+        if f.fin:
+            return op, b''.join(parts)
+
+
+# --- the router -----------------------------------------------------------------------------------------------
+
+
+class Router:
+    def __init__(self) -> None:
+        self.ready = {'v3': False, 'flux': False}
+        self.procs: dict[str, asyncio.subprocess.Process] = {}
+        self.counts = {'v3': 0, 'flux': 0, 'flux_failed': 0}
+        self.stopping = False
+        self.open = False  # True once both models had their start: before it, the platform gets 503 and waits
+        self.template: tuple[int, bytes, str] | None = None  # FLUX's ready message: (opcode, payload, its session ID)
+        self.template_lock = asyncio.Lock()
+
+    async def flux_template(self, head: bytes) -> tuple[int, bytes, str] | None:
+        """FLUX's ready message, from one FLUX session opened with a client's handshake and closed again."""
+        async with self.template_lock:
+            if self.template is not None or not self.ready['flux']:
+                return self.template
+            fw = None
+            try:
+                fr, fw = await asyncio.open_connection('127.0.0.1', FLUX_PORT)
+                fw.write(head)
+                await fw.drain()
+                answer = await asyncio.wait_for(fr.readuntil(b'\r\n\r\n'), 30)
+                if b' 101 ' in answer.split(b'\r\n', 1)[0]:
+                    async def ready_frame():
+                        while True:
+                            f = await read_frame(fr)
+                            if f.op == 0x8:
+                                raise ConnectionError('FLUX closed the session')
+                            if f.op in (0x1, 0x2) and f.fin:
+                                msg = safe_unpack(f.payload)
+                                if isinstance(msg, dict) and msg.get('status') == 'ready' and isinstance(msg.get('session_id'), str):
+                                    return f.op, f.payload, msg['session_id']
+                    self.template = await asyncio.wait_for(ready_frame(), FLUX_READY_S)
+                    fw.write(make_frame(True, 0x8, struct.pack('>H', 1000), masked=True))
+                    await fw.drain()
+                    meta = safe_unpack(self.template[1])
+                    say(f'FLUX ready message captured: every session gets FLUX\'s client stack; keys {sorted(meta) if isinstance(meta, dict) else "?"}')
+            except (asyncio.TimeoutError, ConnectionError, asyncio.IncompleteReadError, ValueError, OSError) as error:
+                say(f'FLUX ready message not captured: {type(error).__name__}: {error}')
+            finally:
+                if fw is not None:
+                    fw.close()
+            return self.template
+
+    async def start(self, which: str) -> bool:
+        cmd, env, port = (V3_CMD, V3_ENV, V3_PORT) if which == 'v3' else (FLUX_CMD, {}, FLUX_PORT)
+        # python -m puts the working folder first on the path: v3 must start in its own code, not FLUX's /positronic.
+        cwd = '/v3/positronic' if which == 'v3' else '/positronic'
+        cwd = cwd if os.path.isdir(cwd) else None
+        say(f'starting {which} on port {port}')
+        t0 = time.monotonic()
+        proc = await asyncio.create_subprocess_exec(
+            *cmd, cwd=cwd, env={**os.environ, **env}, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.STDOUT
+        )
+        self.procs[which] = proc
+        asyncio.create_task(self.read_log(proc, which))
+        while time.monotonic() - t0 < START_LIMIT_S:
+            if proc.returncode is not None:
+                say(f'{which} exited with {proc.returncode} before it was ready')
+                return False
+            if await keepalive_ok(port):
+                say(f'{which} ready after {time.monotonic() - t0:.0f} s')
+                self.ready[which] = True
+                return True
+            await asyncio.sleep(2)
+        say(f'{which} not ready after {START_LIMIT_S} s')
+        return False
+
+    async def read_log(self, proc: asyncio.subprocess.Process, which: str) -> None:
+        assert proc.stdout is not None
+        async for raw in proc.stdout:
+            print(f'[{which}] {raw.decode(errors="replace").rstrip()}', flush=True)
+        rc = await proc.wait()
+        if self.ready.get(which) and not self.stopping:
+            self.ready[which] = False
+            say(f'{which} died ({rc}); starting it again')
+            await self.start(which)
+
+    async def stop_all(self) -> None:
+        self.stopping = True
+        for p in self.procs.values():
+            if p.returncode is None:
+                p.terminate()
+        for p in self.procs.values():
+            try:
+                await asyncio.wait_for(p.wait(), 60)
+            except asyncio.TimeoutError:
+                p.kill()
+
+    # --- connections --------------------------------------------------------------------------------------
+    async def handle(self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:
+        try:
+            head = await asyncio.wait_for(reader.readuntil(b'\r\n\r\n'), 30)
+        except (asyncio.TimeoutError, asyncio.IncompleteReadError, asyncio.LimitOverrunError, ConnectionError):
+            writer.close()
+            return
+        if not self.open or not self.ready['v3']:
+            first = head.split(b'\r\n', 1)[0].decode(errors='replace').split()
+            path = first[1] if len(first) > 1 else ''
+            # Before v3 answers: 503 (the platform waits); while a model restarts: an alive keepalive.
+            if path.startswith(KEEPALIVE) and self.open:
+                await reply(writer, 200, b'{"alive_seconds": null}', 'application/json')
+            else:
+                await reply(writer, 503, b'', 'text/plain')
+            return
+        is_session = b'upgrade: websocket' in head.lower()
+        if is_session:
+            head = drop_header(head, b'sec-websocket-extensions')
+        try:
+            br, bw = await asyncio.open_connection('127.0.0.1', V3_PORT)
+        except OSError:
+            await reply(writer, 503, b'', 'text/plain')
+            return
+        try:
+            bw.write(head)
+            await bw.drain()
+            if is_session:
+                await self.session(head, reader, writer, br, bw)
+            else:
+                await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+        except (ConnectionError, asyncio.IncompleteReadError, ValueError) as error:
+            say(f'session ended: {type(error).__name__}: {error}')
+        finally:
+            for w in (bw, writer):
+                w.close()
+
+    async def session(self, head: bytes, cr, cw, vr, vw) -> None:
+        """One episode: v3's handshake and messages until the first request, then v3 or FLUX for the rest."""
+        answer = await vr.readuntil(b'\r\n\r\n')
+        cw.write(answer)
+        await cw.drain()
+        if b' 101 ' not in answer.split(b'\r\n', 1)[0]:
+            await pipe(vr, cw)
+            return
+        # v3's waiting messages go to the client as they come; its ready message holds v3's session ID, and goes to
+        # the client as FLUX's ready message with that ID (FLUX's client stack), or as it is if FLUX has none.
+        v3_id: list[str] = []
+        template = await self.flux_template(head) if self.ready['flux'] else None
+
+        async def v3_to_client() -> None:
+            while True:
+                f = await read_frame(vr)
+                msg = safe_unpack(f.payload) if f.op in (0x1, 0x2) and f.fin else None
+                if isinstance(msg, dict) and msg.get('status') == 'ready' and isinstance(msg.get('session_id'), str):
+                    v3_id.append(msg['session_id'])
+                    if template is not None and len(template[2]) == len(v3_id[0]):
+                        top, tpayload, tid = template
+                        cw.write(make_frame(True, top, tpayload.replace(tid.encode(), v3_id[0].encode()), masked=False))
+                    else:
+                        cw.write(f.raw)
+                    await cw.drain()
+                    return
+                cw.write(f.raw)
+                await cw.drain()
+
+        forward = asyncio.create_task(v3_to_client())
+        controls: list[Frame] = []
+        reading = asyncio.create_task(read_message(cr, controls))
+        done, _ = await asyncio.wait({forward, reading}, return_when=asyncio.FIRST_COMPLETED)
+        if forward in done and forward.exception() is not None:
+            reading.cancel()
+            raise forward.exception()
+        op, payload = await reading
+        if not forward.done():
+            # The client spoke before v3's ready message (a close, or an early request): stay on v3.
+            forward.cancel()
+        for c in controls:
+            vw.write(make_frame(True, c.op, c.payload, masked=True))
+        if op == 0x8 or not v3_id:
+            vw.write(make_frame(True, op, payload, masked=True) if op != 0x8 else b'')
+            await vw.drain()
+            await asyncio.gather(pipe(cr, vw), pipe(vr, cw))
+            return
+        msg = safe_unpack(payload)
+        task = find_task(msg) if msg is not None else None
+        to_flux = task is not None and not is_molmospaces(task) and self.ready['flux']
+        if task is not None and not is_molmospaces(task) and not self.ready['flux']:
+            say(f'task {task!r}: FLUX is not ready, v3 serves it')
+        if not to_flux:
+            self.counts['v3'] += 1
+            vw.write(make_frame(True, op, payload, masked=True))
+            await vw.drain()
+            await asyncio.gather(pipe(cr, vw), pipe(vr, cw))
+            return
+        # FLUX: a session of its own, the same handshake; its waiting and ready messages stay here.
+        try:
+            fr, fw = await asyncio.open_connection('127.0.0.1', FLUX_PORT)
+        except OSError:
+            fr = fw = None
+        flux_id = None
+        if fw is not None:
+            try:
+                fw.write(head)
+                await fw.drain()
+                fanswer = await asyncio.wait_for(fr.readuntil(b'\r\n\r\n'), 30)
+                if b' 101 ' in fanswer.split(b'\r\n', 1)[0]:
+                    flux_id = await asyncio.wait_for(flux_ready(fr), FLUX_READY_S)
+            except (asyncio.TimeoutError, ConnectionError, asyncio.IncompleteReadError, ValueError) as error:
+                say(f'FLUX session did not open: {type(error).__name__}: {error}')
+        if flux_id is None or len(flux_id) != len(v3_id[0]):
+            self.counts['flux_failed'] += 1
+            say(f'task {task!r}: no FLUX session; v3 serves it ({self.counts})')
+            if fw is not None:
+                fw.close()
+            vw.write(make_frame(True, op, payload, masked=True))
+            await vw.drain()
+            await asyncio.gather(pipe(cr, vw), pipe(vr, cw))
+            return
+        self.counts['flux'] += 1
+        if self.counts['flux'] <= 3 or self.counts['flux'] % 20 == 0:
+            say(f'task {task!r}: FLUX ({self.counts})')
+        # v3's session ends: a normal close, as a client that leaves sends.
+        vw.write(make_frame(True, 0x8, struct.pack('>H', 1000), masked=True))
+        await vw.drain()
+        old, new = v3_id[0].encode(), flux_id.encode()
+        fw.write(make_frame(True, op, payload.replace(old, new), masked=True))
+        await fw.drain()
+        try:
+            await asyncio.gather(relay(cr, fw, old, new, masked=True), relay(fr, cw, new, old, masked=False))
+        finally:
+            fw.close()
+
+
+async def flux_ready(r: asyncio.StreamReader) -> str:
+    while True:
+        f = await read_frame(r)
+        if f.op in (0x1, 0x2) and f.fin:
+            msg = safe_unpack(f.payload)
+            if isinstance(msg, dict):
+                if msg.get('status') == 'ready' and isinstance(msg.get('session_id'), str):
+                    return msg['session_id']
+                if msg.get('status') == 'error' or 'error' in msg:
+                    raise ValueError(f'FLUX refused the session: {msg}')
+        elif f.op == 0x8:
+            raise ConnectionError('FLUX closed the session')
+
+
+async def relay(src: asyncio.StreamReader, dst: asyncio.StreamWriter, old: bytes, new: bytes, masked: bool) -> None:
+    """Messages from `src` to `dst` with the session ID `old` swapped for `new`; control frames pass unchanged."""
+    try:
+        while True:
+            f = await read_frame(src)
+            payload = f.payload.replace(old, new) if f.op < 0x8 else f.payload
+            dst.write(make_frame(f.fin, f.op, payload, masked))
+            await dst.drain()
+            if f.op == 0x8:
+                return
+    except (ConnectionError, asyncio.IncompleteReadError, asyncio.CancelledError):
+        pass
+    finally:
+        try:
+            dst.write_eof()
+        except (OSError, RuntimeError):
+            pass
+
+
+def safe_unpack(payload: bytes):
+    try:
+        return unpack(payload)
+    except (ValueError, IndexError, struct.error, UnicodeDecodeError):
+        return None
+
+
+def drop_header(head: bytes, name: bytes) -> bytes:
+    lines = head.split(b'\r\n')
+    return b'\r\n'.join(line for line in lines if not line.lower().startswith(name + b':'))
+
+
+async def pipe(src: asyncio.StreamReader, dst: asyncio.StreamWriter) -> None:
+    try:
+        while data := await src.read(1 << 16):
+            dst.write(data)
+            await dst.drain()
+    except (ConnectionError, asyncio.CancelledError):
+        pass
+    finally:
+        try:
+            dst.write_eof()
+        except (OSError, RuntimeError):
+            pass
+
+
+async def reply(writer: asyncio.StreamWriter, code: int, body: bytes, ctype: str) -> None:
+    text = {200: 'OK', 503: 'Service Unavailable'}[code]
+    writer.write(
+        f'HTTP/1.1 {code} {text}\r\nContent-Type: {ctype}\r\nContent-Length: {len(body)}\r\nConnection: close\r\n\r\n'
+        .encode() + body
+    )
+    try:
+        await writer.drain()
+    finally:
+        writer.close()
+
+
+async def keepalive_ok(port: int) -> bool:
+    try:
+        r, w = await asyncio.wait_for(asyncio.open_connection('127.0.0.1', port), 3)
+    except (OSError, asyncio.TimeoutError):
+        return False
+    try:
+        token = os.environ.get('AUTH_TOKEN')
+        auth = f'Authorization: Bearer {token}\r\n' if token else ''
+        w.write(f'POST {KEEPALIVE} HTTP/1.1\r\nHost: localhost\r\n{auth}Content-Length: 0\r\nConnection: close\r\n\r\n'.encode())
+        await w.drain()
+        status = await asyncio.wait_for(r.readline(), 5)
+        return b' 200 ' in status
+    except (OSError, asyncio.TimeoutError):
+        return False
+    finally:
+        w.close()
+
+
+async def main() -> None:
+    router = Router()
+    server = await asyncio.start_server(router.handle, '0.0.0.0', FRONT_PORT)
+    say(f'front on port {FRONT_PORT}')
+    loop = asyncio.get_running_loop()
+    stop = asyncio.Event()
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        loop.add_signal_handler(sig, stop.set)
+    # v3 first (it serves every session's opening), then FLUX next to it.
+    if not await router.start('v3'):
+        say('v3 did not start')
+    if not await router.start('flux'):
+        say('FLUX did not start: v3 serves every session')
+    router.open = True
+    say(f'open: v3 {"ready" if router.ready["v3"] else "DOWN"}, FLUX {"ready" if router.ready["flux"] else "DOWN"}')
+    async with server:
+        await stop.wait()
+    say(f'sessions: {router.counts}')
+    await router.stop_all()
+
+
+if __name__ == '__main__':
+    asyncio.run(main())
