@@ -76,6 +76,11 @@ EMPTY_IS_REAL = os.environ.get('ROUTER_EMPTY_IS_REAL', '0') == '1'
 # v10e: with no rig, every 640x360 session (MolmoSpaces lab, RoboLab, the real robot) goes to this model. Board 3 Dec on
 # that pool: pi0.5 67 successes (v10c) vs FLUX 43 (v10d). ROUTER_WIDE=flux restores v10d.
 WIDE_MODEL = os.environ.get('ROUTER_WIDE', 'pi05')
+# v10f: RoboLab standard starts every episode at the DROID home pose (joint 4 = -2.51); RoboLab lab, MolmoSpaces lab and
+# the real robot start near the lab pose (joint 4 -1.58 to -1.71). Board 3-4 Dec on RoboLab standard: FLUX 0.593 vs
+# pi0.5 0.518. So a 640x360 session whose first joint 4 is below this goes to HOME_MODEL. ROUTER_HOME=off gives v10e.
+HOME_J4 = float(os.environ.get('ROUTER_HOME_J4', '-2.1'))
+HOME_MODEL = os.environ.get('ROUTER_HOME', 'flux')
 V3_RIGS = ('remote.molmo_spaces.',)  # MolmoSpaces, every set
 FLUX_RIGS = ('remote.robolab.',)
 
@@ -260,6 +265,33 @@ def find_descriptor(value) -> str | None:
     elif isinstance(value, list):
         for v in value:
             if (t := find_descriptor(v)) is not None:
+                return t
+    return None
+
+
+def find_joints(value, depth: int = 0) -> list[float] | None:
+    """robot_state.q of the first request as floats (a numpy array the client packs as {__ndarray__, data, dtype,
+    shape}), or None."""
+    if depth > 8:
+        return None
+    if isinstance(value, dict):
+        keys = {str(k): x for k, x in value.items()}
+        q = keys.get('robot_state.q')
+        if isinstance(q, dict):
+            qk = {str(k): x for k, x in q.items()}
+            data, dtype = qk.get('data'), qk.get('dtype')
+            raw = data.data if isinstance(data, _Ext) else data if isinstance(data, (bytes, bytearray)) else None
+            if raw and dtype in ('<f4', '<f8') and len(raw) % (4 if dtype == '<f4' else 8) == 0:
+                n = len(raw) // (4 if dtype == '<f4' else 8)
+                return list(struct.unpack(('<%df' if dtype == '<f4' else '<%dd') % n, raw))
+        elif isinstance(q, list) and all(isinstance(x, (int, float)) for x in q):
+            return [float(x) for x in q]
+        for v in keys.values():
+            if (t := find_joints(v, depth + 1)) is not None:
+                return t
+    elif isinstance(value, list):
+        for v in value:
+            if isinstance(v, (dict, list)) and (t := find_joints(v, depth + 1)) is not None:
                 return t
     return None
 
@@ -624,7 +656,16 @@ class Router:
                 wanted = 'v3' if skill else 'pi05'
                 why = ('image size' if by_size else 'wording') + (', v3 skill' if skill else ', other skill')
             else:
-                wanted, why = WIDE_MODEL, 'no rig, 640x360: MolmoSpaces lab, RoboLab or the real robot'
+                try:
+                    q = find_joints(msg)
+                except Exception as e:  # noqa: BLE001 - a rule error must not end the episode
+                    say(f'find_joints failed ({e!r})')
+                    q = None
+                if HOME_MODEL != 'off' and q is not None and len(q) >= 4 and q[3] < HOME_J4:
+                    wanted, why = HOME_MODEL, f'no rig, 640x360, home pose (joint 4 {q[3]:.2f}): RoboLab standard'
+                else:
+                    j4 = f'{q[3]:.2f}' if q is not None and len(q) >= 4 else 'none'
+                    wanted, why = WIDE_MODEL, f'no rig, 640x360, joint 4 {j4}: lab sets or the real robot'
         model = wanted
         if model != 'v3' and not self.ready[model]:  # a model that is down: the other big one, then v3
             spare = 'flux' if model == 'pi05' else 'pi05'

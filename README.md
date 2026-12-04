@@ -11,13 +11,13 @@ This README is a log of the work, **newest first**. The first steps (31 October)
 A full report of the work from image v3 to 10 November, with more pictures, is in
 [`reports/2026-11-10-changes-since-v3.pdf`](reports/2026-11-10-changes-since-v3.pdf).
 
-## Current status (4 December 2026, 08:00 UTC)
+## Current status (4 December 2026, evening)
 
 | | |
 |---|---|
 | Best stage-2 score | **Router v8** (30 November): total **0.552**, rank 8 of 56 on 1 December (the board keeps each team's best run) |
-| Last submission (the finale entry) | **Router v10e** (4 December): v3 + π0.5 DROID + 8-bit FLUX 3 Action in one image, all three in int8 or 8-bit to fit the 24 GB GPU slice. Total **0.530** (MolmoSpaces standard 0.64, lab 0.527; RoboLab standard 0.518, lab 0.436): our best since v9 (0.550) |
-| Finale entry image | `docker.io/denistonantony/policy-router@sha256:689e9eb8070cdb16431e27376d2cc046a6f2ca126dab6e2d5f655a1b52fbce49` (53.0 GB unpacked, 34.9 GB gzip) |
+| Last submission (the finale entry) | **Router v10f** (4 December): v3 + π0.5 DROID + 8-bit FLUX 3 Action in one image, all three in int8 or 8-bit to fit the 24 GB GPU slice. With no rig descriptor, the frame size and the arm's start pose pick the model. Total **0.531** (MolmoSpaces standard 0.62, lab 0.491; RoboLab standard 0.558, lab 0.455) |
+| Finale entry image | `docker.io/denistonantony/policy-router@sha256:aa979cd0f3587aa0e8df3e07bceaacc4a2b5f5fac9d1b2d1f05c708ece60e94a` (53.0 GB unpacked, 34.9 GB gzip) |
 | Board change found 3 December | Since about 17:34 UTC on 2 December both simulators send the rig descriptor of the real robot (an empty string), not `remote.molmo_spaces.droid` / `remote.robolab.droid`. Every descriptor-routed image is affected. The organisers confirmed it by e-mail on 3 December |
 | Finalists | The top 10 of a hidden re-run of each team's **last** scored stage-2 submission (13 December close); the winners come from the real robot only (15–17 December) |
 | Real robot | v9.2 on the platform's Franka (2 December): 3 of 8 episodes |
@@ -31,6 +31,7 @@ Every board submission. "Change" compares the score with our best score before t
 
 | Date (UTC) | Submission | Model and setting | Solved | Score | Change | Board rank |
 |---|---|---|---|---|---|---|
+| 4 Dec | `5e9f19db397a81fb` | **Router v10f**: v10e + a 640×360 session whose arm starts at the DROID home pose (joint 4 below −2.1: RoboLab standard) → FLUX. MolmoSpaces 0.555 (standard 0.620, lab 0.491), RoboLab 0.506 (standard **0.558**, lab 0.455), total **0.531**. Routing exact: FLUX got all 131 sessions at joint 4 = −2.51, π0.5 all 264 at −1.64 | – | – | −0.021 | (best stays v8) |
 | 4 Dec | `b299e70b1725eab` | **Router v10e**: v10d, but every 640×360 session with no rig (MolmoSpaces lab, RoboLab, the real robot) → π0.5; FLUX loaded but unused. MolmoSpaces 0.584 (standard 0.640, lab 0.527), RoboLab 0.477 (standard 0.518, lab 0.436), total **0.530** | – | – | −0.022 | (best stays v8) |
 | 3 Dec | `1bfcf81a6a9c0f4f` | Router v10d: no rig → MolmoSpaces frame size (624×352) or wording to v3/π0.5, every 640×360 session to FLUX. MolmoSpaces standard **0.680**, lab **0.109**; RoboLab standard 0.593, lab 0.291; total 0.418 | – | – | −0.134 | (best stays v8) |
 | 3 Dec | `740bcf175a9f67ab` | Router v10c: three models in one image (int8 v3, int8 π0.5, 8-bit FLUX). The board sent an empty descriptor, so every session went to π0.5: MolmoSpaces standard **0.06**, lab 0.509; RoboLab standard 0.457, lab 0.455; total 0.370 | – | – | −0.182 | (best stays v8) |
@@ -132,6 +133,7 @@ The ten submissions from v3 on are between 197 and 219. Six of them are within �
 | 1 Dec | π0.5 DROID beside v3 (router v9), built from the official image's layers | Cloud check offline: both models ready in 66 s, 19.5 GB GPU, no errors | **Yes, for the finale**: board 0.550 (v8 0.552), MolmoSpaces lab 19 → 32/55, RoboLab standard 0.618 → 0.468 |
 | 3 Dec | **Three models in one 24 GB slice** (int8 v3 LLM blocks, int8 π0.5 Gemma weights with a fixed JAX allocator, 8-bit FLUX with an int8 text encoder on the CPU) | H100 cloud test offline: all three ready, GPU 23,470 of 24,192 MiB, routing right; actions vs bf16 0.002 rad (seed spread 0.03) | Makes v10 possible; image 53.0 of 55 GB |
 | 4 Dec | **No rig → frame size for MolmoSpaces standard, π0.5 for every 640×360 session** (v10e) | Board 3 Dec on the 640×360 pool: π0.5 67 successes (v10c) vs FLUX 43 (v10d) | Total 0.418 → **0.530** |
+| 4 Dec | **Start pose picks RoboLab standard → FLUX** (v10f) | Downloaded episodes: RoboLab standard always starts at the DROID home pose (joint 4 −2.51), the lab sets and the real robot near −1.65; board routing exact (131 / 264 sessions) | RoboLab standard 0.518 → 0.558; total 0.531 (MolmoSpaces noise) |
 | 13 Nov | Still-arm rule for the wordings of RoboLab ("Put the X in the Y") | The rule matched 0 of 120 RoboLab tasks before, 54 after. RoboLab cloud test 0.49 → 0.51, no task worse | RoboLab only (from stage 2) |
 
 ### Changes that did not help
@@ -183,7 +185,7 @@ episode per task, one task moves the mean score by 0.08.
 
 ---
 
-## 3–4 December: three models in one image, and the board drops the rig descriptor (v10c 0.370 → v10d 0.418 → v10e 0.530)
+## 3–4 December: three models in one image, and the board drops the rig descriptor (v10c 0.370 → v10d 0.418 → v10e 0.530 → v10f 0.531)
 
 ### Summary
 
@@ -193,7 +195,9 @@ episode per task, one task moves the mean score by 0.08.
 | 3 Dec | v10c on the board | **0.370**: every session went to π0.5. MolmoSpaces standard **0.06** |
 | 3 Dec | Cause: since about 17:34 UTC on 2 December both simulators send the rig descriptor of the real robot (`''`). The router read `''` as the real robot | Organisers' e-mail of 3 December: the simulators now send the descriptor of the real DROID robot, on purpose |
 | 3 Dec | **v10d**: with no rig, frame size and wording decide; MolmoSpaces standard (624×352) → v3 / π0.5, every 640×360 session → FLUX | **0.418**: MolmoSpaces standard back to **0.68**, but FLUX scored only 6/55 on MolmoSpaces lab |
-| 4 Dec | **v10e**: every 640×360 session → π0.5 instead of FLUX | **0.530**, our best since v9; the finale entry |
+| 4 Dec | **v10e**: every 640×360 session → π0.5 instead of FLUX | **0.530**, our best since v9 |
+| 4 Dec | Downloaded the stored episodes of v10e and of our real-robot run (`positronic eval download`): RoboLab standard always starts at the DROID home pose, the lab sets and the real robot near a different "lab" pose | A new signal in the first request: the arm's joint state |
+| 4 Dec | **v10f**: RoboLab standard (start at the home pose) → FLUX, the rest as v10e | **0.531**; RoboLab standard 0.518 → 0.558, both MolmoSpaces parts a little lower on the same routing (noise); the finale entry |
 
 ### Fitting three models into 24 GB and 55 GB
 
@@ -226,16 +230,16 @@ descriptor → FLUX; the real robot (descriptor `''`) → π0.5. Every session u
 
 ### Board results
 
-| Part (episodes) | v9.2, 2 Dec | v10c, 3 Dec | v10d, 3 Dec | **v10e, 4 Dec** |
-|---|---|---|---|---|
-| MolmoSpaces standard (50) | 0.620 | 0.060 | **0.680** | 0.640 |
-| MolmoSpaces lab (55) | 0.491 | 0.509 | 0.109 | **0.527** |
-| RoboLab standard (50) | **0.597** | 0.457 | 0.593 | 0.518 |
-| RoboLab lab (55) | 0.382 | **0.455** | 0.291 | 0.436 |
-| **Total** | 0.523 | 0.370 | 0.418 | **0.530** |
-| Sessions per model (policy logs) | – | π0.5 all | v3 / π0.5 on 624×352, FLUX on 640×360 | v3 / π0.5 on 624×352, π0.5 on 640×360 |
+| Part (episodes) | v9.2, 2 Dec | v10c, 3 Dec | v10d, 3 Dec | v10e, 4 Dec | **v10f, 4 Dec** |
+|---|---|---|---|---|---|
+| MolmoSpaces standard (50) | 0.620 | 0.060 | **0.680** | 0.640 | 0.620 |
+| MolmoSpaces lab (55) | 0.491 | 0.509 | 0.109 | **0.527** | 0.491 |
+| RoboLab standard (50) | **0.597** | 0.457 | 0.593 | 0.518 | 0.558 |
+| RoboLab lab (55) | 0.382 | **0.455** | 0.291 | 0.436 | **0.455** |
+| **Total** | 0.523 | 0.370 | 0.418 | 0.530 | **0.531** |
+| Sessions per model (policy logs) | – | π0.5 all | v3 / π0.5 on 624×352, FLUX on 640×360 | v3 / π0.5 on 624×352, π0.5 on 640×360 | as v10e, but FLUX for 640×360 at the home pose |
 
-No errors or late answers in any of the three runs. The policy logs also show that the platform ran each image in at
+No errors or late answers in any of the four runs. The policy logs also show that the platform ran each image in at
 least two copies at once, as the organisers' e-mail of 3 December says.
 
 **Why v10c failed.** Every request of v10c carried `descriptor: ''`. In the earlier board logs it was
@@ -261,14 +265,46 @@ FLUX solved 15–16 of 55 MolmoSpaces lab tasks in late November. Its fall to 6 
 27 November to the lab tasks (the gripper closes further for the same command, and the arm lost its joint torque
 bias). v10e sends the pool to π0.5 and kept v10d's MolmoSpaces standard routing: 0.530.
 
+### A new signal: the arm's start pose (v10f)
+
+positronic 0.4.13 can download every file a board run stored (`positronic eval download`). We downloaded the four
+parts of v10e (about 9.5 GB) and the 8 episodes of our real-robot run of 2 December, and compared what the policy
+sees in its first request: the joint state, the gripper, the timing and the camera frames
+(`risers/analysis/v10_signal/features.py`, `compare.py`).
+
+| Source (episodes) | Frames to the policy | Start joint state (rad) | Joint 4 |
+|---|---|---|---|
+| RoboLab standard (50) | 640×360 | `[0, −0.628, 0, −2.513, 0, 1.885, 0]`, the DROID home pose, the same in every episode | **−2.51** |
+| RoboLab lab (55) | 640×360 | `[−0.029, −0.267, −0.052, −1.645, −0.054, 1.579, 0.089]`, the same in every episode | −1.65 |
+| MolmoSpaces lab (55) | 640×360 | the same "lab" pose as RoboLab lab | −1.65 |
+| Real robot (8, 2 Dec) | 640×360 | near the lab pose, ±0.03–0.09 per joint | −1.58 to −1.71 |
+| MolmoSpaces standard (50) | 624×352 | random, near the home pose | −2.37 to −2.54 |
+
+The router already reads the first request, and `robot_state.q` is in it. Rule of v10f: a 640×360 session (not
+MolmoSpaces by size or wording) whose start joint 4 is below **−2.1** goes to FLUX; the rest to π0.5 as in v10e.
+The margin is about 0.4 rad on each side. If the hidden re-run moves RoboLab standard's start pose far from home,
+those sessions fall back to π0.5, which is v10e. The real robot is left on π0.5: telling it apart from the lab
+simulators would rely on the lab pose staying exact, and the re-run may change it.
+
+Test before the submission (`test_v10f.py`): requests packed as the client packs them, with the start joint states of
+the 268 downloaded episodes, through v10f's own parser: RoboLab standard 50/50 → FLUX, every lab and real-robot
+episode → π0.5, MolmoSpaces standard unchanged, a request with no joint state → π0.5.
+
+On the board the rule was exact: FLUX got all 131 sessions that started at joint 4 = −2.51, π0.5 all 264 at −1.64.
+RoboLab standard rose from 0.518 (π0.5, v10e) to 0.558 (FLUX); FLUX scored 0.593 on it in v10d. Both MolmoSpaces parts
+fell a little on the same routing as v10e (0.64 → 0.62, 0.527 → 0.491), which is the noise of one run. So v10f is
+expected about 0.01–0.02 above v10e; one run cannot show a gain that small.
+
 ### What we learnt
 
 - **A routing signal can disappear.** The descriptor was the documented way to tell the simulators apart, and it
   went away between two submissions. A fallback must be tested, not assumed.
 - **Check the routes of a board run, not only the score.** The policy log of v10c showed the cause in its first line
   (`route pi05 (real robot; rig '')`).
+- **Download the episodes of a run.** The stored episodes showed a signal (the start pose) that the policy log and
+  the score never showed.
 - **8-bit FLUX must be tested on the board's GPU class.** It hangs on SM89 cloud GPUs and works on H100.
-- **Trade-off for the finale:** the real robot also sends 640×360, so v10e gives it π0.5. On the real-robot board
+- **Trade-off for the finale:** the real robot also sends 640×360 and starts near the lab pose, so v10e and v10f give it π0.5. On the real-robot board
   data (2 December) π0.5 solves 49% of the tasks and FLUX 55%. But only a team that qualifies in the hidden re-run
   reaches the robot.
 
@@ -2308,12 +2344,11 @@ in all three board runs.
 
 ## Next
 
-1. **Keep v10e as the last scored image** unless a change beats it by more than the run-to-run noise (about ±0.03
+1. **Keep v10f as the last scored image** unless a change beats it by more than the run-to-run noise (about ±0.03
    total). The finalists come from a hidden re-run of the last scored submission, so a lucky board run is worth
    nothing.
-2. **RoboLab standard** is where v10e trails (π0.5 0.518 against FLUX 0.593). FLUX is still in the image; if any
-   request field can separate RoboLab standard from the lab sets, those sessions could go back to FLUX.
-3. **Real robot:** v10e gives it π0.5 (49% against FLUX's 55% on the real-robot board data). It cannot be told apart
+2. **RoboLab standard** went back to FLUX in v10f (start pose). Other parts have no clear better model left.
+3. **Real robot:** v10f gives it π0.5 (49% against FLUX's 55% on the real-robot board data). It cannot be told apart
    from the 640×360 simulator sessions.
 
 ## Repository layout
@@ -2346,10 +2381,11 @@ in all three board runs.
 | `risers/tools/oci_compose_v9.py`, `oci_unpacked_size.py` | Build v9 from router v8 and `positro/pi05-droid` layers with no Docker; count the unpacked size as the platform does |
 | `risers/cloud_job/` (v6, v9) | `create_v6_vm.sh`, `create_pair6.sh`, `cloud_v6.sh`, `cloud_v6/vm_mix.sh` (v6 test: lab wording and RoboLab); `cloud_v9.sh`, `cloud_v9/vm_v9.sh` (one L40S, image with no route out, 6 episodes) and its logs |
 | `risers/competition_runs/stage2_1127_1201/` | Board results of v5 (29 Nov), v6, v7, v8 (`result.json` per part, status), submit scripts, `cmp5.py` (task-type tables), `v8_replays/` (task text and outcome per episode) |
-| `risers/router_v10/` | Router v10e, the finale entry (4 December): `front.py` (three backends; no rig → frame size and wording, 640×360 → π0.5; `ROUTER_WIDE=flux` gives v10d), `front_v10c.py` and `front_v10d.py` (the earlier routing), `risers/` (int8 loaders for v3 and π0.5, `v3_q8_server.py`), `risers_flux_te_q8.py` and `backend_fit.py` (FLUX int8 text encoder), `openpi_scripts/serve_policy.py`, `compose_v10.py` (builds the image from v9.2 and v8 layers with no Docker) |
+| `risers/router_v10/` | Router v10f, the finale entry (4 December): `front.py` (three backends; no rig → frame size and wording; 640×360 at the home pose (`ROUTER_HOME_J4`, −2.1) → FLUX, other 640×360 → π0.5; `ROUTER_HOME=off` gives v10e, `ROUTER_WIDE=flux` v10d), `front_v10c.py`, `front_v10d.py`, `front_v10e.py` (the earlier routing), `risers/` (int8 loaders for v3 and π0.5, `v3_q8_server.py`), `risers_flux_te_q8.py` and `backend_fit.py` (FLUX int8 text encoder), `openpi_scripts/serve_policy.py`, `compose_v10.py` (builds the image from v9.2 and v8 layers with no Docker) |
 | `risers/int8/` | int8 converters and checks: `v3_q8/` (v3 language-model linears, bf16 comparison), `pi05_q8/` (π0.5 Gemma weights in JAX), `flux_te_q8/` (FLUX text encoder) |
 | `risers/cloud_job/cloud_v10.sh`, `cloud_v10/` | v10 cloud test on one H100 with no route out: 11 MolmoSpaces sessions in 3 streams, GPU per process; the log of the passing run |
-| `risers/competition_runs/stage2_1203_1204/` | Board results of v10c, v10d and v10e (`<image>.<part>.json`) and their submit scripts |
+| `risers/analysis/v10_signal/` | Start-pose analysis of 4 December: `features.py` (per downloaded episode: start joints, gripper, timing, camera frames), `compare.py`, `test_v10f.py`, `features.jsonl` |
+| `risers/competition_runs/stage2_1203_1204/` | Board results of v10c, v10d, v10e and v10f (`<image>.<part>.json`) and their submit scripts |
 | `risers/nebius_train/` | GR00T training scripts (1 November) |
 | `reports/` | Test reports, the report of 10 November (`2026-11-10-changes-since-v3.pdf`, pictures in `images_1110/`), and the charts and pictures of this README for 10–14 November (`images_1116/`, made by `scripts_1116/`) |
 
