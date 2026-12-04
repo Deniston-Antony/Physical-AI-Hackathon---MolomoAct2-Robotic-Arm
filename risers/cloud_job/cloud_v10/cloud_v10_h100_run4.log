@@ -1,0 +1,36 @@
+2026-12-03 15:56:22 CREATE: H100 (8-bit FLUX hangs on SM89 L40S), every ~5 min until 16:56:22
+2026-12-03 15:57:04 CREATE: gpu-h100-sxm 1gpu-16vcpu-200gb: computeinstance-e00x54vjj2bv04h0zg state RUNNING
+2026-12-03 15:57:04 VM computeinstance-e00x54vjj2bv04h0zg at 195.242.13.204; wait for ssh, uv, docker and the GPU
+2026-12-03 15:58:08 VM ready: 16 196 GB RAM NVIDIA H100 80GB HBM3, 81559 MiB 
+2026-12-03 15:58:14 VM job started
+2026-12-03 15:58:14 [vm] image pull, client sync and RoboLab setup start
+2026-12-03 15:58:43 [vm] client setup done in 29 s
+2026-12-03 16:07:46 [vm] pull done after 572 s; disk  74G 168G
+2026-12-03 16:08:26 [vm] offline checks: internet: offline URLError;own hostname: 172.18.0.2;outside name: no answer gaierror;
+2026-12-03 16:12:44 [vm] router after 258 s: [v3] [risers-v3q8] 144 linears int8 (from model_q8.pt), load 5 s, GPU allocated 5.93 GiB 15:08:47 [router] v3 ready after 20 s [pi05] [risers-pi05q8] on: Gemma layer weights load as int8 (scales on axis -2), compute in bf16 [pi05] [risers-pi05q8] loaded params_q8.safetensors: 12 int8 tensors, 4 s; GPU in use 0.00 GiB 15:09:27 [router] pi05 ready after 40 s [flux] [risers-te-q8] on [flux] [risers-te-q8] text encoder from risers_q8.safetensors in 2 s (build 0 s; 316 vision/tied tensors not loaded; FLUX encodes text only) 15:12:43 [router] flux ready after 196 s 15:12:43 [router] open: v3 ready, pi05 ready, flux ready 
+2026-12-03 16:12:44 [vm] GPU after load: 23178 MiB; per process: 7960, 7508 MiB;8320, 4734 MiB;9591, 10914 MiB;; container: 7827 /usr/local/bin/python3.12 /router/front.py ;7960 /v3/positronic/.venv/bin/python /router/risers/v3_q8_server.py droid_half_overlap;8231 /pi05pos/.venv/bin/python /router/pi05_server.py droid_jointpos_lead;8316 uv run --frozen;8320 /.venv/bin/python3 scripts/serve_policy.py --port;9511 /positronic/.venv/bin/python -m positronic.vendors.flux3_v3rules.server;9591 /opt/flux-action/.venv/bin/python -P /positronic/positronic/vendors/flux3_v3rules/backend_fit.py;9981 /opt/flux-action/.venv/bin/python /opt/flux-action/.venv/lib/python3.12/site-packages/torch/_inductor/compile_worker/__main__.py -
+2026-12-03 16:19:25 [vm] MolmoSpaces warm (episodes 0) ended with code 0
+2026-12-03 16:23:12 [vm] MolmoSpaces A (episodes 6,10,17) ended with code 0
+2026-12-03 16:29:06 [vm] MolmoSpaces B (episodes 1,7,11,13) ended with code 0
+2026-12-03 16:29:09 [vm] MolmoSpaces R (episodes 2,20,15) ended with code 0
+2026-12-03 16:29:09 [vm] episodes: 11; successes: 5
+2026-12-03 16:29:09 [vm] routes: v3 'pick up the cup.';flux 'pick up the screwdriver.';v3 'pick up the mechanism.';v3 'pick up the ladle and place it on the bowl.';flux 'pick up the shaker and place it on the bowl.';pi05 'open the table.';v3 'close the drawer.';v3 'pick up the mug and place it on the bowl.';v3 'close the table.';flux 'open the desk.';pi05 'open the dresser.';
+2026-12-03 16:29:09 [vm] GPU peak per process (MiB): 8320, 4898; 16240, 516; 7960, 7588; 9591, 10984; 
+2026-12-03 16:29:09 [vm] GPU peak (whole card, sims too): 31301 MiB
+2026-12-03 16:30:58 the VM job ended
+waiting for operation "computeoperation-e00hfg841tvk8a564j" over resource "computeinstance-e00x54vjj2bv04h0zg" to complete
+id: computeoperation-e00hfg841tvk8a564j
+description: Delete Instance
+created_at: "2026-12-03T15:30:58.503068Z"
+finished_at: "2026-12-03T15:31:53.381441Z"
+resource_id: computeinstance-e00x54vjj2bv04h0zg
+status: {}
+progress_tracker:
+  description: Deleting instance
+  started_at: "2026-12-03T15:30:58.503068Z"
+  finished_at: "2026-12-03T15:31:53.381441Z"
+
+2026-12-03 16:31:53 DELETED risers-v10 after 0.58 h = $1.71
+VMs left: []
+2026-12-03 16:31:54 copied to the SSD
+2026-12-03 16:31:54 DONE
