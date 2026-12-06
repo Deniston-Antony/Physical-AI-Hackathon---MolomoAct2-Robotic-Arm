@@ -81,6 +81,143 @@ The board shows the best score of each team, so a worse submission does not lowe
 The ten submissions from v3 on are between 197 and 219. Six of them are within ±6 of v3, the noise of one board run
 (see "Run-to-run noise" below).
 
+### Stage-2 results split by test set
+
+Board `competition.sim_stage_2_v5` (from 26 November). One table per test set, newest first. "vs previous" compares with the run above it in time; "vs best" with the best score on this set before that run. The total is the mean of MolmoSpaces (standard and lab) and RoboLab (standard and lab).
+
+#### MolmoSpaces standard (50 episodes)
+
+| Date | Router | Model on this set | Solved | Score | vs previous | vs best before |
+|---|---|---|---|---|---|---|
+| 5 Dec | **v10i** (last) | v3 | 35/50 | 0.700 | +0.060 | −0.020 |
+| 5 Dec | v10h | v3 | 32/50 | 0.640 | +0.020 | −0.080 |
+| 4 Dec | v10f | v3 | 31/50 | 0.620 | −0.020 | −0.100 |
+| 4 Dec | v10e | v3 | 32/50 | 0.640 | −0.040 | −0.080 |
+| 3 Dec | v10d | v3 | 34/50 | 0.680 | +0.620 | −0.040 |
+| 3 Dec | v10c | π0.5 | 3/50 | 0.060 | −0.560 | −0.660 |
+| 2 Dec | v9.2 | v3 | 31/50 | 0.620 | +0.540 | −0.100 |
+| 2 Dec | Cosmos3 int8 | Cosmos3 | 4/50 | 0.080 | −0.540 | −0.640 |
+| 1 Dec | v9.1 | v3 | 31/50 | 0.620 | −0.020 | −0.100 |
+| 1 Dec | v9 | v3 | 32/50 | 0.640 | −0.040 | −0.080 |
+| 30 Nov | **v8** (best total) | v3 | 34/50 | 0.680 | +0.020 | −0.040 |
+| 30 Nov | v7 | v3 | 33/50 | 0.660 | −0.040 | −0.060 |
+| 29 Nov | v6 | v3 | 35/50 | 0.700 | +0.060 | −0.020 |
+| 29 Nov | v5 again | v3 | 32/50 | 0.640 | −0.080 | −0.080 |
+| 26 Nov | v5 | v3 | 36/50 | 0.720 | – | – |
+
+#### MolmoSpaces lab (55 episodes)
+
+| Date | Router | Model on this set | Solved | Score | vs previous | vs best before |
+|---|---|---|---|---|---|---|
+| 5 Dec | **v10i** (last) | π0.5 faster | 26/55 | 0.473 | −0.018 | −0.109 |
+| 5 Dec | v10h | π0.5 | 27/55 | 0.491 | +0.000 | −0.091 |
+| 4 Dec | v10f | π0.5 | 27/55 | 0.491 | −0.036 | −0.091 |
+| 4 Dec | v10e | π0.5 | 29/55 | 0.527 | +0.418 | −0.055 |
+| 3 Dec | v10d | FLUX | 6/55 | 0.109 | −0.400 | −0.473 |
+| 3 Dec | v10c | π0.5 | 28/55 | 0.509 | +0.018 | −0.073 |
+| 2 Dec | v9.2 | v3 + π0.5 | 27/55 | 0.491 | +0.236 | −0.091 |
+| 2 Dec | Cosmos3 int8 | Cosmos3 | 14/55 | 0.255 | −0.236 | −0.327 |
+| 1 Dec | v9.1 | v3 + π0.5 | 27/55 | 0.491 | −0.091 | −0.091 |
+| 1 Dec | v9 | v3 + π0.5 | 32/55 | **0.582** | +0.236 | +0.236 |
+| 30 Nov | **v8** (best total) | v3 + FLUX | 19/55 | **0.345** | +0.127 | +0.055 |
+| 30 Nov | v7 | v3 | 12/55 | 0.218 | −0.073 | −0.073 |
+| 29 Nov | v6 | FLUX | 16/55 | **0.291** | +0.018 | +0.018 |
+| 29 Nov | v5 again | FLUX | 15/55 | 0.273 | +0.000 | +0.000 |
+| 26 Nov | v5 | FLUX | 15/55 | 0.273 | – | – |
+
+#### RoboLab standard (partial credit) (50 episodes)
+
+| Date | Router | Model on this set | Solved | Score | vs previous | vs best before |
+|---|---|---|---|---|---|---|
+| 5 Dec | **v10i** (last) | FLUX | 14/50 | 0.485 | −0.132 | −0.164 |
+| 5 Dec | v10h | FLUX | 22/50 | 0.617 | +0.058 | −0.032 |
+| 4 Dec | v10f | FLUX | 20/50 | 0.558 | +0.040 | −0.091 |
+| 4 Dec | v10e | π0.5 | 16/50 | 0.518 | −0.075 | −0.131 |
+| 3 Dec | v10d | FLUX | 21/50 | 0.593 | +0.137 | −0.056 |
+| 3 Dec | v10c | π0.5 | 14/50 | 0.457 | −0.140 | −0.192 |
+| 2 Dec | v9.2 | π0.5 | 21/50 | 0.597 | +0.380 | −0.052 |
+| 2 Dec | Cosmos3 int8 | Cosmos3 | 4/50 | 0.217 | −0.315 | −0.432 |
+| 1 Dec | v9.1 | π0.5 | 16/50 | 0.532 | +0.063 | −0.117 |
+| 1 Dec | v9 | π0.5 | 16/50 | 0.468 | −0.150 | −0.181 |
+| 30 Nov | **v8** (best total) | FLUX | 23/50 | 0.618 | −0.025 | −0.031 |
+| 30 Nov | v7 | FLUX | 26/50 | 0.643 | −0.000 | −0.006 |
+| 29 Nov | v6 | FLUX | 27/50 | 0.643 | −0.006 | −0.006 |
+| 29 Nov | v5 again | FLUX | 25/50 | **0.649** | +0.041 | +0.041 |
+| 26 Nov | v5 | FLUX | 24/50 | 0.608 | – | – |
+
+#### RoboLab lab (55 episodes)
+
+| Date | Router | Model on this set | Solved | Score | vs previous | vs best before |
+|---|---|---|---|---|---|---|
+| 5 Dec | **v10i** (last) | π0.5 faster | 27/55 | 0.491 | +0.073 | −0.091 |
+| 5 Dec | v10h | π0.5 | 23/55 | 0.418 | −0.036 | −0.164 |
+| 4 Dec | v10f | π0.5 | 25/55 | 0.455 | +0.018 | −0.127 |
+| 4 Dec | v10e | π0.5 | 24/55 | 0.436 | +0.145 | −0.145 |
+| 3 Dec | v10d | FLUX | 16/55 | 0.291 | −0.164 | −0.291 |
+| 3 Dec | v10c | π0.5 | 25/55 | 0.455 | +0.073 | −0.127 |
+| 2 Dec | v9.2 | π0.5 | 21/55 | 0.382 | −0.145 | −0.200 |
+| 2 Dec | Cosmos3 int8 | Cosmos3 | 29/55 | 0.527 | +0.127 | −0.055 |
+| 1 Dec | v9.1 | π0.5 | 22/55 | 0.400 | −0.109 | −0.182 |
+| 1 Dec | v9 | π0.5 | 28/55 | 0.509 | −0.073 | −0.073 |
+| 30 Nov | **v8** (best total) | FLUX | 32/55 | **0.582** | +0.182 | +0.127 |
+| 30 Nov | v7 | FLUX | 22/55 | 0.400 | −0.018 | −0.055 |
+| 29 Nov | v6 | FLUX | 23/55 | 0.418 | +0.109 | −0.036 |
+| 29 Nov | v5 again | FLUX | 17/55 | 0.309 | −0.145 | −0.145 |
+| 26 Nov | v5 | FLUX | 25/55 | 0.455 | – | – |
+
+### Tasks solved per task type in each test set
+
+Our main runs against the mean of the five best teams with published episodes on 5 December (syouya_tobita, Chans, Lev Kozlov, IComeForFood, Mario Gemoll) and the stock π0.5 baseline. RoboLab standard counts full successes only. The model that ran each set is in the tables above.
+
+#### MolmoSpaces standard
+
+| Task type | Tasks | v8 | v9.2 | v10d (FLUX) | v10e (π0.5) | v10h | v10i | Top 5 mean | Stock π0.5 | v10i vs top 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| close | 4 | 3 | 4 | 3 | 3 | 4 | 4 | 2.4 | 2 | +1.6 |
+| open | 4 | 0 | 0 | 1 | 0 | 0 | 0 | 0.4 | 2 | −0.4 |
+| pick and place | 18 | 14 | 12 | 14 | 13 | 13 | 14 | 13.2 | 1 | +0.8 |
+| pick up | 18 | 14 | 13 | 14 | 13 | 13 | 14 | 13.8 | 0 | +0.2 |
+| place (long description) | 3 | 3 | 2 | 2 | 3 | 2 | 3 | 2.2 | 0 | +0.8 |
+| place next to | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0.8 | 0 | −0.8 |
+| **All** | 50 | **34** | **31** | **34** | **32** | **32** | **35** | **32.8** | **5** | **+2.2** |
+
+#### MolmoSpaces lab
+
+| Task type | Tasks | v8 | v9.2 | v10d (FLUX) | v10e (π0.5) | v10h | v10i | Top 5 mean | Stock π0.5 | v10i vs top 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| drawer | 7 | 0 | 2 | 0 | 2 | 2 | 2 | 3.4 | 3 | −1.4 |
+| flip / stack | 5 | 1 | 1 | 0 | 1 | 0 | 0 | 0.8 | 0 | −0.8 |
+| pick and place | 17 | 10 | 9 | 2 | 10 | 7 | 10 | 10.6 | 9 | −0.6 |
+| slide | 10 | 1 | 7 | 2 | 7 | 9 | 6 | 8.4 | 8 | −2.4 |
+| take out | 15 | 7 | 8 | 2 | 9 | 9 | 8 | 10.6 | 9 | −2.6 |
+| two steps | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 0 | +0.0 |
+| **All** | 55 | **19** | **27** | **6** | **29** | **27** | **26** | **33.8** | **29** | **-7.8** |
+
+#### RoboLab standard (partial credit)
+
+| Task type | Tasks | v8 | v9.2 | v10d (FLUX) | v10e (π0.5) | v10h | v10i | Top 5 mean | Stock π0.5 | v10i vs top 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| pick and place | 12 | 6 | 7 | 9 | 7 | 7 | 6 | 7.6 | 6 | −1.6 |
+| pick up | 2 | 2 | 0 | 0 | 0 | 1 | 1 | 1.2 | 0 | −0.2 |
+| several objects | 20 | 8 | 5 | 4 | 4 | 4 | 2 | 7.6 | 7 | −5.6 |
+| spatial | 4 | 1 | 2 | 1 | 1 | 1 | 1 | 0.6 | 0 | +0.4 |
+| stack / reorient | 7 | 3 | 5 | 3 | 2 | 4 | 1 | 3.2 | 1 | −2.2 |
+| then / or | 5 | 3 | 2 | 4 | 2 | 5 | 3 | 2.8 | 2 | +0.2 |
+| **All** | 50 | **23** | **21** | **21** | **16** | **22** | **14** | **23.0** | **16** | **-9.0** |
+
+#### RoboLab lab
+
+| Task type | Tasks | v8 | v9.2 | v10d (FLUX) | v10e (π0.5) | v10h | v10i | Top 5 mean | Stock π0.5 | v10i vs top 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| drawer | 6 | 2 | 0 | 0 | 1 | 0 | 1 | 2.6 | 1 | −1.6 |
+| flip / stack | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0.4 | 0 | −0.4 |
+| pick and place | 15 | 13 | 9 | 7 | 9 | 6 | 11 | 11.0 | 6 | +0.0 |
+| slide | 9 | 5 | 3 | 2 | 5 | 7 | 6 | 6.0 | 5 | +0.0 |
+| take out | 16 | 11 | 9 | 7 | 9 | 9 | 9 | 10.2 | 10 | −1.2 |
+| two steps | 3 | 1 | 0 | 0 | 0 | 1 | 0 | 1.0 | 1 | −1.0 |
+| **All** | 55 | **32** | **21** | **16** | **24** | **23** | **27** | **31.2** | **23** | **-4.2** |
+
+
 ### Successes by task type
 
 | Task type | Episodes | v3-jpeg-rl2 (14 Nov) | v3-jpeg-rl (13 Nov) | v3-jpeg (11 Nov) | v6 (10 Nov) | v5-touch (9 Nov) | v5 (9 Nov) | v4 (7 Nov) | v4-push (7 Nov) | v3 (7 Nov) | v2 (6 Nov) | Img v1 (5 Nov) | MolmoBot (5 Nov) | MolmoAct2 (31 Oct) |
