@@ -1,0 +1,62 @@
+2026-12-01 21:53:16 CREATE: L40S 32 vCPU (d, a), then L40S 16 vCPU, every ~5 min until 22:53:16
+2026-12-01 21:54:30 CREATE: gpu-l40s-d 1gpu-32vcpu-192gb: computeinstance-e00tqz4j6ghmawejnx state RUNNING
+2026-12-01 21:54:30 VM computeinstance-e00tqz4j6ghmawejnx at <vm-ip>; wait for ssh, uv, docker and the GPU
+2026-12-01 21:55:34 VM ready: 32 188 GB RAM NVIDIA L40S, 46068 MiB 
+2026-12-01 21:55:40 VM job started
+2026-12-01 21:55:40 [vm] SETUP: system libraries for Isaac Sim
+2026-12-01 21:56:00 [vm] SETUP: driver 570.211.01, libnvidia-gl-570; Vulkan: 	deviceName = NVIDIA L40S
+2026-12-01 21:56:00 [vm] SETUP: image pull; client and RoboLab/Isaac Sim environments
+2026-12-01 22:06:48 [vm] SETUP: done in 647 s; disk  94G 148G
+2026-12-01 22:10:52 [vm] router (image.exterior) ready after 244 s; [flux] 21:10:10.180 [WARNING] (pi05_server.py:90) CAMTEST pi0.5 outside camera: image.exterior
+2026-12-01 22:10:52 [vm] [A_s1] part 1: ["FruitsGreenLimesOnPlateTask", "ReorientRedMugTask", "PickOrangeObjectTask", "BowlInBinTask", "GrabAFruitTask", "RubiksCubeOrBananaTask"]
+2026-12-01 22:12:22 [vm] [A_s2] part 1: ["UnstackRubiksCubeTask", "RubiksCubeThenBananaTask", "RedItemsInBinTask", "SauceBottlesCrateTask", "RubiksCubeTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:13:52 [vm] [A_s3] part 1: ["FruitsMovingOrangeOrLimeTask", "RedDishesInBinTask", "BananaThenRubiksCubeTask", "StackYellowOnRedTask", "BananaOnPlateTask", "RubiksCubeLeftOfBowlTask", "BowlStackingLeftOnRightTask"]
+2026-12-01 22:32:22 PROGRESS 1/76 episodes in 1 min since the first (1.00/min); expected end 23:51 and cost about $4.44 (now $1.44)
+2026-12-01 22:34:16 [vm] REDUCED TEST: router A kept at <vm-ip>; CAMTEST pi0.5 outside camera: image.exterior
+2026-12-01 22:34:16 [vm] [A2_s1] part 1: ["ReorientRedMugTask", "GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:34:46 [vm] [A2_s2] part 1: ["RubiksCubeThenBananaTask", "RedDishesInBinTask"]
+2026-12-01 22:35:16 [vm] [A2_s3] part 1: ["FruitsMovingOrangeOrLimeTask", "RubiksCubeLeftOfBowlTask", "BowlStackingLeftOnRightTask"]
+2026-12-01 22:42:35 PROGRESS 3/76 episodes in 10 min since the first (0.29/min); expected end 02:55 and cost about $11.43 (now $1.83)
+2026-12-01 22:42:57 [vm] [A2_s1] part 1 ended with code 1; episodes so far 1
+2026-12-01 22:42:57 [vm] [A2_s1] part 2: ["GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:43:47 [vm] [A2_s1] part 2 ended with code 1; episodes so far 1
+2026-12-01 22:48:01 [vm] [A2_s2] part 1 ended with code 0; episodes so far 2
+2026-12-01 22:48:42 PROGRESS 5/76 episodes in 16 min since the first (0.31/min); expected end 02:44 and cost about $11.03 (now $2.06)
+2026-12-01 22:50:30 [vm] [A2_s3] part 1 ended with code 0; episodes so far 3
+2026-12-01 22:50:30 [vm] VARIANT A2 (image.exterior) DONE: 6 episodes, 3 successes; CAMTEST camera=image.exterior calls=401 {'both cameras': 401, 'image.exterior left': 21}
+2026-12-01 22:50:30 [vm] routes A2: 10 to pi0.5, 0 to v3
+2026-12-01 22:50:45 PROGRESS 7/76 episodes in 18 min since the first (0.38/min); expected end 01:55 and cost about $9.18 (now $2.14)
+2026-12-01 22:51:37 [vm] router (image.exterior_2) ready after 66 s; [flux] 21:50:54.226 [WARNING] (pi05_server.py:90) CAMTEST pi0.5 outside camera: image.exterior_2
+2026-12-01 22:51:37 [vm] [B_s1] part 1: ["ReorientRedMugTask", "GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 22:52:07 [vm] [B_s2] part 1: ["RubiksCubeThenBananaTask", "RedDishesInBinTask"]
+2026-12-01 22:52:37 [vm] [B_s3] part 1: ["FruitsMovingOrangeOrLimeTask", "RubiksCubeLeftOfBowlTask", "BowlStackingLeftOnRightTask"]
+2026-12-01 22:58:55 PROGRESS 8/76 episodes in 27 min since the first (0.30/min); expected end 02:48 and cost about $11.18 (now $2.45)
+2026-12-01 23:03:40 [vm] [B_s1] part 1 ended with code 1; episodes so far 1
+2026-12-01 23:03:41 [vm] [B_s1] part 2: ["GrabAFruitTask", "WhiteMugInCenterOfTableTask"]
+2026-12-01 23:04:43 [vm] [B_s1] part 2 ended with code 1; episodes so far 1
+2026-12-01 23:05:03 PROGRESS 9/76 episodes in 33 min since the first (0.28/min); expected end 03:12 and cost about $12.08 (now $2.68)
+2026-12-01 23:06:16 [vm] [B_s2] part 1 ended with code 0; episodes so far 2
+2026-12-01 23:07:06 PROGRESS 11/76 episodes in 35 min since the first (0.32/min); expected end 02:36 and cost about $10.71 (now $2.76)
+2026-12-01 23:09:09 PROGRESS 12/76 episodes in 37 min since the first (0.33/min); expected end 02:29 and cost about $10.44 (now $2.84)
+2026-12-01 23:09:47 [vm] [B_s3] part 1 ended with code 0; episodes so far 3
+2026-12-01 23:09:47 [vm] VARIANT B (image.exterior_2) DONE: 6 episodes, 1 successes; CAMTEST camera=image.exterior_2 calls=201 {'both cameras': 201, 'image.exterior left': 11}
+2026-12-01 23:09:47 [vm] routes B: 6 to pi0.5, 0 to v3
+2026-12-01 23:09:47 [vm] ALL DONE; GPU peak 45132 MiB
+2026-12-01 23:11:11 PROGRESS 13/76 episodes in 39 min since the first (0.33/min); expected end 02:23 and cost about $10.21 (now $2.91)
+2026-12-01 23:11:13 the VM job ended
+waiting for operation "computeoperation-e00fe20r3m3664n3dj" over resource "computeinstance-e00tqz4j6ghmawejnx" to complete
+id: computeoperation-e00fe20r3m3664n3dj
+description: Delete Instance
+created_at: "2026-12-01T22:11:13.734936Z"
+finished_at: "2026-12-01T22:12:08.483442Z"
+resource_id: computeinstance-e00tqz4j6ghmawejnx
+status: {}
+progress_tracker:
+  description: Deleting instance
+  started_at: "2026-12-01T22:11:13.734936Z"
+  finished_at: "2026-12-01T22:12:08.483442Z"
+
+2026-12-01 23:12:09 DELETED risers-cam after 1.29 h = $2.95
+VMs left: []
+2026-12-01 23:12:09 copied to the SSD
+2026-12-01 23:12:09 DONE
