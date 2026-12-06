@@ -10,6 +10,15 @@ weights ship and load in 8 bits: v3's LLM blocks (risers/risers_v3q8.py, model_q
 the CPU (flux3_v3rules/risers_flux_te_q8.py). pi0.5's positronic tree moved to /pi05pos, so FLUX's v8 tree is
 /positronic again. Every session still runs v3's client stack (v3's own ready message), as in v9.
 
+v10h (on v10g; user 2026-12-05: "go ahead and build v10h ... and submit it to the competition"): the real robot's
+FLUX sessions stop waiting. The client runs v3's stack: it plays 12 actions (0.8 s) of each answer and sends the next
+request 0.2 s before they end, but a FLUX call takes about 0.53 s, so on the robot (v10g, 4 Dec) the arm stood still
+about 0.33 s after every chunk: about 37 s of each 120 s episode. Now each request after the first is answered at
+once from FLUX's last plan (32 actions, of which the client played 12) from the action due when the answer starts to
+play, while its observation goes to FLUX for the next plan (PrefetchRelay). Only sessions that v10g routes to FLUX as
+the real robot (arm not at rest), and not tasks worded 'pick ...' (FLUX's stop-and-think rules); every simulator
+session runs exactly as in v10g. ROUTER_PREFETCH=0 gives v10g.
+
 v9.1 notes (pi0.5 = the model called 'FLUX' in the v9 text below):
 
 v9 (on v8): pi0.5 DROID (openpi pi05_droid_jointpos, the public checkpoint of positro/pi05-droid) takes the
@@ -58,6 +67,7 @@ import signal
 import struct
 import sys
 import time
+from collections import deque
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from route_rule import is_molmospaces, v3_skill  # noqa: E402
@@ -81,6 +91,22 @@ WIDE_MODEL = os.environ.get('ROUTER_WIDE', 'pi05')
 # pi0.5 0.518. So a 640x360 session whose first joint 4 is below this goes to HOME_MODEL. ROUTER_HOME=off gives v10e.
 HOME_J4 = float(os.environ.get('ROUTER_HOME_J4', '-2.1'))
 HOME_MODEL = os.environ.get('ROUTER_HOME', 'flux')
+# v10g: the real robot. Its first request carries sensor noise in robot_state.dq: over all 1,983 states before the
+# first command of our 8 real-robot episodes (2 Dec) the largest |dq| of a state was never below 3.7e-4 rad/s. The
+# simulators sit still: over 1,351 such states of the four v10e board sets it was at most 1.65e-5 (MolmoSpaces lab),
+# 2.1e-7 (MolmoSpaces standard) and 0 (RoboLab). A no-rig session at 640x360 whose largest |dq| is above MOVING_DQ
+# goes to MOVING_MODEL. PhAIL real-robot board (2 Dec, 120 s cap): FLUX 55%, pi0.5 49%. ROUTER_MOVING=off gives v10f.
+MOVING_DQ = float(os.environ.get('ROUTER_MOVING_DQ', '1e-4'))
+MOVING_MODEL = os.environ.get('ROUTER_MOVING', 'flux')
+REAL_REASON = 'no rig, arm not at rest'  # the start of the reason of the real robot's route
+# v10h: answer the real robot's FLUX requests from FLUX's last plan (PrefetchRelay). The client's lead (v3's stack:
+# the next request goes 0.2 s before the end of a chunk), FLUX's frame rate, and the raw actions that FLUX's preset
+# (droid_retry_1step: hybrid, lead_actions=5) drops from the start of each later chunk of a task not worded 'pick'.
+PREFETCH = os.environ.get('ROUTER_PREFETCH', '1') != '0'
+PREFETCH_LEAD_S = float(os.environ.get('ROUTER_PREFETCH_LEAD', '0.2'))
+PREFETCH_DROP = int(os.environ.get('ROUTER_PREFETCH_DROP', '5'))
+PREFETCH_FPS = 15.0
+PREFETCH_WAIT_S = float(os.environ.get('ROUTER_PREFETCH_WAIT', '5'))  # the longest a request waits for a plan
 V3_RIGS = ('remote.molmo_spaces.',)  # MolmoSpaces, every set
 FLUX_RIGS = ('remote.robolab.',)
 
@@ -237,6 +263,52 @@ def unpack(b: bytes):
     return _unpack(b, 0)[0]
 
 
+def _count(b: bytes, i: int, kind: str) -> tuple[int, int] | None:
+    """(item count, offset of the first item) of the msgpack map or array that starts at b[i], or None."""
+    t = b[i]
+    small, n16, n32 = (0x80, 0xDE, 0xDF) if kind == 'map' else (0x90, 0xDC, 0xDD)
+    if small <= t <= small + 0x0F:
+        return t & 0x0F, i + 1
+    if t == n16:
+        return int.from_bytes(b[i + 1:i + 3], 'big'), i + 3
+    if t == n32:
+        return int.from_bytes(b[i + 1:i + 5], 'big'), i + 5
+    return None
+
+
+def result_spans(payload: bytes) -> tuple[int, int, list[tuple[int, int]]] | None:
+    """Where an answer keeps its `result` list: (start, end, the byte span of each action), or None."""
+    head = _count(payload, 0, 'map') if payload else None
+    if head is None:
+        return None
+    n, i = head
+    for _ in range(n):
+        key, i = _unpack(payload, i)
+        if key != 'result':
+            _, i = _unpack(payload, i)
+            continue
+        items = _count(payload, i, 'array')
+        if items is None:
+            return None
+        start = i
+        count, i = items
+        spans = []
+        for _ in range(count):
+            s = i
+            _, i = _unpack(payload, i)
+            spans.append((s, i))
+        return start, i, spans
+    return None
+
+
+def array_head(n: int) -> bytes:
+    if n < 16:
+        return bytes([0x90 | n])
+    if n < 1 << 16:
+        return b'\xdc' + n.to_bytes(2, 'big')
+    return b'\xdd' + n.to_bytes(4, 'big')
+
+
 def find_task(value) -> str | None:
     """The first string under a key named `task` (the client's observation keeps it there), anywhere in `value`."""
     if isinstance(value, dict):
@@ -269,14 +341,14 @@ def find_descriptor(value) -> str | None:
     return None
 
 
-def find_joints(value, depth: int = 0) -> list[float] | None:
-    """robot_state.q of the first request as floats (a numpy array the client packs as {__ndarray__, data, dtype,
-    shape}), or None."""
+def find_vector(value, key: str, depth: int = 0) -> list[float] | None:
+    """The first value under `key` (e.g. robot_state.q) as floats: a numpy array the client packs as {__ndarray__,
+    data, dtype, shape}, or a plain list. None when there is none."""
     if depth > 8:
         return None
     if isinstance(value, dict):
         keys = {str(k): x for k, x in value.items()}
-        q = keys.get('robot_state.q')
+        q = keys.get(key)
         if isinstance(q, dict):
             qk = {str(k): x for k, x in q.items()}
             data, dtype = qk.get('data'), qk.get('dtype')
@@ -287,13 +359,56 @@ def find_joints(value, depth: int = 0) -> list[float] | None:
         elif isinstance(q, list) and all(isinstance(x, (int, float)) for x in q):
             return [float(x) for x in q]
         for v in keys.values():
-            if (t := find_joints(v, depth + 1)) is not None:
+            if (t := find_vector(v, key, depth + 1)) is not None:
                 return t
     elif isinstance(value, list):
         for v in value:
-            if isinstance(v, (dict, list)) and (t := find_joints(v, depth + 1)) is not None:
+            if isinstance(v, (dict, list)) and (t := find_vector(v, key, depth + 1)) is not None:
                 return t
     return None
+
+
+def find_joints(value) -> list[float] | None:
+    """robot_state.q of the first request."""
+    return find_vector(value, 'robot_state.q')
+
+
+def choose_route(msg, task: str | None, sizes: list[tuple[int, int]]) -> tuple[str, str]:
+    """(model, reason) for a session from its first request. Order: a named rig (v7-v10c), then, with no rig: an arm
+    that is not at rest (the real robot) -> MOVING_MODEL; MolmoSpaces by frame size or wording -> v3 for its skills,
+    pi0.5 for the rest; the DROID home pose (RoboLab standard) -> HOME_MODEL; the rest (lab sets) -> WIDE_MODEL."""
+    rig = find_descriptor(msg) if msg is not None else None
+    by_rig = rig_choice(rig, task)
+    if by_rig is not None:
+        return by_rig
+    by_size = SIZE_RULE and molmo_frames(sizes)
+    try:
+        dq = find_vector(msg, 'robot_state.dq') if msg is not None else None
+        moving = max((abs(x) for x in dq), default=0.0) if dq else None
+    except Exception as e:  # noqa: BLE001 - a rule error must not end the episode
+        say(f'dq read failed ({e!r})')
+        moving = None
+    shown_dq = 'none' if moving is None else f'{moving:.1e}'
+    if MOVING_MODEL != 'off' and not by_size and moving is not None and moving > MOVING_DQ:
+        return MOVING_MODEL, f'{REAL_REASON} (dq {shown_dq}): the real robot'
+    worded = task is not None and is_molmospaces(task)
+    if by_size or worded:
+        try:
+            skill = task is None or v3_skill(task)
+        except Exception as e:  # noqa: BLE001 - a rule error must not end the episode
+            say(f'v3_skill failed ({e!r}) on {task!r}')
+            skill = True
+        return ('v3' if skill else 'pi05'), (('image size' if by_size else 'wording')
+                                             + (', v3 skill' if skill else ', other skill') + f', dq {shown_dq}')
+    try:
+        q = find_joints(msg) if msg is not None else None
+    except Exception as e:  # noqa: BLE001 - a rule error must not end the episode
+        say(f'find_joints failed ({e!r})')
+        q = None
+    if HOME_MODEL != 'off' and q is not None and len(q) >= 4 and q[3] < HOME_J4:
+        return HOME_MODEL, f'no rig, 640x360, home pose (joint 4 {q[3]:.2f}, dq {shown_dq}): RoboLab standard'
+    j4 = f'{q[3]:.2f}' if q is not None and len(q) >= 4 else 'none'
+    return WIDE_MODEL, f'no rig, 640x360, joint 4 {j4}, dq {shown_dq}: lab sets'
 
 
 def rig_choice(descriptor: str | None, task: str | None) -> tuple[str, str] | None:
@@ -641,31 +756,10 @@ class Router:
                 say(f'request: not described ({type(error).__name__})')
         sizes = image_sizes(msg) if msg is not None else []
         rig = find_descriptor(msg) if msg is not None else None
-        by_rig = rig_choice(rig, task)
-        by_size = SIZE_RULE and molmo_frames(sizes)
-        if by_rig is not None:
-            wanted, why = by_rig
-        else:  # no rig named (or ''): MolmoSpaces by frame size or wording, as v6; the rest (RoboLab, real robot) FLUX
-            worded = task is not None and is_molmospaces(task)
-            if by_size or worded:
-                try:
-                    skill = task is None or v3_skill(task)
-                except Exception as e:  # noqa: BLE001 - a rule error must not end the episode
-                    say(f'v3_skill failed ({e!r}) on {task!r}')
-                    skill = True
-                wanted = 'v3' if skill else 'pi05'
-                why = ('image size' if by_size else 'wording') + (', v3 skill' if skill else ', other skill')
-            else:
-                try:
-                    q = find_joints(msg)
-                except Exception as e:  # noqa: BLE001 - a rule error must not end the episode
-                    say(f'find_joints failed ({e!r})')
-                    q = None
-                if HOME_MODEL != 'off' and q is not None and len(q) >= 4 and q[3] < HOME_J4:
-                    wanted, why = HOME_MODEL, f'no rig, 640x360, home pose (joint 4 {q[3]:.2f}): RoboLab standard'
-                else:
-                    j4 = f'{q[3]:.2f}' if q is not None and len(q) >= 4 else 'none'
-                    wanted, why = WIDE_MODEL, f'no rig, 640x360, joint 4 {j4}: lab sets or the real robot'
+        try:
+            wanted, why = choose_route(msg, task, sizes)
+        except Exception as e:  # noqa: BLE001 - a rule error must not end the episode: pi0.5, as v10e
+            wanted, why = WIDE_MODEL, f'route rule failed ({e!r})'
         model = wanted
         if model != 'v3' and not self.ready[model]:  # a model that is down: the other big one, then v3
             spare = 'flux' if model == 'pi05' else 'pi05'
@@ -713,10 +807,16 @@ class Router:
         vw.write(make_frame(True, 0x8, struct.pack('>H', 1000), masked=True))
         await vw.drain()
         old, new = v3_id[0].encode(), flux_id.encode()
-        fw.write(make_frame(True, op, payload.replace(old, new), masked=True))
-        await fw.drain()
+        # v10h: the real robot on FLUX (not a task worded 'pick ...') answers from FLUX's plans; the rest as v10g.
+        prefetch = (PREFETCH and model == 'flux' and why.startswith(REAL_REASON)
+                    and not (task or '').strip().lower().startswith('pick'))
         try:
-            await asyncio.gather(relay(cr, fw, old, new, masked=True), relay(fr, cw, new, old, masked=False))
+            if prefetch:
+                await PrefetchRelay(cr, cw, fr, fw, old, new, task).run(op, payload)
+            else:
+                fw.write(make_frame(True, op, payload.replace(old, new), masked=True))
+                await fw.drain()
+                await asyncio.gather(relay(cr, fw, old, new, masked=True), relay(fr, cw, new, old, masked=False))
         finally:
             fw.close()
 
@@ -752,6 +852,196 @@ async def relay(src: asyncio.StreamReader, dst: asyncio.StreamWriter, old: bytes
             dst.write_eof()
         except (OSError, RuntimeError):
             pass
+
+
+class Plan:
+    """One FLUX answer kept as a plan: the message, where its actions are, and when its first action is due."""
+
+    __slots__ = ('op', 'payload', 'start', 'end', 'spans', 'anchor')
+
+    def __init__(self, op: int, payload: bytes, start: int, end: int, spans: list[tuple[int, int]], anchor: float):
+        self.op, self.payload, self.start, self.end, self.spans, self.anchor = op, payload, start, end, spans, anchor
+
+    def answer(self, first: int) -> bytes:
+        """The same message with the actions from `first` on: the other fields stay as FLUX sent them."""
+        keep = self.spans[first:]
+        actions = b''.join(self.payload[s:e] for s, e in keep)
+        return self.payload[:self.start] + array_head(len(keep)) + actions + self.payload[self.end:]
+
+
+class PrefetchRelay:
+    """A real-robot FLUX session (v10h): each request after the first is answered at once from FLUX's last plan.
+
+    The client (v3's stack) starts an answer when its previous chunk ends, PREFETCH_LEAD_S after it sent the request,
+    and plays 12 actions at 15 fps. The first request goes to FLUX and its answer to the client, as in v10g; the client
+    plays it from its arrival. Each later request gets the last plan from the action due when the answer starts to
+    play, and its observation goes on to FLUX for the next plan. A plan's first action is due when its answer started
+    to play (a plan the client got straight from FLUX), or PREFETCH_DROP raw actions after its request (a plan made in
+    advance: FLUX's preset drops those from each later chunk), and one action every 1/15 s after that. FLUX answers in
+    the order it is asked, so each answer goes where its request said. A request waits (at most PREFETCH_WAIT_S) for
+    the plan in progress; with no plan that covers its start, it goes to FLUX and the answer to the client, as v10g."""
+
+    def __init__(self, cr, cw, fr, fw, old: bytes, new: bytes, task: str | None) -> None:
+        self.cr, self.cw, self.fr, self.fw, self.old, self.new, self.task = cr, cw, fr, fw, old, new, task
+        # One entry per FLUX call in progress, in order: (answer to the client, request time, sent time, plan future).
+        self.asked: deque = deque()
+        self.plan: Plan | None = None
+        self.coming: asyncio.Future | None = None  # the plan in progress
+        self.first = True
+        self.counts = {'requests': 0, 'from plans': 0, 'by FLUX': 0, 'waits': 0, 'failed plans': 0}
+        self.starts: dict[int, int] = {}  # first action of an answer from a plan: how often
+        self.calls: list[float] = []  # FLUX call times (s)
+        self.longest_wait = 0.0
+
+    async def run(self, op: int, payload: bytes) -> None:
+        self.counts['requests'] += 1
+        self.counts['by FLUX'] += 1
+        await self.ask(op, payload, True, time.monotonic())
+        try:
+            await asyncio.gather(self.from_client(), self.from_flux())
+        finally:
+            say(self.summary())
+
+    async def ask(self, op: int, payload: bytes, to_client: bool | None, t: float) -> None:
+        """A client's message on to FLUX. `to_client`: where FLUX's answer goes (None: a message with no answer)."""
+        if to_client is not None:
+            done = None if to_client else asyncio.get_running_loop().create_future()
+            if done is not None:
+                self.coming = done
+            self.asked.append((to_client, t, time.monotonic(), done))
+        self.fw.write(make_frame(True, op, payload.replace(self.old, self.new), masked=True))
+        await self.fw.drain()
+
+    async def from_client(self) -> None:
+        try:
+            while True:
+                controls: list[Frame] = []
+                op, payload = await read_message(self.cr, controls)
+                for c in controls:
+                    self.fw.write(make_frame(True, c.op, c.payload, masked=True))
+                await self.fw.drain()
+                if op == 0x8:
+                    return
+                await self.request(op, payload)
+        except (ConnectionError, asyncio.IncompleteReadError, ValueError, asyncio.CancelledError):
+            pass
+        finally:
+            try:
+                self.fw.write_eof()
+            except (OSError, RuntimeError):
+                pass
+
+    async def request(self, op: int, payload: bytes) -> None:
+        now = time.monotonic()
+        msg = safe_unpack(payload)
+        if isinstance(msg, dict) and ('observation' not in msg or msg.get('end_session') is True):
+            await self.ask(op, payload, None, now)  # the end of the session: FLUX's acknowledgement goes to the client
+            return
+        self.counts['requests'] += 1
+        answer = None
+        if msg is not None:
+            try:
+                answer = await self.planned(now)
+            except Exception as e:  # noqa: BLE001 - the episode goes on, as in v10g
+                say(f'prefetch: no answer from the plan ({e!r})')
+        if answer is None:
+            self.counts['by FLUX'] += 1
+            await self.ask(op, payload, True, now)
+            return
+        self.cw.write(make_frame(True, answer[0], answer[1], masked=False))
+        await self.cw.drain()
+        self.counts['from plans'] += 1
+        await self.ask(op, payload, False, now)
+
+    async def planned(self, now: float) -> tuple[int, bytes] | None:
+        """The answer to a request that arrived at `now`, from the last plan, or None."""
+        if self.coming is not None and not self.coming.done():
+            t0 = time.monotonic()
+            self.counts['waits'] += 1
+            try:
+                await asyncio.wait_for(asyncio.shield(self.coming), PREFETCH_WAIT_S)
+            except asyncio.TimeoutError:
+                pass
+            self.longest_wait = max(self.longest_wait, time.monotonic() - t0)
+        plan = self.plan
+        if plan is None:
+            return None
+        start = max(now + PREFETCH_LEAD_S, time.monotonic())  # when this answer starts to play
+        first = max(0, round((start - plan.anchor) * PREFETCH_FPS))
+        if first >= len(plan.spans):
+            return None
+        self.starts[first] = self.starts.get(first, 0) + 1
+        return plan.op, plan.answer(first).replace(self.new, self.old)
+
+    async def from_flux(self) -> None:
+        parts: list[bytes] = []
+        op = None
+        try:
+            while True:
+                f = await read_frame(self.fr)
+                if f.op >= 0x8:
+                    self.cw.write(make_frame(True, f.op, f.payload, masked=False))
+                    await self.cw.drain()
+                    if f.op == 0x8:
+                        return
+                    continue
+                if op is None:
+                    op = f.op
+                parts.append(f.payload)
+                if f.fin:
+                    message, mop = b''.join(parts), op
+                    parts, op = [], None
+                    await self.answer(mop, message)
+        except (ConnectionError, asyncio.IncompleteReadError, ValueError, asyncio.CancelledError):
+            pass
+        finally:
+            for entry in self.asked:
+                if entry[3] is not None and not entry[3].done():
+                    entry[3].set_result(False)
+            try:
+                self.cw.write_eof()
+            except (OSError, RuntimeError):
+                pass
+
+    async def answer(self, op: int, message: bytes) -> None:
+        msg = safe_unpack(message)
+        is_answer = isinstance(msg, dict) and ('result' in msg or 'error' in msg)
+        entry = self.asked.popleft() if is_answer and self.asked else None
+        to_client = True if entry is None else entry[0]
+        if to_client:
+            self.cw.write(make_frame(True, op, message.replace(self.new, self.old), masked=False))
+            await self.cw.drain()
+        if entry is None:
+            return
+        now = time.monotonic()
+        self.calls.append(now - entry[2])
+        kept = False
+        try:
+            spans = result_spans(message) if isinstance(msg.get('result'), list) else None
+            if spans is not None and spans[2]:
+                if to_client:  # the client plays it from now, or from the end of its last chunk
+                    anchor = now if self.first else max(now, entry[1] + PREFETCH_LEAD_S)
+                else:  # made in advance: its first action is raw action PREFETCH_DROP of the plan
+                    anchor = entry[1] + PREFETCH_DROP / PREFETCH_FPS
+                self.plan = Plan(op, message, spans[0], spans[1], spans[2], anchor)
+                kept = True
+        except (ValueError, IndexError, struct.error, UnicodeDecodeError) as e:
+            say(f'prefetch: answer not read ({e!r})')
+        self.first = False
+        if not kept and not to_client:
+            self.counts['failed plans'] += 1
+        if entry[3] is not None and not entry[3].done():
+            entry[3].set_result(kept)
+
+    def summary(self) -> str:
+        calls = sorted(self.calls)
+        middle = calls[len(calls) // 2] if calls else 0.0
+        longest = calls[-1] if calls else 0.0
+        starts = ', '.join(f'{k}: {v}' for k, v in sorted(self.starts.items())) or 'none'
+        return (f'prefetch {self.task!r}: {self.counts["requests"]} requests, {self.counts["from plans"]} answered '
+                f'from a plan (first action {starts}), {self.counts["by FLUX"]} by FLUX; FLUX calls median '
+                f'{middle:.2f} s, longest {longest:.2f} s; {self.counts["waits"]} waits for a plan (longest '
+                f'{self.longest_wait:.2f} s); {self.counts["failed plans"]} failed plans')
 
 
 def safe_unpack(payload: bytes):
