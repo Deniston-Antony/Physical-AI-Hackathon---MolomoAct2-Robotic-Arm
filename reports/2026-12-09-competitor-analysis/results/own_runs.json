@@ -1,0 +1,122 @@
+{
+ "v10l": {
+  "molmo.stage_2": {
+   "episodes": 50,
+   "success": 29,
+   "outcomes": {
+    "Success": 29,
+    "Fail": 21
+   },
+   "episode_s_mean": 24.116,
+   "hold_s_mean": 8.906457999999999,
+   "hold_share": 0.36931738265052244,
+   "hold_per_min": 22.159042959031346,
+   "hold_max_ms_median": 949.3,
+   "dropped_mean": 0.1
+  },
+  "molmo.lab_v5": {
+   "episodes": 55,
+   "success": 23,
+   "outcomes": {
+    "Fail": 26,
+    "Success": 23,
+    "Ran out of time": 6
+   },
+   "episode_s_mean": 165.9551515151515,
+   "hold_s_mean": 89.91307999999998,
+   "hold_share": 0.541791436897884,
+   "hold_per_min": 32.50748621387304,
+   "hold_max_ms_median": 2137.3,
+   "dropped_mean": 0.0
+  },
+  "robolab.stage_2": {
+   "episodes": 50,
+   "success": 13,
+   "outcomes": {
+    "Fail": 37,
+    "Success": 13
+   },
+   "episode_s_mean": 81.36133333333333,
+   "hold_s_mean": 34.74137439904001,
+   "hold_share": 0.42700104552989965,
+   "hold_per_min": 25.62006273179398,
+   "hold_max_ms_median": 1266.6333435,
+   "dropped_mean": 0.0
+  },
+  "robolab.lab_v5": {
+   "episodes": 55,
+   "success": 20,
+   "outcomes": {
+    "Success": 20,
+    "Ran out of time": 21,
+    "Fail": 14
+   },
+   "episode_s_mean": 135.44484848484848,
+   "hold_s_mean": 42.311764913236345,
+   "hold_share": 0.3123910978273164,
+   "hold_per_min": 18.74346586963898,
+   "hold_max_ms_median": 1099.966676,
+   "dropped_mean": 0.0
+  }
+ },
+ "v10e": {
+  "molmo.stage_2": {
+   "episodes": 50,
+   "success": 32,
+   "outcomes": {
+    "Success": 32,
+    "Fail": 18
+   },
+   "episode_s_mean": 19.86133333333333,
+   "hold_s_mean": 3.620188,
+   "hold_share": 0.18227316058002152,
+   "hold_per_min": 10.93638963480129,
+   "hold_max_ms_median": 289.3,
+   "dropped_mean": 1.14
+  },
+  "molmo.lab_v5": {
+   "episodes": 55,
+   "success": 29,
+   "outcomes": {
+    "Fail": 19,
+    "Ran out of time": 7,
+    "Success": 29
+   },
+   "episode_s_mean": 135.0460606060606,
+   "hold_s_mean": 24.345360000000007,
+   "hold_share": 0.18027449220467998,
+   "hold_per_min": 10.816469532280799,
+   "hold_max_ms_median": 619.3,
+   "dropped_mean": 18.563636363636363
+  },
+  "robolab.stage_2": {
+   "episodes": 50,
+   "success": 16,
+   "outcomes": {
+    "Fail": 34,
+    "Success": 16
+   },
+   "episode_s_mean": 77.10666666666665,
+   "hold_s_mean": 12.959250381059999,
+   "hold_share": 0.1680691299636002,
+   "hold_per_min": 10.084147797816012,
+   "hold_max_ms_median": 566.63334,
+   "dropped_mean": 0.0
+  },
+  "robolab.lab_v5": {
+   "episodes": 55,
+   "success": 24,
+   "outcomes": {
+    "Fail": 16,
+    "Success": 24,
+    "Ran out of time": 15
+   },
+   "episode_s_mean": 124.18666666666664,
+   "hold_s_mean": 18.296650919145453,
+   "hold_share": 0.1473318465681672,
+   "hold_per_min": 8.839910794090033,
+   "hold_max_ms_median": 433.300006,
+   "dropped_mean": 0.0
+  }
+ }
+}

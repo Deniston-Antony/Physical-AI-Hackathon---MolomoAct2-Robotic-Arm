@@ -1,0 +1,19 @@
+digraph G { rankdir=TB; nodesep=0.35; ranksep=0.35;
+  bgcolor="#fcfcfb";
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11,
+        color="#c3c2b7", fillcolor="#ffffff", fontcolor="#0b0b0b", margin="0.18,0.08"];
+  edge [color="#52514e", arrowsize=0.7, fontname="DejaVu Sans", fontsize=9, fontcolor="#52514e"];
+  board [label="Board (9 Dec)\n26 rows: 22 teams\n+ 4 baselines", fillcolor="#f0efec"];
+  rep [label="Replays\n4 test sets x 26 rows\ntask, outcome, time"];
+  vid [label="Videos on the SSD\n16,380 mp4, 6.1 GB\n3 cameras / episode"];
+  en [label="Motion curve e[t]\nwrist + exterior\n15 values / s"];
+  cal [label="Calibration\nour v10l run:\nvideo vs joint speed", fillcolor="#f0efec"];
+  met [label="Measures per episode\nfirst move, pauses, stalls,\nrhythm, time used", fillcolor="#e8f1fc", color="#2a78d6", penwidth=1.6];
+  can [label="Same task across teams\n(text + first frame)"];
+  st [label="Per team and set\nsuccess, profile,\nfailure modes"];
+  h2h [label="Head to head\nwith us, task by task"];
+  sh [label="Frame sheets\n(looked at by eye)"];
+  rpt [label="Report\nPDF + README", fillcolor="#f0efec"];
+  board -> rep -> vid -> en -> met; cal -> met; rep -> can; met -> st; can -> st; can -> h2h; st -> rpt; h2h -> rpt; vid -> sh -> rpt;
+  {rank=same; rep; can;} {rank=same; en; cal; sh;} {rank=same; st; h2h;}
+}

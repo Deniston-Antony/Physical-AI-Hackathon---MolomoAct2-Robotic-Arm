@@ -1,0 +1,38 @@
+{
+ "dq_moving": 0.02,
+ "paired": 210,
+ "sims": {
+  "molmo": {
+   "episodes": 105,
+   "frames": 154895,
+   "moving_share_true": 0.5857129022886471,
+   "threshold": 0.22,
+   "balanced_accuracy": 0.8943042615807064,
+   "tpr": 0.9132754287729818,
+   "tnr": 0.8753330943884309,
+   "still_share_corr": 0.9382029755954941,
+   "still_share_true_mean": 0.33298814241867375,
+   "still_share_video_mean": 0.3064420957723329,
+   "hold_s_mean": 51.338498095238094,
+   "video_pause_s_mean": 31.787936507936507,
+   "hold_vs_pause_corr": 0.9617579347000502,
+   "frame_count_match": 1.0
+  },
+  "robolab": {
+   "episodes": 105,
+   "frames": 172658,
+   "moving_share_true": 0.84608300802743,
+   "threshold": 0.51,
+   "balanced_accuracy": 0.7795674505045775,
+   "tpr": 0.7113832547250536,
+   "tnr": 0.8477516462841016,
+   "still_share_corr": 0.1740794335497515,
+   "still_share_true_mean": 0.14341800580442932,
+   "still_share_video_mean": 0.3066144297640529,
+   "hold_s_mean": 38.70681704933333,
+   "video_pause_s_mean": 27.222222222222218,
+   "hold_vs_pause_corr": 0.6468230633860879,
+   "frame_count_match": 1.0
+  }
+ }
+}
