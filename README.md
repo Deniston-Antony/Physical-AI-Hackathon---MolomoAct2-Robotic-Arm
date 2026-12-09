@@ -11,19 +11,21 @@ This README is a log of the work, **newest first**. The first steps (31 October)
 A full report of the work from image v3 to 10 November, with more pictures, is in
 [`reports/2026-11-10-changes-since-v3.pdf`](reports/2026-11-10-changes-since-v3.pdf).
 
-## Current status (6 December 2026)
+## Current status (9 December 2026)
 
 | | |
 |---|---|
-| Best stage-2 score | **Router v8** (30 November): total **0.552**. Board rank on 5 December: **14 of 59** (the board keeps each team's best run). 10th place 0.573, 5th 0.595, 1st 0.694 |
-| Last submission (the finale entry) | **Router v10i** (5 December): v10h + π0.5 plays 8 actions per answer instead of 12 and plays slow chunks 1.5× faster. Total **0.537** (MolmoSpaces standard 0.70, lab 0.473; RoboLab standard 0.485, lab **0.491**) |
-| Finale entry image | `docker.io/denistonantony/policy-router@sha256:4eabd1d75ae754571ab883fb767645098239339d95f6e34e61cfd2fdc8a143bb` (v10h + one 1.7 KB layer) |
-| Model per session | MolmoSpaces standard (624×352) → v3; RoboLab standard (arm starts at the DROID home pose) → FLUX; MolmoSpaces lab and RoboLab lab → π0.5; the real robot (arm already moving, no rig) → FLUX, answered from FLUX's last plan (v10h) |
-| Finalists | The top 10 of a hidden re-run of each team's **last** scored stage-2 submission (13 December close); the winners come from the real robot only (15–17 December, 120 s per task) |
+| Board (since 8 December) | The board ranks each team's **last** scored submission (its final entry), not its best. On 9 December we are **22nd of 63** with v10l (**0.451**). 10th place 0.547, 5th 0.601, 1st 0.710 |
+| Last submission (the final entry) | **Router v10l** (6 December): v3 + π0.5 + a Qwen3.5-4B planner (InSync) that rewrites π0.5's instruction every 10 s; FLUX out. Total **0.451** (MolmoSpaces standard 0.58, lab 0.418; RoboLab standard 0.453, lab 0.364) |
+| Why v10l dropped | The robot waited 2–4× longer for its next actions in every set: the planner shares the board's quarter-GPU slice with π0.5 and v3 (details below and in the [competitor report](reports/2026-12-09-competitor-analysis/README.md)) |
+| Best image that still works | **Router v10h** (5 December, `2649c2c7feb9c1c8`): total **0.541**, about 11th on today's board. v8 (0.552) routes on the rig descriptor, which the board stopped sending on 2 December |
+| Final-entry image | `docker.io/denistonantony/policy-router@sha256:1cef9bbe680cb2ae4d1d5c71f1a7df3c2b92b5da999957b1528d0d0a5bfe5ee3` (v10l) |
+| Model per session (v10l) | MolmoSpaces standard (624×352) → v3; every other session (MolmoSpaces lab, RoboLab, the real robot) → π0.5, with the planner on unless the task is in MolmoSpaces standard wording |
+| Finalists | The top 10 of a hidden re-run of each team's **last** scored stage-2 submission; final entries close **13 December 23:59 UTC**; the winners come from the real robot only (15–17 December, 120 s per task) |
 | Real robot | 3 of 8 with π0.5 (v9.2, 2 December) and 3 of 8 with FLUX (v10g, 4 December), on different tasks |
 | Best stage-1 board score | **68.4% (219/320)**, image v3 (7 November) |
 | Start (31 October) | 19.4% (62/320) |
-| Limit | 3 submissions per day (reset 00:00 UTC); failed submissions count |
+| Limit | 4 submissions per day from 8 December (reset 00:00 UTC); failed submissions count |
 
 ## Score progress (newest first)
 
@@ -31,6 +33,9 @@ Every board submission. "Change" compares the score with our best score before t
 
 | Date (UTC) | Submission | Model and setting | Solved | Score | Change | Board rank |
 |---|---|---|---|---|---|---|
+| 6 Dec | `448b4740e1ddf77c` | **Router v10l**: v10k without FLUX, plus a Qwen3.5-4B planner (InSync) that gives π0.5 a shorter sub-task every 10 s (off for MolmoSpaces standard wording). MolmoSpaces 0.495 (standard 0.580, lab 0.418), RoboLab 0.406 (standard 0.453, lab 0.364), total **0.451**. The robot waited 31–54% of every episode (v10e: 15–18%) | – | – | −0.101 | **22 of 63** (9 Dec, final entries) |
+| 6 Dec | `3d3c6306194c3802` | Router v10k: v10h + π0.5 plays 8 of each answer's actions (normal speed). MolmoSpaces standard 0.660, lab 0.491 (27); RoboLab standard 0.572, lab 0.364 (20); total 0.522 | – | – | −0.030 | – |
+| 6 Dec | `350cd6473b514fd8` | Router v10j: v10h + π0.5 plays slow chunks 1.5× faster (keeps 12). MolmoSpaces standard 0.640, lab 0.509 (28); RoboLab standard 0.533, lab 0.436 (24); total 0.530 | – | – | −0.022 | – |
 | 5 Dec | `12eccdc8bd4287be` | **Router v10i**: v10h + π0.5 plays 8 of each answer's actions (looks again every 0.53 s instead of 0.8 s) and plays a chunk 1.5× faster when no joint moves more than 0.08 rad in it (this fired on about 60% of π0.5's answers). MolmoSpaces 0.587 (standard 0.700, lab 0.473), RoboLab 0.488 (standard 0.485, lab **0.491**), total **0.537**. Only the lab sets use π0.5: 26 + 27 = 53 solved against 27 + 23 = 50 for v10h | – | – | −0.015 | (best stays v8: 14 of 59) |
 | 5 Dec | `2649c2c7feb9c1c8` | **Router v10h**: v10g + the real robot's FLUX sessions are answered at once from FLUX's last plan while FLUX plans the next one (no pause after each chunk). The simulator sessions route as v10f. MolmoSpaces 0.566 (standard 0.640, lab 0.491), RoboLab 0.518 (standard 0.617, lab 0.418), total **0.541** | – | – | −0.011 | (best stays v8) |
 | 4 Dec | `5e9f19db397a81fb` | **Router v10f**: v10e + a 640×360 session whose arm starts at the DROID home pose (joint 4 below −2.1: RoboLab standard) → FLUX. MolmoSpaces 0.555 (standard 0.620, lab 0.491), RoboLab 0.506 (standard **0.558**, lab 0.455), total **0.531**. Routing exact: FLUX got all 131 sessions at joint 4 = −2.51, π0.5 all 264 at −1.64 | – | – | −0.021 | (best stays v8) |
@@ -329,6 +334,82 @@ where v3 solved 26 and 27 of the same 40 episodes on 10 and 11 November: ±4–5
 episode per task, one task moves the mean score by 0.08.
 
 ---
+
+## 6–9 December: π0.5 settings one at a time (v10j, v10k), the InSync planner (v10l 0.451) and a study of every team above us
+
+### Summary
+
+- **v10j and v10k** test v10i's two π0.5 changes one at a time: playing slow chunks 1.5× faster (v10j, 0.530) and
+  playing 8 of 12 actions (v10k, 0.522). Over seven runs with π0.5 on the lab sets, MolmoSpaces lab stays at 26–29
+  and RoboLab lab at 20–27 solved, whatever the setting.
+- **v10l** adds a planner: Qwen3.5-4B (bf16, on the /v3 Python environment) looks at the cameras every 10 s and gives
+  π0.5 a shorter sub-task instruction (InSync prompts). FLUX was taken out to make room. Our 4×10 cloud test on one
+  L40S ($7.59) showed +2 of 20 RoboLab episodes for the planner — noise level.
+- **On the board v10l scored 0.451 (22nd of 63).** The robot waited 2–4× longer for its next actions in every set,
+  also in MolmoSpaces standard, where the planner never runs. The board runs both simulators at once on one
+  quarter-of-a-GPU MIG slice; each planner decision took a median 6.1 s there (4.4 s on the L40S), one at a time, and
+  π0.5 and v3 waited for the GPU. With the same two models and no planner, v10e had solved 16 more episodes.
+- **Board change (8 December):** the board ranks each team's last scored submission; 4 submissions per day; final
+  entries close 13 December 23:59 UTC.
+- **Competitor study:** all 16,380 replay videos of the 21 teams above us and the 4 baselines (6.1 GB, on the SSD),
+  measured frame by frame, compared task by task with our run, with frame sheets of every team. Full report:
+  [`reports/2026-12-09-competitor-analysis/README.md`](reports/2026-12-09-competitor-analysis/README.md) and the PDF
+  [`Competitor_Analysis_2026-12-09.pdf`](reports/2026-12-09-competitor-analysis/Competitor_Analysis_2026-12-09.pdf) (60 pages).
+
+### Board results against v10h
+
+| Run | What changed | MS standard | MS lab | RL standard | RL lab | Total |
+|---|---|---|---|---|---|---|
+| v10h (5 Dec) | reference | 0.640 | 0.491 | 0.617 | 0.418 | **0.541** |
+| v10i (5 Dec) | π0.5 keeps 8 + speed 1.5 | 0.700 | 0.473 | 0.485 | 0.491 | 0.537 |
+| v10j (6 Dec) | speed 1.5 only | 0.640 | 0.509 | 0.533 | 0.436 | 0.530 |
+| v10k (6 Dec) | keep 8 only | 0.660 | 0.491 | 0.572 | 0.364 | 0.522 |
+| v10l (6 Dec) | v10k − FLUX + planner | 0.580 | 0.418 | 0.453 | 0.364 | **0.451** |
+
+### Why v10l dropped: the robot waited
+
+The platform records how long the robot stood waiting for actions in every episode (`hold_sum_ms`). v10e has the
+same two models as v10l and no planner:
+
+| Set | v10e: share of episode waiting | v10l: share of episode waiting | Longest wait (median) v10e → v10l | Solved v10e → v10l |
+|---|---|---|---|---|
+| MolmoSpaces standard | 0.18 | **0.37** | 289 → 949 ms | 32 → 29 |
+| MolmoSpaces lab | 0.18 | **0.54** | 619 → 2137 ms | 29 → 23 |
+| RoboLab standard | 0.17 | **0.43** | 567 → 1267 ms | 16 → 13 |
+| RoboLab lab | 0.15 | **0.31** | 433 → 1100 ms | 24 → 20 |
+
+![Robot waiting time, v10e against v10l](reports/2026-12-09-competitor-analysis/figures/holds.png)
+
+The board's policy log shows 1,465 planner decisions (median 6.1 s, longest 14.6 s), served one at a time, so each
+episode got a new instruction only every 60–80 s. Some were wrong for the moment ("drop the banana into the basket"
+before the banana was picked up). Lesson: test any change that adds GPU work under the board's compute (for example
+CUDA MPS at 25%, two simulators at once), not on a whole GPU.
+
+### What the 21 teams above us do differently
+
+| Set | Top 5 (mean solved) | The Risers v10l | Gap |
+|---|---|---|---|
+| MolmoSpaces standard | 35.2 / 50 | 29 | 6.2 |
+| MolmoSpaces lab | 36.8 / 55 | 23 | 13.8 |
+| RoboLab standard | 24.4 / 50 | 13 | 11.4 |
+| RoboLab lab | 30.8 / 55 | 20 | 10.8 |
+
+- They keep the arm moving: in MolmoSpaces the top 5 move 90% of their working time with 1.7 pauses (≥ 0.5 s) per
+  minute; v10l moves 74% with 11.2 (stock π0.5: 88%, 1.7). They finish a success in a quarter of the time limit.
+- They solve the common tasks: 22 tasks we fail are solved by 15 or more of the 21 teams; "Take the pen out of the bowl
+  and put it on the table" by all 21.
+- The largest skill gaps are take-outs and pick-and-place in both lab sets, and multi-object RoboLab tasks.
+- They fail like us, only less often: objects knocked over, re-grasps without letting go, sitting on thin objects,
+  two-step tasks in the wrong order. We solve 6 tasks that at most 5 other teams solve.
+
+![The board of final entries, 9 December](reports/2026-12-09-competitor-analysis/figures/board.png)
+
+### Next
+
+1. Decide whether to make v10h (0.541) the final entry again before 13 December 23:59 UTC (about 11th on today's
+   board; 10th is 0.547).
+2. Measure the robot's waiting time in every test, on a board-like GPU share.
+3. Remove π0.5's remaining waits (compute the next chunk while the current one plays), then a stronger lab policy.
 
 ## 5–6 December: the real robot with FLUX, no pauses for FLUX (v10h), the gap to the top 5 and a faster π0.5 (v10h 0.541 → v10i 0.537)
 
@@ -2651,6 +2732,8 @@ in all three board runs.
 | `risers/cloud_job/cloud_v10.sh`, `cloud_v10/` | v10 cloud test on one H100 with no route out: 11 MolmoSpaces sessions in 3 streams, GPU per process; the log of the passing run |
 | `risers/analysis/v10_signal/` | Start-pose analysis of 4 December: `features.py` (per downloaded episode: start joints, gripper, timing, camera frames), `compare.py`, `test_v10f.py`, `features.jsonl` |
 | `risers/competition_runs/stage2_1203_1204/` | Board results of v10c, v10d, v10e and v10f (`<image>.<part>.json`) and their submit scripts |
+| `risers/router_v10l/` | Router v10l (6 December): `pi05_server.py` (π0.5 server with the planner hook; `PLANNER_PERIOD_S`, off flag `/tmp/risers_planner_off`), `planner_server.py` (Qwen3.5-4B planner on a Unix socket), `insync_prompts.py`, `planner_check.py`, `hook_check.py`, `oci_build_v10l.py` (builds the image from v10k layers with no Docker) |
+| `reports/2026-12-09-competitor-analysis/` | Competitor study of 9 December: report (`README.md`, PDF), figures and frame sheets, scripts (`scripts/`: download, video measure, calibration, analysis, figures, report builder) and result files (`results/`: team stats, head to head per team, task list, per-episode measures) |
 | `risers/nebius_train/` | GR00T training scripts (1 November) |
 | `reports/` | Test reports, the report of 10 November (`2026-11-10-changes-since-v3.pdf`, pictures in `images_1110/`), and the charts and pictures of this README for 10–14 November (`images_1116/`, made by `scripts_1116/`) |
 
